@@ -1,0 +1,39 @@
+{
+  "parameter_type": "Declared configuration, not a measured result",
+  "suite_id": "20261024_210026_321136",
+  "FastSLAM": {
+    "particle_count": 50,
+    "relative_motion_std": 0.08,
+    "angular_increment_noise_floor_rad": 0.01,
+    "ess_threshold_fraction": 0.5,
+    "pose_estimate": "weighted before resampling",
+    "native_measurement_covariance": "per sensor packet; diagonal sensor-frame variance, matched Gaussian uses nominal+added variance"
+  },
+  "EKF_adapter": {
+    "Q_diagonal_per_step": [
+      1.6e-05,
+      1.6e-05,
+      1.6e-05
+    ],
+    "Q_units": [
+      "m2",
+      "m2",
+      "rad2"
+    ],
+    "native_covariance": "same delivered packets and R as FastSLAM",
+    "initialization": "correlated native inverse-model Jacobian; differs from protected baseline initializer"
+  },
+  "shared_external": {
+    "dt_s": 0.1,
+    "steps": 232,
+    "motion_relative_std": 0.08,
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ]
+  },
+  "comparison_limit": "Same external controls/observations, but motion noise parameterization and tuning are not identical between methods. No optimally tuned algorithm superiority claim."
+}

@@ -1,0 +1,83 @@
+{
+  "result": "PASS",
+  "suite_id": "20261024_190758_124569",
+  "analytical_validation": {
+    "result": "PASS",
+    "checks": [
+      "zero motion",
+      "constant omega/acceleration",
+      "body-world-sensor transforms",
+      "offset tangential/centripetal terms",
+      "bias signs and10s analytical integration",
+      "white sample STD across rates",
+      "RW q sqrt(dt) ensemble variance",
+      "temporary/full dropout and restoration",
+      "deterministic replay",
+      "invalid/nonfinite parameter rejection"
+    ],
+    "additional_accel_white_RW_scaling": "PASS"
+  },
+  "offset_exposure_analytical_check": "PASS",
+  "synchronized_encoder_imu_ideal": {
+    "run_id": "stage10_0007_20261024_190758_124569",
+    "configuration": "ideal",
+    "seed": null,
+    "exposure_aligned_omega_rmse_rad_s": 0.2202754316697414,
+    "during_slip_omega_rmse_rad_s": 0.5177031632654779,
+    "outside_slip_omega_rmse_rad_s": 0.0011190321430092339,
+    "available_exposures": 1160,
+    "definition": "Both gyro and encoder are averages over exactly[t-dt,t]. Slip label refers to exposure midpoint; intervals may cross slip boundaries."
+  },
+  "clarification": "Original encoder_imu_omega_rmse_rad_s compares encoder endpoint twist with preceding IMU exposure average and can include boundary timing mismatch. Use this supplementary synchronized CSV for quantitative encoder/IMU comparison. Original histories and metrics are preserved.",
+  "plots": "Original stochastic signal/time plots show seed101, deterministic plots n1. Accuracy/runtime plot aggregates all seeds. Figure21 is exposure-aligned.",
+  "historical_integrity": "PASS",
+  "preserved_original_files": 6753,
+  "phase_wall_s": {
+    "truth_cache": 0.9346722000045702,
+    "numerical_matrix": 45.355617599969264,
+    "visualization": 117.92461380001623,
+    "documentation": 0.08412990003125742,
+    "validation": 97.20321559999138
+  },
+  "active_invocations_wall_s": 151.3265618000296,
+  "sources": {
+    "simulator\\physical_imu.py": "c93e0bedd5dc5591bcdba703277961388b8ec7f6464940432b90d4c7c04d30ea",
+    "experiments\\stage_10_engine.py": "c5ce3196227318ae46a6532b20a441a7f02f6ff26b50d774f58db3f693e9379b",
+    "experiments\\stage_10_final_review.py": "f9457732a74f9ba8c56d389349bfbcd82ff8d65dbf94c928d4434d9fc72c83fb",
+    "experiments\\stage_10_reporting.py": "68adcac5befaf68b8cfa12bfa22fd11921e8669ff6e53493597805d23d9bbd30",
+    "experiments\\stage_10_validation.py": "59b8fce07ece082ac3506db088f69221fef0accbd7c37fcc55302254ad2117ec",
+    "experiments\\stage_10_visualization.py": "2049e18b4dc1fbb9fc66ffd75d65c49ca43fe4668fdc53f8e299df8748c01e94",
+    "experiments\\exp_09_imu.py": "2b1348bb369cff047935a0f4d2f9b4839ef03ad532b5181fadb5db2cf6b495f0",
+    "experiments/stage_10_final_review.py": "70905fe338fe4e99d8077b4c441ff055ebe8fad67fac53cc6e4277ed1de474b8"
+  },
+  "timing_accounting_note": "First final-audit attempt passed saved-data and image checks, then simulator0.1 numerical PASS was followed by Tk initialization failure in graphical backend. Regression subprocesses now use MPLBACKEND=Agg; no physics,IMU or completed numerical runs changed. Failed-report invocation total duration was not persisted and is unavailable; active_wall_s excludes that attempt. Saved visualization duration remains separately recorded.",
+  "per_run_dispatch_status_note": "Per-run task status field is a dispatch snapshot (RUNNING). Final execution status is the resumable manifest COMPLETED and per-run validation PASS; all504 rows are audited.",
+  "final_acceptance": "ACCEPTED_FOR_DECLARED_STAGE10_PLANAR_IMU_SCOPE",
+  "next_roadmap_stage": "Stage11 sensor fusion, not implemented",
+  "artifacts": [
+    "results\\data\\stage_10_synchronized_encoder_imu_20261024_190758_124569.csv",
+    "results\\figures\\stage10_21_synchronized_slip_20261024_190758_124569.png"
+  ],
+  "final_scientific_report_sha256": "8adfae09b0695e5892e0188f9d3999deaeaf26f9bca5770f031997a7dc1759c9",
+  "original_acceptance_audit_sha256": "9a83598d83bf2807d2722f235cabd96626b128c754c2a78941e8ad91e28097bc",
+  "supplementary_artifact_sha256": {
+    "results\\data\\stage_10_synchronized_encoder_imu_20261024_190758_124569.csv": "8cbd14162bb8f429fa898caa725854ce6ff784c0b9e7b8ee0d3da1927c760159",
+    "results\\figures\\stage10_21_synchronized_slip_20261024_190758_124569.png": "23e753bd6cefecdaeac15bf38b619e4645cc506d0d4d7ca102d17340057746ff"
+  },
+  "review_postprocessing_wall_s": 2.366703499981668,
+  "postprocessing_note": "All final-review files and contact sheets were created successfully before a terminal-only print NameError; missing json import corrected. No experiment or analysis rerun.",
+  "visual_inspection": "All21 PNGs and middle frames of six GIFs visually inspected through contact sheets. Labels, actual trajectories, sensor signals, errors and failure/recovery visible. Audit decodes every GIF frame. Supplementary21st plot uses matched exposures.",
+  "png_count_final": 21,
+  "gif_count_final": 6,
+  "gif_frames": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+  ],
+  "finalized_utc": "2026-10-24T19:17:54.912993+00:00",
+  "elapsed_since_suite_id_creation_s": 596.788424,
+  "elapsed_scope": "Wall timestamp difference includes numerical execution, implementation between phases, first failed graphical regression attempt, reporting retry and final review; not CPU time. Phase measurements are the precise recorded active phase durations. active_invocations_wall_s omits failed reporting attempt and is not the complete total."
+}

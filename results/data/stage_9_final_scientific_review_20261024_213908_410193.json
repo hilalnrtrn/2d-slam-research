@@ -1,0 +1,150 @@
+{
+  "suite_id": "20261024_213908_410193",
+  "result": "ACCEPTED_FOR_DECLARED_STAGE9_PHYSICAL_ENCODER_SCOPE",
+  "historical_integrity": "PASS",
+  "scientific_artifact_hashes": "PASS",
+  "visual_review": "All21 PNGs and six GIF middle frames visually inspected through contact sheets; six GIFs additionally decoded all30 frames by saved audit. Figure04 has substantial white space from equal aspect straight paths, without data loss.",
+  "limitations": [
+    "Cumulative nearest-phase integer quantization is a counts-level quadrature abstraction, not explicit electrical A/B edge dynamics.",
+    "Calibration studies change decoder radii/track while open-loop command geometry remains fixed; they do not test a feedback controller with wrong geometry.",
+    "Traction loss is prescribed kinematic longitudinal slip, not contact force, lateral tire, inertia or terrain dynamics.",
+    "No slip detector or adaptive recovery is implemented; GIF slip labels are simulated truth.",
+    "SLAM consumes known-ID synthetic landmarks. Raw LiDAR is generated from saved truth for visualization only.",
+    "Deterministic physical cases have effective n1; five B seeds vary observations/particles, not deterministic mechanical realizations.",
+    "Fixed nominal process models and N50 particles can fail under systematic bias. Covariance ellipse coverage is poor and not claimed calibrated; dependent landmark outcomes are not independent trials.",
+    "Five seeds support descriptive statistics, not universal rankings or significance claims."
+  ],
+  "next_roadmap_stage": "Stage10 IMU, not started",
+  "timing": {
+    "active_suite_wall_s": 344.1256789000472,
+    "total_elapsed_since_first_invocation_s": 974.8439592000213,
+    "performance": {
+      "profile_top": [
+        {
+          "function": "C:\\Projects\\2d-slam-research\\experiments\\stage_9_engine.py:201:benchmark_job",
+          "calls": 1,
+          "self_s": 0.0001172,
+          "cumulative_s": 0.2754766
+        },
+        {
+          "function": "C:\\Projects\\2d-slam-research\\experiments\\stage_9_engine.py:119:simulate_slam",
+          "calls": 1,
+          "self_s": 0.0036641000000000004,
+          "cumulative_s": 0.2646659
+        },
+        {
+          "function": "C:\\Projects\\2d-slam-research\\algorithms\\fastslam.py:43:update",
+          "calls": 116,
+          "self_s": 0.0663069,
+          "cumulative_s": 0.1775876
+        },
+        {
+          "function": "C:\\Projects\\2d-slam-research\\algorithms\\fastslam.py:30:predict",
+          "calls": 116,
+          "self_s": 0.0130156,
+          "cumulative_s": 0.0320475
+        },
+        {
+          "function": "C:\\Projects\\2d-slam-research\\.venv\\Lib\\site-packages\\numpy\\linalg\\_linalg.py:374:solve",
+          "calls": 1740,
+          "self_s": 0.0175767,
+          "cumulative_s": 0.0302708
+        },
+        {
+          "function": "C:\\Projects\\2d-slam-research\\algorithms\\baseline.py:26:update",
+          "calls": 438,
+          "self_s": 0.011618400000000001,
+          "cumulative_s": 0.0223507
+        },
+        {
+          "function": "C:\\Projects\\2d-slam-research\\.venv\\Lib\\site-packages\\numpy\\_core\\numeric.py:2226:allclose",
+          "calls": 550,
+          "self_s": 0.0011482,
+          "cumulative_s": 0.022292100000000002
+        },
+        {
+          "function": "C:\\Projects\\2d-slam-research\\.venv\\Lib\\site-packages\\numpy\\_core\\shape_base.py:378:stack",
+          "calls": 868,
+          "self_s": 0.0181194,
+          "cumulative_s": 0.0212888
+        },
+        {
+          "function": "C:\\Projects\\2d-slam-research\\.venv\\Lib\\site-packages\\numpy\\_core\\numeric.py:2320:isclose",
+          "calls": 550,
+          "self_s": 0.011129100000000001,
+          "cumulative_s": 0.0197127
+        },
+        {
+          "function": "C:\\Projects\\2d-slam-research\\.venv\\Lib\\site-packages\\numpy\\linalg\\_linalg.py:1269:eigvalsh",
+          "calls": 872,
+          "self_s": 0.0111407,
+          "cumulative_s": 0.0163209
+        },
+        {
+          "function": "C:\\Users\\Hilal Nur TURAN\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\random.py:555:gauss",
+          "calls": 14100,
+          "self_s": 0.008763700000000001,
+          "cumulative_s": 0.013607900000000001
+        },
+        {
+          "function": "~:0:<built-in method builtins.sum>",
+          "calls": 937,
+          "self_s": 0.004310400000000001,
+          "cumulative_s": 0.0101083
+        },
+        {
+          "function": "C:\\Projects\\2d-slam-research\\.venv\\Lib\\site-packages\\numpy\\linalg\\_linalg.py:201:_commonType",
+          "calls": 3046,
+          "self_s": 0.003882,
+          "cumulative_s": 0.0077587
+        },
+        {
+          "function": "C:\\Projects\\2d-slam-research\\algorithms\\fastslam.py:116:estimate_pose",
+          "calls": 116,
+          "self_s": 0.00030670000000000003,
+          "cumulative_s": 0.0070179000000000005
+        },
+        {
+          "function": "C:\\Projects\\2d-slam-research\\experiments\\stage_9_engine.py:61:build_physical",
+          "calls": 1,
+          "self_s": 0.0007046,
+          "cumulative_s": 0.006676700000000001
+        }
+      ],
+      "probe_type": "Four116-step jobs; benchmark/profiler outputs NOT scientific replicates",
+      "sequential_probe_wall_s": 0.6405595999676734,
+      "parallel_probe_wall_s": 0.33159879996674135,
+      "worker_warmup_wall_s": 0.4557813000283204,
+      "worker_pids": [
+        32676,
+        11796
+      ],
+      "selected_workers": 2,
+      "probe_speedup": 1.9317307542485684,
+      "thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "optimizations": [
+        "Reuse each mechanical realization",
+        "Cache observations by truth hash+seed",
+        "Pass only file paths to spawn workers",
+        "Bound worker caches to8 input/observation bundles",
+        "Buffered CSV/GZIP writes",
+        "Only32 sampled particle/map diagnostics per run; core already validates update covariances",
+        "Plot/GIF after numerical runs",
+        "Resume immutable completed metadata"
+      ],
+      "phase_wall_s": {
+        "physical_preparation": 11.529439999954775,
+        "observation_preparation": 8.225256900012027,
+        "SLAM_numerical_matrix": 178.4130430999794,
+        "PNG_GIF_generation": 39.82630869996501,
+        "final_audit": 31.93497220001882,
+        "reporting_visualization_audit": 90.48042330000317
+      }
+    },
+    "interpretation": "Active invocations exclude implementation/resume gaps. Total elapsed includes those gaps. 1.932x speedup is measured only on four benchmark jobs, not a full sequential matrix."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "suite_id": "20261024_203703_054385",
+  "manual_visual_inspection": "All24 PNGs viewed through four contact sheets and all six GIF middle frames inspected. Geometry,actual GT,known-ID points,estimator traces,raw diagnostic rays,sensor status and errors correspond to recorded data. Pure spin is a stationary-position path with changing orientation,not translational motion.",
+  "png_count": 24,
+  "gif_count": 6,
+  "gif_frames": [
+    27,
+    26,
+    26,
+    29,
+    27,
+    26
+  ],
+  "all_GIF_frames_decodable": true,
+  "actual_robot_motion_verified": "Acceptance audit checks GT coordinate/orientation variation and decoded distinct frames.",
+  "original_acceptance_audit": "results\\data\\stage_13_final_acceptance_audit_20261024_203703_054385.json",
+  "audit_sha256": "fbfcb3de4101af7ee6f19c4693da8d005e2d216d699f5cb439f3087ba207a2eb",
+  "scientific_review": "results\\data\\stage_13_final_scientific_review_20261024_203703_054385.json",
+  "scientific_review_sha256": "72048645f580dbdb591e6e770f3dfb70ce9d1f857598bd21094346d6f83675ae",
+  "report_hash_chain": {
+    "audited_pre_final_append_SHA256": "7663ff20cb96c8b6c1c3f04b839e3b27afaf1d1693ba323f7e7d03d43087f446",
+    "final_reviewed_SHA256": "4bb33165f89e55838e13d33810a198d1de1dd9e13e2170884fe2f8fa32926bb5"
+  },
+  "historical_integrity": "Full file hashes passed final audit;four original documentation prefixes rechecked after final append",
+  "preserved_original_files": 11267,
+  "next_roadmap_stage": "Stage14 metrics consolidation,not started"
+}

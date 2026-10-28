@@ -1,0 +1,310 @@
+{
+  "result": "PASS",
+  "completed_scientific_runs": 1015,
+  "A_physical_runs": 280,
+  "B_stochastic_SLAM_runs": 735,
+  "physical_design_cells": 168,
+  "physical_realizations": 280,
+  "stochastic_SLAM_design_cells": 147,
+  "physical_step_checks": 86880,
+  "SLAM_step_checks": 239640,
+  "total_saved_step_checks": 326520,
+  "observation_checks": 617807,
+  "particle_frame_checks": 22290,
+  "count_sign_quantization_slip_input_algebra": "PASS",
+  "ground_truth_independence_from_encoder_calibration_and_pulse_noise": "PASS",
+  "matched_observation_groups": 425,
+  "fastslam_numerical_failure_runs": 0,
+  "ekf_numerical_failure_runs": 0,
+  "visual_checks": [
+    {
+      "path": "results\\figures\\stage9_robot_encoder_clean_high_20261024_213908_410193.gif",
+      "frames": 30,
+      "all_frames_decodable": true,
+      "distinct_first_last": true
+    },
+    {
+      "path": "results\\figures\\stage9_robot_encoder_resolution_low_20261024_213908_410193.gif",
+      "frames": 30,
+      "all_frames_decodable": true,
+      "distinct_first_last": true
+    },
+    {
+      "path": "results\\figures\\stage9_robot_encoder_symmetric_0.2_20261024_213908_410193.gif",
+      "frames": 30,
+      "all_frames_decodable": true,
+      "distinct_first_last": true
+    },
+    {
+      "path": "results\\figures\\stage9_robot_encoder_left_slip_20261024_213908_410193.gif",
+      "frames": 30,
+      "all_frames_decodable": true,
+      "distinct_first_last": true
+    },
+    {
+      "path": "results\\figures\\stage9_robot_encoder_right_slip_20261024_213908_410193.gif",
+      "frames": 30,
+      "all_frames_decodable": true,
+      "distinct_first_last": true
+    },
+    {
+      "path": "results\\figures\\stage9_robot_encoder_intermittent_severe_20261024_213908_410193.gif",
+      "frames": 30,
+      "all_frames_decodable": true,
+      "distinct_first_last": true
+    }
+  ],
+  "png_count": 21,
+  "gif_count": 6,
+  "preserved_original_files": 3225,
+  "historical_integrity": "PASS",
+  "regressions_once_at_final_gate": [
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_9_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"checks\": [\n    \"Straight/rotation wheel kinematics, forward/reverse pulse signs\",\n    \"Exact stable constant-curvature integration and straight limit\",\n    \"Cumulative integer count conversion, fractional accumulation, bounded quantization without per-step rounding drift\",\n    \"Positive traction-loss slip, left/right ground heading signs, encoder overtravel, shafts independent of slip\",\n    \"Calibration/measurement changes do not leak into ground truth; exact integer-count estimator inputs\",\n    \"Deterministic independent random streams, intermittent boundaries, invalid slip rejection\",\n    \"No-observation integration proves SLAM receives decoded counts, not actual slipped ground motion\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_6_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"checks\": [\n    \"Jacobian initialization, symmetry, PSD; finite before/after landmarks\",\n    \"Full Gaussian analytical weights including particle-dependent logdet; scalar EKF oracle\",\n    \"Bearing innovation wrapping\",\n    \"Nonfinite x/y/theta/weights/means/covariances detected separately\",\n    \"Indefinite landmark and singular innovation covariances explicitly rejected\",\n    \"Deterministic sequence; systematic resampling normalization and independent map copies\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_4_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "Stage 4 validation: PASS (prediction, expansion, initialization, correction, symmetry, finiteness, wrapping)\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.exp_00_simulator_validation",
+        "--experiment",
+        "0.1"
+      ],
+      "exit_code": 0,
+      "stdout": "Expected pose:   (2.000000, 0.000000, 0.000000)\nCalculated pose: (2.000000, 0.000000, 0.000000)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\n",
+      "stderr": "C:\\Projects\\2d-slam-research\\experiments\\exp_00_simulator_validation.py:115: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown\n  plt.show()\n"
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.exp_00_simulator_validation",
+        "--experiment",
+        "0.2"
+      ],
+      "exit_code": 0,
+      "stdout": "Experiment 0.2 - Left turn (+0.785398 rad/s)\nInitial pose:    (0.000000, 0.000000, 0.000000)\nExpected pose:   (1.273240, 1.273240, 1.570796)\nCalculated pose: (1.273240, 1.273240, 1.570796)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\nExperiment 0.2 - Right turn (-0.785398 rad/s)\nInitial pose:    (0.000000, 0.000000, 0.000000)\nExpected pose:   (1.273240, -1.273240, -1.570796)\nCalculated pose: (1.273240, -1.273240, -1.570796)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\n",
+      "stderr": "C:\\Projects\\2d-slam-research\\experiments\\exp_00_simulator_validation.py:153: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown\n  plt.show()\n"
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.exp_00_simulator_validation",
+        "--experiment",
+        "0.3"
+      ],
+      "exit_code": 0,
+      "stdout": "Experiment 0.3 - Square Trajectory\nInitial pose:    (0.000000, 0.000000, 0.000000)\nExpected pose:   (0.000000, 0.000000, 0.000000)\nCalculated pose: (0.000000, 0.000000, 0.000000)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\nSide length: 1.0 m\nTurn per corner: 90.0 degrees at 1.570796 rad/s for 1.0 s\n",
+      "stderr": "C:\\Projects\\2d-slam-research\\experiments\\exp_00_simulator_validation.py:201: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown\n  plt.show()\n"
+    }
+  ],
+  "acceptance": {
+    "roadmap_mapping": "PASS",
+    "physical_wheel_kinematics": "PASS",
+    "cumulative_integer_quantization": "PASS",
+    "shaft_ground_encoder_independence": "PASS",
+    "all_slip_families": "PASS",
+    "calibration_noise_resolution": "PASS",
+    "all_six_required_trajectories_plus_slow": "PASS",
+    "counts_to_SLAM_adapter": "PASS",
+    "genuine_stochastic_replication": "PASS",
+    "runtime_profile_process_benchmark": "PASS",
+    "1015_scientific_runs": "PASS",
+    "masters_and_statistics": "PASS",
+    "21_PNGs_six_real_GIFs": "PASS",
+    "four_append_only_documents": "PASS",
+    "historical_integrity": "PASS",
+    "final_regressions": "PASS"
+  },
+  "performance": {
+    "profile_top": [
+      {
+        "function": "C:\\Projects\\2d-slam-research\\experiments\\stage_9_engine.py:201:benchmark_job",
+        "calls": 1,
+        "self_s": 0.0001172,
+        "cumulative_s": 0.2754766
+      },
+      {
+        "function": "C:\\Projects\\2d-slam-research\\experiments\\stage_9_engine.py:119:simulate_slam",
+        "calls": 1,
+        "self_s": 0.0036641000000000004,
+        "cumulative_s": 0.2646659
+      },
+      {
+        "function": "C:\\Projects\\2d-slam-research\\algorithms\\fastslam.py:43:update",
+        "calls": 116,
+        "self_s": 0.0663069,
+        "cumulative_s": 0.1775876
+      },
+      {
+        "function": "C:\\Projects\\2d-slam-research\\algorithms\\fastslam.py:30:predict",
+        "calls": 116,
+        "self_s": 0.0130156,
+        "cumulative_s": 0.0320475
+      },
+      {
+        "function": "C:\\Projects\\2d-slam-research\\.venv\\Lib\\site-packages\\numpy\\linalg\\_linalg.py:374:solve",
+        "calls": 1740,
+        "self_s": 0.0175767,
+        "cumulative_s": 0.0302708
+      },
+      {
+        "function": "C:\\Projects\\2d-slam-research\\algorithms\\baseline.py:26:update",
+        "calls": 438,
+        "self_s": 0.011618400000000001,
+        "cumulative_s": 0.0223507
+      },
+      {
+        "function": "C:\\Projects\\2d-slam-research\\.venv\\Lib\\site-packages\\numpy\\_core\\numeric.py:2226:allclose",
+        "calls": 550,
+        "self_s": 0.0011482,
+        "cumulative_s": 0.022292100000000002
+      },
+      {
+        "function": "C:\\Projects\\2d-slam-research\\.venv\\Lib\\site-packages\\numpy\\_core\\shape_base.py:378:stack",
+        "calls": 868,
+        "self_s": 0.0181194,
+        "cumulative_s": 0.0212888
+      },
+      {
+        "function": "C:\\Projects\\2d-slam-research\\.venv\\Lib\\site-packages\\numpy\\_core\\numeric.py:2320:isclose",
+        "calls": 550,
+        "self_s": 0.011129100000000001,
+        "cumulative_s": 0.0197127
+      },
+      {
+        "function": "C:\\Projects\\2d-slam-research\\.venv\\Lib\\site-packages\\numpy\\linalg\\_linalg.py:1269:eigvalsh",
+        "calls": 872,
+        "self_s": 0.0111407,
+        "cumulative_s": 0.0163209
+      },
+      {
+        "function": "C:\\Users\\Hilal Nur TURAN\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\random.py:555:gauss",
+        "calls": 14100,
+        "self_s": 0.008763700000000001,
+        "cumulative_s": 0.013607900000000001
+      },
+      {
+        "function": "~:0:<built-in method builtins.sum>",
+        "calls": 937,
+        "self_s": 0.004310400000000001,
+        "cumulative_s": 0.0101083
+      },
+      {
+        "function": "C:\\Projects\\2d-slam-research\\.venv\\Lib\\site-packages\\numpy\\linalg\\_linalg.py:201:_commonType",
+        "calls": 3046,
+        "self_s": 0.003882,
+        "cumulative_s": 0.0077587
+      },
+      {
+        "function": "C:\\Projects\\2d-slam-research\\algorithms\\fastslam.py:116:estimate_pose",
+        "calls": 116,
+        "self_s": 0.00030670000000000003,
+        "cumulative_s": 0.0070179000000000005
+      },
+      {
+        "function": "C:\\Projects\\2d-slam-research\\experiments\\stage_9_engine.py:61:build_physical",
+        "calls": 1,
+        "self_s": 0.0007046,
+        "cumulative_s": 0.006676700000000001
+      }
+    ],
+    "probe_type": "Four116-step jobs; benchmark/profiler outputs NOT scientific replicates",
+    "sequential_probe_wall_s": 0.6405595999676734,
+    "parallel_probe_wall_s": 0.33159879996674135,
+    "worker_warmup_wall_s": 0.4557813000283204,
+    "worker_pids": [
+      32676,
+      11796
+    ],
+    "selected_workers": 2,
+    "probe_speedup": 1.9317307542485684,
+    "thread_limits": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "optimizations": [
+      "Reuse each mechanical realization",
+      "Cache observations by truth hash+seed",
+      "Pass only file paths to spawn workers",
+      "Bound worker caches to8 input/observation bundles",
+      "Buffered CSV/GZIP writes",
+      "Only32 sampled particle/map diagnostics per run; core already validates update covariances",
+      "Plot/GIF after numerical runs",
+      "Resume immutable completed metadata"
+    ],
+    "phase_wall_s": {
+      "physical_preparation": 11.529439999954775,
+      "observation_preparation": 8.225256900012027,
+      "SLAM_numerical_matrix": 178.4130430999794,
+      "PNG_GIF_generation": 39.82630869996501,
+      "final_audit": 31.93497220001882
+    }
+  },
+  "artifact_sha256": {
+    "results\\data\\stage_9_encoder_configuration_manifest_20261024_213908_410193.json": "1559d627ebdbcd6381096deeddf4c92f0f95fd33a68d54919b26f7f805536026",
+    "results\\data\\stage_9_master_20261024_213908_410193.csv": "df983d8dd3006a0bf015775a510b3bd65285c3ec70aa220c3596dc249c4a898c",
+    "results\\data\\stage_9_multiseed_statistics_20261024_213908_410193.csv": "d1a98eccee45a94ca9a9b2e59f0a4bc24d4b407f6e24db455fc99511c870ab63",
+    "results\\data\\stage_9_master_20261024_213908_410193.json": "380b1623878302d9b68ba61a034aaf4e0af50cb0474b7f3d8075c66454d2bdb9",
+    "results\\figures\\stage9_01_differential_drive_geometry_20261024_213908_410193.png": "c6ecffa90638bc0cd8fded16c4b6acd5b0c35db77f01cdf91d3a635bb56ca83b",
+    "results\\figures\\stage9_02_pulse_generation_20261024_213908_410193.png": "784cbef44b0f1dcfd3e419de5e1f280f5223631e72d3edc55d21964811396140",
+    "results\\figures\\stage9_03_quantization_resolution_20261024_213908_410193.png": "a7dd9086107b238c049c31e125c2addc86830f2a0c3df69e4594b63ceb9115f9",
+    "results\\figures\\stage9_04_straight_ground_truth_odometry_20261024_213908_410193.png": "648a941330d0f85e2e2f746193f329d76fdc40856a30697003814325c5c47e97",
+    "results\\figures\\stage9_05_turning_and_rotation_20261024_213908_410193.png": "50522d9e963fb1d469058b1214aa1f47a447091bb07da08da9d295d45229572c",
+    "results\\figures\\stage9_06_square_drift_20261024_213908_410193.png": "8e62d83d94ae5b4aefa6d4bc7c5ee682ac56152c5d8f460ba12565fd62df2480",
+    "results\\figures\\stage9_07_curved_drift_20261024_213908_410193.png": "71f2c4ae177f6537ce689381b29a6bf8e02f7d64de251aad9ad0f57b1bae2223",
+    "results\\figures\\stage9_08_long_duration_drift_20261024_213908_410193.png": "77cadb2e6f169981e7f9a395a4a69acf6d0172258f71e55cb2ecb90bfe4a23ca",
+    "results\\figures\\stage9_09_symmetric_slip_20261024_213908_410193.png": "f307de5cee0fc59a1f425b38ed4a6bcaa7ad3f1e47cd8e62f88365d0907e4fef",
+    "results\\figures\\stage9_10_left_slip_20261024_213908_410193.png": "74e0d78b1e15c731e9757a731ac096edf536d558919b093d1c5c0510e2b29421",
+    "results\\figures\\stage9_11_right_slip_20261024_213908_410193.png": "cfcd902a91cc30687a7ea5c6f3a80f12dbb0372d20b154f6b40904617b7308c7",
+    "results\\figures\\stage9_12_unequal_slip_20261024_213908_410193.png": "1c5228c15ea6adc6c6ca899735ce94b5897ac704fe7359e399da46fa28c06590",
+    "results\\figures\\stage9_13_intermittent_slip_timeline_20261024_213908_410193.png": "012c5b0343838386e6445f039f922bf5a337664f074b54b0c59189cedc63bfaa",
+    "results\\figures\\stage9_14_radius_calibration_20261024_213908_410193.png": "a118f2ab70cfc324d67ffeb4998959434bf41fdcc37f87557574fde4329897e8",
+    "results\\figures\\stage9_15_wheelbase_calibration_20261024_213908_410193.png": "a4ca998b1b77855581a82c0f9b0dd6b7b8ebb9914fc37bc4eb5b0151e2018996",
+    "results\\figures\\stage9_16_slip_vs_localization_20261024_213908_410193.png": "a32b087b8445aca32937884582e93d64fdd63fc54be33e37fbb5ae1a028369a7",
+    "results\\figures\\stage9_17_resolution_vs_localization_20261024_213908_410193.png": "d76521ba616f59e517ec8c94080531aa44933a608859cceebd9881399e320798",
+    "results\\figures\\stage9_18_EKF_FastSLAM_slip_20261024_213908_410193.png": "1607fce5f54a70ccc975a2e9535854ed541a860f78fb6e1686a959a8a0349a8b",
+    "results\\figures\\stage9_19_ESS_resampling_20261024_213908_410193.png": "d79e2882c3e242ba4a55615bbc442810ad33716c845880086a5ea035880ad1c8",
+    "results\\figures\\stage9_20_accuracy_runtime_20261024_213908_410193.png": "43898898cf00f484e32232cb2f3eed622316b24e29ebc27d3c570ced2ce07802",
+    "results\\figures\\stage9_21_execution_performance_20261024_213908_410193.png": "4d2e29901f682404c19fce97040dfc78ce6247120cc0755126d6a053f4609f5c",
+    "results\\data\\stage9_visual_lidar_clean_high_20261024_213908_410193.json.gz": "4f00a994ad559fb5bfa1a39ed09f7b29d5274d56532e50779488944e08b5b6b5",
+    "results\\figures\\stage9_robot_encoder_clean_high_20261024_213908_410193.gif": "1272b6357ae671fee25bee2427dc18c914a5252e6f4979f61f6e43ca14414067",
+    "results\\data\\stage9_visual_lidar_resolution_low_20261024_213908_410193.json.gz": "23f0ad1ae90f1472359a49f538e07cbb079f96429d5151fc1b2e12278f3d8fda",
+    "results\\figures\\stage9_robot_encoder_resolution_low_20261024_213908_410193.gif": "0d117eb353fdef3c9e8b69f240db3dd828afd70c527abadd9c0057256b7d04c2",
+    "results\\data\\stage9_visual_lidar_symmetric_0.2_20261024_213908_410193.json.gz": "a668095a33cec76034e88a55b0e628a20649027ebcc2eb8cc659364fbf48cf18",
+    "results\\figures\\stage9_robot_encoder_symmetric_0.2_20261024_213908_410193.gif": "af329fe366364ca4b1c9265663b8ec5eaf9bdd10016cb61fa9a566bab72856a2",
+    "results\\data\\stage9_visual_lidar_left_slip_20261024_213908_410193.json.gz": "e6e1a45848500f99199d84d2c57210b40cd2ec1acf65a4fc1f5cb01443c39f21",
+    "results\\figures\\stage9_robot_encoder_left_slip_20261024_213908_410193.gif": "e88ae964ad9adeec8944365725be783bcb2f2161bfd80e72bb7a1350469bbb18",
+    "results\\data\\stage9_visual_lidar_right_slip_20261024_213908_410193.json.gz": "acce9e6f13d65b69fcaea7b1399e917e03735c9f718f073bfd0b26e1ff7bf849",
+    "results\\figures\\stage9_robot_encoder_right_slip_20261024_213908_410193.gif": "f5c38d6d6f23ccbd66bab1e85fcdb6a05830030e1acf6e30eb895e921e2d7e2f",
+    "results\\data\\stage9_visual_lidar_intermittent_severe_20261024_213908_410193.json.gz": "5f783eb77e4ec6aa09fb04cb98d91c1d8b29c108d88c2c2a3dd7079541acac38",
+    "results\\figures\\stage9_robot_encoder_intermittent_severe_20261024_213908_410193.gif": "4367994d2edc68c98d07be0bf7f243e0b76198b62dad4c1ff8d2109575dbc615",
+    "results\\data\\stage_9_curved_comparison_20261024_213908_410193.csv": "e8efa1e38a32be29411697528b31f302a9795a58500e1484ef3535ad66920f24",
+    "results\\data\\stage_9_covariance_diagnostics_20261024_213908_410193.csv": "ea6d4bc26bdd8eb3d98aa9ea1296721e1a8e0159b7ef51a8000dbfc41bcc84c0",
+    "results\\data\\stage_9_scientific_report_20261024_213908_410193.md": "bdda080286146861755b6230625a625ac611d4149aeaec71e0b303f93b9dd932",
+    "results\\data\\stage_9_source_snapshot_20261024_213908_410193.json": "b177750c7198be4aa2d7b02be8dcf6c52c37ba7df45d68086f439f3d531593bb"
+  }
+}

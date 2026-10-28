@@ -1,0 +1,13 @@
+{
+  "manifest": "results\\data\\stage_8_manifest_20261024_210026_321136.json",
+  "status": "COMPLETED",
+  "counts": {
+    "PENDING": 0,
+    "RUNNING": 0,
+    "COMPLETED": 310,
+    "FAILED": 0
+  },
+  "resume_command": ".venv/Scripts/python.exe -B -m experiments.exp_07_multi_lidar --suite",
+  "next_exact_action": "Stage8 multi-LiDAR scope accepted with limitations; next sequential roadmap stage9 is encoder experiments, not started",
+  "final_scientific_review": "results\\data\\stage_8_final_scientific_review_20261024_210026_321136.json"
+}

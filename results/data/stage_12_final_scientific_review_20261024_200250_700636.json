@@ -1,0 +1,887 @@
+{
+  "result": "ACCEPTED_FOR_DECLARED_STAGE12_COMBINED_FAULT_SCOPE",
+  "suite_id": "20261024_200250_700636",
+  "finalized_utc": "2026-10-24T20:15:43.880325+00:00",
+  "elapsed_since_suite_id_creation_s": 773.179689,
+  "elapsed_scope": "Wall timestamps include integrity snapshot, numerical execution, reporting, implementation gaps and this review; not CPU time.",
+  "accepted_sensor_realizations": 130,
+  "estimator_evaluations": 650,
+  "training_runs_excluded": 10,
+  "thresholds": {
+    "gyro": 11.976558492182738,
+    "encoder+nonholonomic": 16.2662361962,
+    "landmark": 13.815510558
+  },
+  "threshold_training": "results\\data\\stage_12_threshold_training_20261024_200250_700636.json",
+  "threshold_training_sha256": "99f771e4d6dbf5a3d9761062176ff0f87b4d1195256bc68672e78a332b34c5d9",
+  "inherited_estimator_settings_reference": "results\\data\\stage_11_fusion_configuration_manifest_20261024_192616_404353.json",
+  "inherited_settings_sha256": "4a19756e6e850fa59d923b5e1fc531a562118d2eade875806f69c9c23a56f7da",
+  "sources": {
+    "simulator\\combined_sensor_failures.py": "dbbc0a3689f216b809d653043a61dd33abc12bc0167ac29d1e6cc8387a645026",
+    "algorithms\\robust_sensor_fusion.py": "05e9a6dbfa22cd1a96a8687ad03161dae09bcb0f00c6443cdbfebf37fac5addd",
+    "experiments\\stage_12_engine.py": "745aa262e26092ae1a2d97307fa83e162d4534dcc1dcde2b94c10fe108ee220c",
+    "experiments\\stage_12_inputs.py": "899039ef88cc8133af3618e1657c0fd4ad25f4175c901c48559c5851af34ee31",
+    "experiments\\stage_12_reporting.py": "24369676e885c58ec9fea76b8534dd111213abb18a1ccb5be6e1158764167439",
+    "experiments\\stage_12_validation.py": "89a6e0ad16a8cd0f62ff36c11df33d95cf0f9ad35a655fa05a783a244680deda",
+    "experiments\\stage_12_visualization.py": "4d8f5079cfd02ab3760b4dfc09291452da06b3f9976be78b74e0b18f0ddfc92d",
+    "experiments\\exp_11_combined_failures.py": "a8af582a65c55c451f2e286c9215d4a5b37c2be432779788a6e30af6fb50848c"
+  },
+  "matched_common_dropout_mask_checks": 400,
+  "sensorwise_detector_csv": "results\\data\\stage_12_sensorwise_detector_review_20261024_200250_700636.csv",
+  "sensorwise_detector_sha256": "ea08e36eccc2bff9d4ace4093f83fb79b83b0a305c5b1ff0e778c1e29ce35ec3",
+  "healthy_post_restoration_gate_summary": [
+    {
+      "scenario": "clean",
+      "sensor": "gyro",
+      "n": 0,
+      "mean_healthy_post_restoration_rejection_fraction": null
+    },
+    {
+      "scenario": "clean",
+      "sensor": "encoder",
+      "n": 0,
+      "mean_healthy_post_restoration_rejection_fraction": null
+    },
+    {
+      "scenario": "clean",
+      "sensor": "landmark",
+      "n": 0,
+      "mean_healthy_post_restoration_rejection_fraction": null
+    },
+    {
+      "scenario": "triple_failure",
+      "sensor": "gyro",
+      "n": 5,
+      "mean_healthy_post_restoration_rejection_fraction": 0.0024205748865355524
+    },
+    {
+      "scenario": "triple_failure",
+      "sensor": "encoder",
+      "n": 5,
+      "mean_healthy_post_restoration_rejection_fraction": 0.4827067669172932
+    },
+    {
+      "scenario": "triple_failure",
+      "sensor": "landmark",
+      "n": 5,
+      "mean_healthy_post_restoration_rejection_fraction": 0.8489795918367347
+    },
+    {
+      "scenario": "severe_combined",
+      "sensor": "gyro",
+      "n": 5,
+      "mean_healthy_post_restoration_rejection_fraction": 0.0024330900243309003
+    },
+    {
+      "scenario": "severe_combined",
+      "sensor": "encoder",
+      "n": 5,
+      "mean_healthy_post_restoration_rejection_fraction": 0.04390243902439024
+    },
+    {
+      "scenario": "severe_combined",
+      "sensor": "landmark",
+      "n": 5,
+      "mean_healthy_post_restoration_rejection_fraction": 0.8159420289855073
+    },
+    {
+      "scenario": "long_combined",
+      "sensor": "gyro",
+      "n": 5,
+      "mean_healthy_post_restoration_rejection_fraction": 0.020708446866485014
+    },
+    {
+      "scenario": "long_combined",
+      "sensor": "encoder",
+      "n": 5,
+      "mean_healthy_post_restoration_rejection_fraction": 0.006363636363636363
+    },
+    {
+      "scenario": "long_combined",
+      "sensor": "landmark",
+      "n": 5,
+      "mean_healthy_post_restoration_rejection_fraction": 0.9879518072289156
+    }
+  ],
+  "selected_results": {
+    "clean": {
+      "encoder_counts": {
+        "position_rmse_m_mean": 0.0008555064765013936,
+        "position_rmse_m_sample_std": null,
+        "heading_rmse_rad_mean": 0.0033583393041579698,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 5,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "fixed_EKF": {
+        "position_rmse_m_mean": 0.03246961843034867,
+        "position_rmse_m_sample_std": 0.012104180708220783,
+        "heading_rmse_rad_mean": 0.010105378584439552,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 5,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "PF_fusion": {
+        "position_rmse_m_mean": 0.024034344892406304,
+        "position_rmse_m_sample_std": 0.01042745626338846,
+        "heading_rmse_rad_mean": 0.005678642913848743,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 5,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": 35.78441424664518,
+        "degenerate_packet_fraction_mean": 0.11724137931034483,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "gated_EKF": {
+        "position_rmse_m_mean": 0.03314643934711432,
+        "position_rmse_m_sample_std": 0.011257457954173147,
+        "heading_rmse_rad_mean": 0.01057388459754991,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 5,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": 0.002033898305084746,
+        "false_negative_rate_mean": null
+      },
+      "oracle_EKF": {
+        "position_rmse_m_mean": 0.03246961843034867,
+        "position_rmse_m_sample_std": 0.012104180708220783,
+        "heading_rmse_rad_mean": 0.010105378584439552,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 5,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      }
+    },
+    "slip_landmark_outliers": {
+      "encoder_counts": {
+        "position_rmse_m_mean": 6.906841222544156,
+        "position_rmse_m_sample_std": null,
+        "heading_rmse_rad_mean": 2.018289524630979,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "fixed_EKF": {
+        "position_rmse_m_mean": 0.3132972273829466,
+        "position_rmse_m_sample_std": 0.09328829709110832,
+        "heading_rmse_rad_mean": 0.07224333738247002,
+        "recovery_already_within_threshold_count": 3,
+        "recovery_recovered_after_restoration_count": 2,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 0.2,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "PF_fusion": {
+        "position_rmse_m_mean": 4.660688707439219,
+        "position_rmse_m_sample_std": 0.06516421551540555,
+        "heading_rmse_rad_mean": 1.531997200954537,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": 16.35045432362816,
+        "degenerate_packet_fraction_mean": 0.7155172413793104,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "gated_EKF": {
+        "position_rmse_m_mean": 0.04338023842808685,
+        "position_rmse_m_sample_std": 0.009306877769206443,
+        "heading_rmse_rad_mean": 0.014008079116811125,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": 0.00289535891750633,
+        "false_negative_rate_mean": 0.0
+      },
+      "oracle_EKF": {
+        "position_rmse_m_mean": 0.04197185035310788,
+        "position_rmse_m_sample_std": 0.007940866600585343,
+        "heading_rmse_rad_mean": 0.0118785361790359,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      }
+    },
+    "gyro_landmark_outliers": {
+      "encoder_counts": {
+        "position_rmse_m_mean": 0.0008555064765013936,
+        "position_rmse_m_sample_std": null,
+        "heading_rmse_rad_mean": 0.0033583393041579698,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "fixed_EKF": {
+        "position_rmse_m_mean": 0.31887373882759956,
+        "position_rmse_m_sample_std": 0.16021492292207956,
+        "heading_rmse_rad_mean": 0.05962756102625031,
+        "recovery_already_within_threshold_count": 4,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 1,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 0,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "PF_fusion": {
+        "position_rmse_m_mean": 0.3465218691123758,
+        "position_rmse_m_sample_std": 0.04555603787130571,
+        "heading_rmse_rad_mean": 0.06475281952266457,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": 24.634326464941918,
+        "degenerate_packet_fraction_mean": 0.4844827586206897,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "gated_EKF": {
+        "position_rmse_m_mean": 0.25200263859984007,
+        "position_rmse_m_sample_std": 0.031803503766146435,
+        "heading_rmse_rad_mean": 0.05300911908002016,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 0,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": 0.0034398254841910628,
+        "false_negative_rate_mean": 0.9216084804294107
+      },
+      "oracle_EKF": {
+        "position_rmse_m_mean": 0.04478688677773216,
+        "position_rmse_m_sample_std": 0.02447093800061994,
+        "heading_rmse_rad_mean": 0.014618746184365617,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      }
+    },
+    "encoder_imu_failure": {
+      "encoder_counts": {
+        "position_rmse_m_mean": 1.84681705705522,
+        "position_rmse_m_sample_std": null,
+        "heading_rmse_rad_mean": 0.4517025124615593,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "fixed_EKF": {
+        "position_rmse_m_mean": 0.0486319975739041,
+        "position_rmse_m_sample_std": 0.025913813526148,
+        "heading_rmse_rad_mean": 0.017105288021013187,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "PF_fusion": {
+        "position_rmse_m_mean": 0.28066616643303327,
+        "position_rmse_m_sample_std": 0.2064474946248453,
+        "heading_rmse_rad_mean": 0.039593506699424866,
+        "recovery_already_within_threshold_count": 4,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 1,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": 27.215489688482524,
+        "degenerate_packet_fraction_mean": 0.4051724137931035,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "gated_EKF": {
+        "position_rmse_m_mean": 0.050359513099929185,
+        "position_rmse_m_sample_std": 0.027343593709679433,
+        "heading_rmse_rad_mean": 0.017530486799339363,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": 0.0017687074829931973,
+        "false_negative_rate_mean": null
+      },
+      "oracle_EKF": {
+        "position_rmse_m_mean": 0.047935755893287406,
+        "position_rmse_m_sample_std": 0.025015799886205232,
+        "heading_rmse_rad_mean": 0.017427015046403933,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      }
+    },
+    "triple_failure": {
+      "encoder_counts": {
+        "position_rmse_m_mean": 1.84681705705522,
+        "position_rmse_m_sample_std": null,
+        "heading_rmse_rad_mean": 0.4517025124615593,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "fixed_EKF": {
+        "position_rmse_m_mean": 0.3954779590442765,
+        "position_rmse_m_sample_std": 0.06888737582672931,
+        "heading_rmse_rad_mean": 0.4533725791766676,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "PF_fusion": {
+        "position_rmse_m_mean": 3.641990207429116,
+        "position_rmse_m_sample_std": 0.6531609185346483,
+        "heading_rmse_rad_mean": 1.0079510175347857,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": 12.98992840451474,
+        "degenerate_packet_fraction_mean": 0.7494505494505495,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "gated_EKF": {
+        "position_rmse_m_mean": 5.262944885228561,
+        "position_rmse_m_sample_std": 3.570193711159311,
+        "heading_rmse_rad_mean": 0.8785726426471945,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 1,
+        "recovery_not_recovered_count": 4,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 0.2,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": 0.16992700729927007,
+        "false_negative_rate_mean": null
+      },
+      "oracle_EKF": {
+        "position_rmse_m_mean": 0.19546393237342166,
+        "position_rmse_m_sample_std": 0.004308869581811762,
+        "heading_rmse_rad_mean": 0.45340767330033765,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      }
+    },
+    "cascading": {
+      "encoder_counts": {
+        "position_rmse_m_mean": 4.699718508200323,
+        "position_rmse_m_sample_std": null,
+        "heading_rmse_rad_mean": 0.9776822414197743,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "fixed_EKF": {
+        "position_rmse_m_mean": 0.2316537023352261,
+        "position_rmse_m_sample_std": 0.022217292472267343,
+        "heading_rmse_rad_mean": 0.07984346849970053,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 0,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "PF_fusion": {
+        "position_rmse_m_mean": 0.5067080226041676,
+        "position_rmse_m_sample_std": 0.032908556786451396,
+        "heading_rmse_rad_mean": 0.12468368825335387,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": 27.894194539742074,
+        "degenerate_packet_fraction_mean": 0.4558139534883721,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "gated_EKF": {
+        "position_rmse_m_mean": 0.3406899569942875,
+        "position_rmse_m_sample_std": 0.12248875833881699,
+        "heading_rmse_rad_mean": 0.09877073265958644,
+        "recovery_already_within_threshold_count": 4,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 1,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 0,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": 0.0836719337848006,
+        "false_negative_rate_mean": 0.9973333333333333
+      },
+      "oracle_EKF": {
+        "position_rmse_m_mean": 0.04847966708779313,
+        "position_rmse_m_sample_std": 0.023175348628009722,
+        "heading_rmse_rad_mean": 0.01691206965297861,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      }
+    },
+    "temporary_multi_recovery": {
+      "encoder_counts": {
+        "position_rmse_m_mean": 1.8457760987687544,
+        "position_rmse_m_sample_std": 0.0017802120764385092,
+        "heading_rmse_rad_mean": 0.4485558954092339,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "fixed_EKF": {
+        "position_rmse_m_mean": 0.40761304356020894,
+        "position_rmse_m_sample_std": 0.06998600173424206,
+        "heading_rmse_rad_mean": 0.4935091071180645,
+        "recovery_already_within_threshold_count": 4,
+        "recovery_recovered_after_restoration_count": 1,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 0.6,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "PF_fusion": {
+        "position_rmse_m_mean": 3.965771680970395,
+        "position_rmse_m_sample_std": 0.6587803507231008,
+        "heading_rmse_rad_mean": 1.1115551877255578,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": 10.817078685217428,
+        "degenerate_packet_fraction_mean": 0.8031063591356702,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "gated_EKF": {
+        "position_rmse_m_mean": 6.382251547402587,
+        "position_rmse_m_sample_std": 4.676727916506854,
+        "heading_rmse_rad_mean": 0.9122904236103988,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 1,
+        "recovery_not_recovered_count": 4,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 0.2,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": 0.1870543691551965,
+        "false_negative_rate_mean": 0.9933333333333334
+      },
+      "oracle_EKF": {
+        "position_rmse_m_mean": 0.22203044105099934,
+        "position_rmse_m_sample_std": 0.06861284296222588,
+        "heading_rmse_rad_mean": 0.5361014771243804,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      }
+    },
+    "severe_combined": {
+      "encoder_counts": {
+        "position_rmse_m_mean": 2.4172719418917534,
+        "position_rmse_m_sample_std": 0.11759149280013113,
+        "heading_rmse_rad_mean": 0.31483838106628753,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "fixed_EKF": {
+        "position_rmse_m_mean": 0.7681871325146877,
+        "position_rmse_m_sample_std": 0.26324154035160263,
+        "heading_rmse_rad_mean": 0.14122884710698702,
+        "recovery_already_within_threshold_count": 1,
+        "recovery_recovered_after_restoration_count": 2,
+        "recovery_not_recovered_count": 2,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 0,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "PF_fusion": {
+        "position_rmse_m_mean": 3.140515484138863,
+        "position_rmse_m_sample_std": 0.09734305699564383,
+        "heading_rmse_rad_mean": 0.6082283840714119,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": 12.549680367451073,
+        "degenerate_packet_fraction_mean": 0.8144157157301748,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "gated_EKF": {
+        "position_rmse_m_mean": 2.942048230660165,
+        "position_rmse_m_sample_std": 0.17356646668685133,
+        "heading_rmse_rad_mean": 0.5891856172257991,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 0,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": 0.20852221087528908,
+        "false_negative_rate_mean": 0.9138717144107712
+      },
+      "oracle_EKF": {
+        "position_rmse_m_mean": 0.06284866386026641,
+        "position_rmse_m_sample_std": 0.014088328255280646,
+        "heading_rmse_rad_mean": 0.03867280487254355,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      }
+    },
+    "long_combined": {
+      "encoder_counts": {
+        "position_rmse_m_mean": 1.6820083459906967,
+        "position_rmse_m_sample_std": 0.06530900485337421,
+        "heading_rmse_rad_mean": 1.6919820181634297,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "fixed_EKF": {
+        "position_rmse_m_mean": 1.1824525662591479,
+        "position_rmse_m_sample_std": 0.05694401594976454,
+        "heading_rmse_rad_mean": 0.24460895933619722,
+        "recovery_already_within_threshold_count": 1,
+        "recovery_recovered_after_restoration_count": 3,
+        "recovery_not_recovered_count": 1,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 0,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "PF_fusion": {
+        "position_rmse_m_mean": 1.8563295724675657,
+        "position_rmse_m_sample_std": 0.21526950352874763,
+        "heading_rmse_rad_mean": 1.7350009272220466,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": null,
+        "mean_ESS_at_landmark_packet_mean": 5.22998303856894,
+        "degenerate_packet_fraction_mean": 0.9427124584445792,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      },
+      "gated_EKF": {
+        "position_rmse_m_mean": 3.754694749816577,
+        "position_rmse_m_sample_std": 0.6398588563651254,
+        "heading_rmse_rad_mean": 1.0306723204467407,
+        "recovery_already_within_threshold_count": 0,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 5,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 0,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": 0.318029863440252,
+        "false_negative_rate_mean": 0.9174861679216134
+      },
+      "oracle_EKF": {
+        "position_rmse_m_mean": 0.24088577368286712,
+        "position_rmse_m_sample_std": 0.10577773462086401,
+        "heading_rmse_rad_mean": 0.09638283558323334,
+        "recovery_already_within_threshold_count": 5,
+        "recovery_recovered_after_restoration_count": 0,
+        "recovery_not_recovered_count": 0,
+        "recovery_not_evaluable_count": 0,
+        "final_pose_inside95_mean": 1,
+        "mean_ESS_at_landmark_packet_mean": null,
+        "degenerate_packet_fraction_mean": null,
+        "false_positive_rate_mean": null,
+        "false_negative_rate_mean": null
+      }
+    }
+  },
+  "worst_three_cases_per_strategy": {
+    "encoder_counts": [
+      {
+        "scenario": "slip_accel_bias",
+        "mean_position_rmse_m": 6.906841222544156,
+        "sample_sd_m": null
+      },
+      {
+        "scenario": "slip_gyro_bias",
+        "mean_position_rmse_m": 6.906841222544156,
+        "sample_sd_m": null
+      },
+      {
+        "scenario": "slip_landmark_dropout",
+        "mean_position_rmse_m": 6.906841222544156,
+        "sample_sd_m": null
+      }
+    ],
+    "fixed_EKF": [
+      {
+        "scenario": "long_combined",
+        "mean_position_rmse_m": 1.1824525662591479,
+        "sample_sd_m": 0.05694401594976454
+      },
+      {
+        "scenario": "severe_combined",
+        "mean_position_rmse_m": 0.7681871325146877,
+        "sample_sd_m": 0.26324154035160263
+      },
+      {
+        "scenario": "temporary_multi_recovery",
+        "mean_position_rmse_m": 0.40761304356020894,
+        "sample_sd_m": 0.06998600173424206
+      }
+    ],
+    "PF_fusion": [
+      {
+        "scenario": "slip_landmark_dropout",
+        "mean_position_rmse_m": 4.665504376440454,
+        "sample_sd_m": 0.05035936672261096
+      },
+      {
+        "scenario": "slip_landmark_outliers",
+        "mean_position_rmse_m": 4.660688707439219,
+        "sample_sd_m": 0.06516421551540555
+      },
+      {
+        "scenario": "slip_accel_bias",
+        "mean_position_rmse_m": 4.54603175287275,
+        "sample_sd_m": 0.04910664639694924
+      }
+    ],
+    "gated_EKF": [
+      {
+        "scenario": "temporary_multi_recovery",
+        "mean_position_rmse_m": 6.382251547402587,
+        "sample_sd_m": 4.676727916506854
+      },
+      {
+        "scenario": "triple_failure",
+        "mean_position_rmse_m": 5.262944885228561,
+        "sample_sd_m": 3.570193711159311
+      },
+      {
+        "scenario": "long_combined",
+        "mean_position_rmse_m": 3.754694749816577,
+        "sample_sd_m": 0.6398588563651254
+      }
+    ],
+    "oracle_EKF": [
+      {
+        "scenario": "triple_failure_long",
+        "mean_position_rmse_m": 0.2674829485652261,
+        "sample_sd_m": 0.001675310265777458
+      },
+      {
+        "scenario": "temporary_multi_recovery_long",
+        "mean_position_rmse_m": 0.2557684401204859,
+        "sample_sd_m": 0.03566409944963896
+      },
+      {
+        "scenario": "long_combined",
+        "mean_position_rmse_m": 0.24088577368286712,
+        "sample_sd_m": 0.10577773462086401
+      }
+    ]
+  },
+  "gated_lower_mean_position_RMSE_cases": [
+    "gyro_landmark_outliers",
+    "slip_accel_bias",
+    "slip_gyro_bias",
+    "slip_landmark_dropout",
+    "slip_landmark_outliers"
+  ],
+  "gated_lower_mean_count": 5,
+  "total_scenarios": 26,
+  "raw_diagnostics": "results\\data\\stage_12_raw_diagnostics_20261024_200250_700636.csv",
+  "raw_diagnostics_sha256": "1366e008f5d144c662bb9dd79599b4da960c5e5a115b95a72b2c0736cd5dd26f",
+  "audit": "results\\data\\stage_12_final_acceptance_audit_20261024_200250_700636.json",
+  "audit_sha256": "265bbee932dffc485839d41faed2bff41673d16d95f111db6866676c2d3555bd",
+  "historical_integrity": "PASS",
+  "preserved_original_files": 10040,
+  "phase_wall_s": {
+    "physical_cache": 0.37503300001844764,
+    "training": 4.757640499970876,
+    "numerical_matrix": 198.7129527000361,
+    "visualization": 45.50072770001134,
+    "documentation": 0.003803799976594746,
+    "validation_attempt": 41.3374657999957
+  },
+  "active_invocations_wall_s": 309.71888570004376,
+  "png_count": 22,
+  "gif_count": 6,
+  "gif_frames": [
+    30,
+    30,
+    30,
+    30,
+    30,
+    30
+  ],
+  "interpretation": [
+    "Hard gating helps some outlier cases but can reject healthy post-restoration measurements and perform worse after coupled outages. These are measured outcomes, not corrected by retuning on evaluation seeds.",
+    "Accepted-only NIS after gating is selection-biased and is not evidence of covariance calibration. PF NIS is front-end only; compare channel mix carefully.",
+    "FPR/FNR are available-innovation metrics. Acceleration-only fault detection,missing-packet detection andnew-landmark outlier detection are not implemented and not counted as successful detections.",
+    "Latency is sensor-unreliability flag onset within active windows, not identification of a causal fault type; overlapping fault windows share a sensor diagnostic. Encoder latent sub-count injection may quantize out of the realized readout.",
+    "Oracle is explicitly offline exclusion using true corruption labels. It is not deployable or a guaranteed error bound. No automatic adaptive covariance strategy was implemented.",
+    "Restoration of data and localization recovery are separate; the latter requires both position and heading thresholds over1s. No GT state reset."
+  ],
+  "next_roadmap_stage": "Stage13 environment and trajectory experiments, not completed by this task",
+  "final_scientific_report_sha256": "95dea36f84c03b20c94c2c84f2e6f94e0147c948055c6908814c76704ba4784c"
+}

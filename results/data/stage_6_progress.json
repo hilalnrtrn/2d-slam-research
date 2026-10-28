@@ -1,0 +1,14 @@
+{
+  "manifest": "results\\data\\stage_6_manifest_20261024_200300_526719.json",
+  "status": "COMPLETED",
+  "counts": {
+    "PENDING": 0,
+    "RUNNING": 0,
+    "COMPLETED": 229,
+    "FAILED": 0
+  },
+  "next_exact_action": "Stage 6 accepted for declared roadmap parameter scope; next sequential roadmap stage is Stage 7 sensor degradation",
+  "resume_command": ".venv/Scripts/python.exe -B -m experiments.exp_05_fastslam_parameters",
+  "final_scientific_review": "results/data/stage_6_final_scientific_review_20261024_200300_526719.json",
+  "final_gate": "results\\data\\stage_6_final_gate_20261024_200300_526719.json"
+}

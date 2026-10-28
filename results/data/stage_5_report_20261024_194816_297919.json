@@ -1,0 +1,155 @@
+{
+  "id": "20261024_194816_297919",
+  "status": "COMPLETE_FOR_SUPPLIED_STAGE_5_SCOPE",
+  "replay_regression": "PASS: C/D/F exactly reproduce historical CSVs",
+  "matched_input_checks": "PASS",
+  "functional_checks": {
+    "10": "PASS: normalized finite nonnegative weights, finite poses/maps, symmetric PSD landmark covariances at every update",
+    "50": "PASS: normalized finite nonnegative weights, finite poses/maps, symmetric PSD landmark covariances at every update",
+    "100": "PASS: normalized finite nonnegative weights, finite poses/maps, symmetric PSD landmark covariances at every update"
+  },
+  "historical_integrity": "PASS: SHA256 unchanged",
+  "stage4_master": "results\\data\\stage_4_master_recovered_20261024_194816_297919.csv",
+  "stage5_master": "results\\data\\stage_5_master_20261024_194816_297919.csv",
+  "multiseed_statistics": [
+    {
+      "metric": "odometry_rmse_m",
+      "n": 5,
+      "mean_m": 0.045493139242903075,
+      "sample_std_m": 0.012722125342063722,
+      "population_std_m": 0.011379014833250899,
+      "min_m": 0.023628151327149155,
+      "max_m": 0.05458888856989125,
+      "seed_ids": "101 102 103 104 105"
+    },
+    {
+      "metric": "ekf_rmse_m",
+      "n": 5,
+      "mean_m": 0.025097427121761152,
+      "sample_std_m": 0.009817964780736106,
+      "population_std_m": 0.0087814546601699,
+      "min_m": 0.016460860672416686,
+      "max_m": 0.03729064014617052,
+      "seed_ids": "101 102 103 104 105"
+    },
+    {
+      "metric": "fastslam_rmse_m",
+      "n": 5,
+      "mean_m": 0.02881570827285635,
+      "sample_std_m": 0.01301689989208541,
+      "population_std_m": 0.01164266920600506,
+      "min_m": 0.011967286224473848,
+      "max_m": 0.04825945374651882,
+      "seed_ids": "101 102 103 104 105"
+    }
+  ],
+  "resampling_comparison": [
+    {
+      "run_id": "exp_4_0e_disabled_20261024_194821_205336",
+      "odometry_rmse_m": 0.015910348724275648,
+      "ekf_rmse_m": 0.02182962891261743,
+      "fastslam_rmse_m": 0.016614141322981873,
+      "final_fastslam_error_m": 0.03741897212547053,
+      "mean_neff": 14.776311228180912,
+      "resampling_count": 0,
+      "particle_count": 50,
+      "mean_pre_neff": 14.776311228180912,
+      "minimum_pre_neff": 1.1849221030895023
+    },
+    {
+      "run_id": "exp_4_0e_low_20261024_194822_216540",
+      "odometry_rmse_m": 0.015910348724275648,
+      "ekf_rmse_m": 0.02182962891261743,
+      "fastslam_rmse_m": 0.016974943957679713,
+      "final_fastslam_error_m": 0.03232923895147849,
+      "mean_neff": 34.102795601017874,
+      "resampling_count": 3,
+      "particle_count": 50,
+      "mean_pre_neff": 33.05363537588107,
+      "minimum_pre_neff": 8.658234998500008
+    },
+    {
+      "run_id": "exp_4_0e_high_20261024_194823_215101",
+      "odometry_rmse_m": 0.015910348724275648,
+      "ekf_rmse_m": 0.02182962891261743,
+      "fastslam_rmse_m": 0.017734458933957264,
+      "final_fastslam_error_m": 0.03594614891148728,
+      "mean_neff": 46.614096138728925,
+      "resampling_count": 13,
+      "particle_count": 50,
+      "mean_pre_neff": 45.078205042298634,
+      "minimum_pre_neff": 28.412622802296582
+    }
+  ],
+  "landmark_rmse_m": 0.07091516614667152,
+  "landmarks": [
+    {
+      "landmark_id": 1,
+      "error_m": 0.04033035764522545,
+      "covariance_trace_m2": 0.00018019978251137598,
+      "min_eigenvalue_m2": 5.8868894647633495e-05,
+      "squared_mahalanobis": 19.350821904274056,
+      "mean_x": 3.0377156363892075,
+      "mean_y": 6.985714744680305
+    },
+    {
+      "landmark_id": 2,
+      "error_m": 0.030990518691874715,
+      "covariance_trace_m2": 0.0003452516993495433,
+      "min_eigenvalue_m2": 5.54029592948343e-05,
+      "squared_mahalanobis": 15.396180619193307,
+      "mean_x": 8.004406556007373,
+      "mean_y": 9.03067563386379
+    },
+    {
+      "landmark_id": 3,
+      "error_m": 0.11493646102051615,
+      "covariance_trace_m2": 0.0005632227304861353,
+      "min_eigenvalue_m2": 6.85709994323352e-05,
+      "squared_mahalanobis": 64.51268634440606,
+      "mean_x": 13.044806123536077,
+      "mean_y": 4.105843286823447
+    },
+    {
+      "landmark_id": 4,
+      "error_m": 0.06571531853332409,
+      "covariance_trace_m2": 0.00015727850065135708,
+      "min_eigenvalue_m2": 6.621313387383884e-05,
+      "squared_mahalanobis": 58.33775896441712,
+      "mean_x": 7.065189214159721,
+      "mean_y": 1.008298761785607
+    }
+  ],
+  "limitations": [
+    "Synthetic range/bearing observations and ideal landmark IDs; no raw-LiDAR feature extraction or ambiguous association.",
+    "Historical FastSLAM likelihood omits Gaussian determinant normalization and initializes landmark covariance isotropically instead of propagating range/bearing Jacobians; conditional ellipses are diagnostic, not calibrated coverage claims.",
+    "Historical motion prior std 0.02 differs from injected relative odometry noise 0.08. Historical odometry uses Euler translation while GT/FastSLAM use arc integration.",
+    "Historical 116-step route turns positively only during steps 30\u201357; G repeats this route three times and is not a closed-loop test.",
+    "Particle snapshots/maps are after measurement update before resampling; historical pose estimate/ESS are after resampling. Particle slots do not represent persistent ancestry.",
+    "Historical CSV time labels lag elapsed time by 0.1 s; new plots explicitly add 0.1 s. Five seeds support descriptive statistics only.",
+    "The external 46-page roadmap was not present in this workspace; completion covers the supplied remaining requirements."
+  ],
+  "artifacts": [
+    "results\\data\\stage_4_master_recovered_20261024_194816_297919.csv",
+    "results\\data\\stage_5_landmarks_20261024_194816_297919.csv",
+    "results\\data\\stage_5_master_20261024_194816_297919.csv",
+    "results\\data\\stage_5_multiseed_20261024_194816_297919.csv",
+    "results\\figures\\4_0c_particles_20261024_194816_297919.png",
+    "results\\figures\\4_0d_weights_20261024_194816_297919.png",
+    "results\\figures\\4_0e_resampling_20261024_194816_297919.png",
+    "results\\figures\\4_0f_map_covariance_20261024_194816_297919.png",
+    "results\\figures\\4_0h_multiseed_20261024_194816_297919.png",
+    "results\\figures\\exp_4_0a_scientific_20261024_194816_297919.png",
+    "results\\figures\\exp_4_0b_scientific_20261024_194816_297919.gif",
+    "results\\figures\\exp_4_0b_scientific_20261024_194816_297919.png",
+    "results\\figures\\exp_4_0c_scientific_20261024_194816_297919.png",
+    "results\\figures\\exp_4_0d_scientific_20261024_194816_297919.png",
+    "results\\figures\\exp_4_0e_scientific_20261024_194816_297919.png",
+    "results\\figures\\exp_4_0f_scientific_20261024_194816_297919.png",
+    "results\\figures\\exp_4_0g_scientific_20261024_194816_297919.gif",
+    "results\\figures\\exp_4_0g_scientific_20261024_194816_297919.png",
+    "results\\figures\\exp_4_0h_scientific_20261024_194816_297919.png",
+    "results\\figures\\stage_4_multiseed_recovered_20261024_194816_297919.png",
+    "results\\figures\\stage_4_recovered_comparison_20261024_194816_297919.png"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "result": "PASS",
+  "accepted_sensor_realizations": 1200,
+  "estimator_evaluations": 4800,
+  "design_cells": 240,
+  "physically_invalid_pairings": [],
+  "continuous_collision_subpose_checks": 157351,
+  "landmark_visibility_checks": 386628,
+  "sensor_event_checks": 2729605,
+  "estimator_history_step_checks": 8398900,
+  "gate_checks": 3522693,
+  "particle_weight_frame_checks": 32370,
+  "raw_diagnostics": "results\\data\\stage_13_raw_geometry_diagnostics_20261024_203703_054385.csv",
+  "raw_diagnostics_sha256": "14db30dc23be1b358ccbb4a3128d4dc7de9b75aef07f959f626658af8b5b104a",
+  "unique_matched_raw_realizations": 825,
+  "raw_configured_rays": 7137790,
+  "raw_valid_returns": 7052582,
+  "common_ID_noise_groups": 54376,
+  "historical_integrity": "PASS",
+  "preserved_original_files": 11267,
+  "png_count": 24,
+  "gif_checks": [
+    {
+      "path": "results\\figures\\stage13_robot_open_sparse_corridor_traversal_clean_20261024_203703_054385.gif",
+      "frames": 27,
+      "all_frames_decodable": true,
+      "distinct_first_last": true
+    },
+    {
+      "path": "results\\figures\\stage13_robot_narrow_corridor_corridor_traversal_clean_20261024_203703_054385.gif",
+      "frames": 26,
+      "all_frames_decodable": true,
+      "distinct_first_last": true
+    },
+    {
+      "path": "results\\figures\\stage13_robot_L_corridor_corridor_traversal_clean_20261024_203703_054385.gif",
+      "frames": 26,
+      "all_frames_decodable": true,
+      "distinct_first_last": true
+    },
+    {
+      "path": "results\\figures\\stage13_robot_multiple_rooms_corridor_traversal_clean_20261024_203703_054385.gif",
+      "frames": 29,
+      "all_frames_decodable": true,
+      "distinct_first_last": true
+    },
+    {
+      "path": "results\\figures\\stage13_robot_symmetric_corridor_traversal_clean_20261024_203703_054385.gif",
+      "frames": 27,
+      "all_frames_decodable": true,
+      "distinct_first_last": true
+    },
+    {
+      "path": "results\\figures\\stage13_robot_open_sparse_long_mixed_temporary_multi_recovery_20261024_203703_054385.gif",
+      "frames": 26,
+      "all_frames_decodable": true,
+      "distinct_first_last": true
+    }
+  ],
+  "regressions": [
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_13_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"geometric_pairings\": 117,\n  \"checks\": [\n    \"point/finite-wall distance\",\n    \"deterministic9worlds and13route families\",\n    \"continuous swept-disc collision certificates\",\n    \"closed-route actual return geometry\",\n    \"invalid wall penetration rejected physically\",\n    \"nested4/12/24known-ID landmarks and clearance\",\n    \"door visibility vs occluded room visibility\",\n    \"common-ID/time noise invariant across density\",\n    \"raw sensor mounting/origins/endpoints\",\n    \"216predeclared design cells\"\n  ],\n  \"fusion\": \"PASS\",\n  \"faults\": \"PASS\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_12_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"checks\": [\n    \"half-open start/end and sensor identity\",\n    \"independent dropout vs explicitly correlated shared masks\",\n    \"fault/RW deterministic replay\",\n    \"q sqrt(dt) RW ensemble scaling\",\n    \"innovation rejection and automatic per-measurement readmission\",\n    \"runtime whitelist excludes GT/fault/oracle labels\",\n    \"all four recovery classes with position AND heading1s window\",\n    \"26scenario coverage\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_11_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"checks\": [\n    \"constant acceleration and frame rotation\",\n    \"gyro scalar Kalman oracle/Joseph covariance\",\n    \"joint landmark initialization with cross covariance/no duplicate first update\",\n    \"encoder+explicit nonholonomic Jacobian finite differences\",\n    \"zero-covariance particle motion adapter\",\n    \"deterministic replay and symmetric PSD\",\n    \"25Hz integer pulse reconstruction quantizes physical shaft phase, retains fractional accumulation\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_10_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"checks\": [\n    \"zero motion\",\n    \"constant omega/acceleration\",\n    \"body-world-sensor transforms\",\n    \"offset tangential/centripetal terms\",\n    \"bias signs and10s analytical integration\",\n    \"white sample STD across rates\",\n    \"RW q sqrt(dt) ensemble variance\",\n    \"temporary/full dropout and restoration\",\n    \"deterministic replay\",\n    \"invalid/nonfinite parameter rejection\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_9_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"checks\": [\n    \"Straight/rotation wheel kinematics, forward/reverse pulse signs\",\n    \"Exact stable constant-curvature integration and straight limit\",\n    \"Cumulative integer count conversion, fractional accumulation, bounded quantization without per-step rounding drift\",\n    \"Positive traction-loss slip, left/right ground heading signs, encoder overtravel, shafts independent of slip\",\n    \"Calibration/measurement changes do not leak into ground truth; exact integer-count estimator inputs\",\n    \"Deterministic independent random streams, intermittent boundaries, invalid slip rejection\",\n    \"No-observation integration proves SLAM receives decoded counts, not actual slipped ground motion\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_8_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"checks\": [\n    \"Nonzero mount SE(2), yaw, physical ray origin; analytical vertical wall distance10.5m\",\n    \"Independent corridor views1.7/2.3m, maximum range and missing returns\",\n    \"Analytical overlapping FOV union; periodic360deg without duplicate endpoint; unique physical IDs\",\n    \"Determinism, independent sensor noise, source-key deduplication, disable/enable/recovery\",\n    \"Mount-specific landmark FOV/range/line-of-sight and native source identity\",\n    \"Native observation/inverse Jacobians: robot pose, landmark and sensor covariance; numerical finite-difference oracle\",\n    \"Zero-extrinsic FastSLAM adapter equals protected corrected core, including full Gaussian weights\",\n    \"Nonzero-extrinsic Gaussian logdet/conditional EKF against independent scalar oracle\",\n    \"Extrinsic EKF correlated landmark initialization and Joseph correction; joint PSD\"\n  ],\n  \"protected_core_mathematics\": {\n    \"result\": \"PASS\",\n    \"checks\": [\n      \"Jacobian initialization, symmetry, PSD; finite before/after landmarks\",\n      \"Full Gaussian analytical weights including particle-dependent logdet; scalar EKF oracle\",\n      \"Bearing innovation wrapping\",\n      \"Nonfinite x/y/theta/weights/means/covariances detected separately\",\n      \"Indefinite landmark and singular innovation covariances explicitly rejected\",\n      \"Deterministic sequence; systematic resampling normalization and independent map copies\"\n    ]\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_7_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"adapter_checks\": [\n    \"Clean identity and natural no-return preservation\",\n    \"Signed range/bearing bias and angle wrapping\",\n    \"Reproducible independent RNG streams; measured Gaussian/mask statistics; explicit gross-error flags\",\n    \"100% dropout and invalid-range censoring explicitly labeled\",\n    \"Failure interval boundaries/recovery; prediction continues while maps/weights remain unchanged without updates\"\n  ],\n  \"corrected_fastslam_tests\": {\n    \"result\": \"PASS\",\n    \"checks\": [\n      \"Jacobian initialization, symmetry, PSD; finite before/after landmarks\",\n      \"Full Gaussian analytical weights including particle-dependent logdet; scalar EKF oracle\",\n      \"Bearing innovation wrapping\",\n      \"Nonfinite x/y/theta/weights/means/covariances detected separately\",\n      \"Indefinite landmark and singular innovation covariances explicitly rejected\",\n      \"Deterministic sequence; systematic resampling normalization and independent map copies\"\n    ]\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_6_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"checks\": [\n    \"Jacobian initialization, symmetry, PSD; finite before/after landmarks\",\n    \"Full Gaussian analytical weights including particle-dependent logdet; scalar EKF oracle\",\n    \"Bearing innovation wrapping\",\n    \"Nonfinite x/y/theta/weights/means/covariances detected separately\",\n    \"Indefinite landmark and singular innovation covariances explicitly rejected\",\n    \"Deterministic sequence; systematic resampling normalization and independent map copies\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_4_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "Stage 4 validation: PASS (prediction, expansion, initialization, correction, symmetry, finiteness, wrapping)\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.exp_00_simulator_validation",
+        "--experiment",
+        "0.1"
+      ],
+      "exit_code": 0,
+      "stdout": "Expected pose:   (2.000000, 0.000000, 0.000000)\nCalculated pose: (2.000000, 0.000000, 0.000000)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\n",
+      "stderr": "C:\\Projects\\2d-slam-research\\experiments\\exp_00_simulator_validation.py:115: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown\n  plt.show()\n"
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.exp_00_simulator_validation",
+        "--experiment",
+        "0.2"
+      ],
+      "exit_code": 0,
+      "stdout": "Experiment 0.2 - Left turn (+0.785398 rad/s)\nInitial pose:    (0.000000, 0.000000, 0.000000)\nExpected pose:   (1.273240, 1.273240, 1.570796)\nCalculated pose: (1.273240, 1.273240, 1.570796)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\nExperiment 0.2 - Right turn (-0.785398 rad/s)\nInitial pose:    (0.000000, 0.000000, 0.000000)\nExpected pose:   (1.273240, -1.273240, -1.570796)\nCalculated pose: (1.273240, -1.273240, -1.570796)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\n",
+      "stderr": "C:\\Projects\\2d-slam-research\\experiments\\exp_00_simulator_validation.py:153: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown\n  plt.show()\n"
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.exp_00_simulator_validation",
+        "--experiment",
+        "0.3"
+      ],
+      "exit_code": 0,
+      "stdout": "Experiment 0.3 - Square Trajectory\nInitial pose:    (0.000000, 0.000000, 0.000000)\nExpected pose:   (0.000000, 0.000000, 0.000000)\nCalculated pose: (0.000000, 0.000000, 0.000000)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\nSide length: 1.0 m\nTurn per corner: 90.0 degrees at 1.570796 rad/s for 1.0 s\n",
+      "stderr": "C:\\Projects\\2d-slam-research\\experiments\\exp_00_simulator_validation.py:201: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown\n  plt.show()\n"
+    }
+  ],
+  "analytical_validation": {
+    "result": "PASS",
+    "geometric_pairings": 117,
+    "checks": [
+      "point/finite-wall distance",
+      "deterministic9worlds and13route families",
+      "continuous swept-disc collision certificates",
+      "closed-route actual return geometry",
+      "invalid wall penetration rejected physically",
+      "nested4/12/24known-ID landmarks and clearance",
+      "door visibility vs occluded room visibility",
+      "common-ID/time noise invariant across density",
+      "raw sensor mounting/origins/endpoints",
+      "216predeclared design cells"
+    ],
+    "fusion": "PASS",
+    "faults": "PASS"
+  },
+  "acceptance": {
+    "roadmap_environments_and_random_route": "PASS",
+    "all_mandatory_nominal_pairings": "PASS",
+    "physical_variants_or_explicit_exclusions": "PASS",
+    "actual_continuous_collision_free_motion": "PASS",
+    "landmark_geometry_occlusion_and_known_IDs": "PASS",
+    "raw_landmark_tracks_separate": "PASS",
+    "frozen_Stage12_gates_no_GT_tuning": "PASS",
+    "Stage12_profiles_across_worlds": "PASS",
+    "five_seed_statistics": "PASS",
+    "masters_manifests": "PASS",
+    "24PNG_6GIF": "PASS",
+    "four_append_only_docs": "PASS",
+    "historical_integrity": "PASS",
+    "regressions": "PASS",
+    "zero_pending_failed": "PASS"
+  },
+  "artifact_sha256": {
+    "results\\data\\stage_13_master_20261024_203703_054385.json": "dcc30c329d640d9f579ec1cb2aaaea25c33dacbb716c2f529565d2edc91fffcc",
+    "results\\data\\stage_13_environment_geometry_manifest_20261024_203703_054385.json": "1703b94d3fdcb6f758dc7e7e94b0b1342af826deeebe215df685461af06a4d05",
+    "results\\data\\stage_13_trajectory_configuration_manifest_20261024_203703_054385.json": "e126dc060b388b65b25a5a1f3dc9bb2e92a1b21abeb5c2efd95f3d6716be52b8",
+    "results\\data\\stage_13_landmark_distribution_manifest_20261024_203703_054385.json": "05c4b65390fd54d1060484b9d33301dad275ac6494ca0d021764e5666d9d644e",
+    "results\\data\\stage_13_sensor_failure_configuration_manifest_20261024_203703_054385.json": "2341d087aaaa3e2ea2e9d6acbffa34d25197643ae715f4050b5f69519c0bbb4c",
+    "results\\data\\stage_13_master_20261024_203703_054385.csv": "15832f62806a0338053088a439bd659d7c4f8a6d00532e4f846b5e350fef8d25",
+    "results\\data\\stage_13_multiseed_statistics_20261024_203703_054385.csv": "0ec3cd5f9efa1b4405098ef874aae1a5f0f755b421bba00cdb04dd62810b18d5",
+    "results\\data\\stage_13_post_restoration_gating_20261024_203703_054385.csv": "4d20d09a613a6941112ba8b2c22fbf8d23f7cc674034558733b3932a0e7754f3",
+    "results\\figures\\stage13_01_20261024_203703_054385.png": "6181bf56d6082e8df5815ff98c7441640d186b8b3f0b635a6a6a73674869fdd2",
+    "results\\figures\\stage13_02_20261024_203703_054385.png": "b41eabe45e073358dfdad3fe473ff9bf90a42158aff3a751afa989c4c3c138fc",
+    "results\\figures\\stage13_03_20261024_203703_054385.png": "453653673886f1a4293f1a37cb0d549f8dc516b4292acf127c36fd6a3ef3739b",
+    "results\\figures\\stage13_04_20261024_203703_054385.png": "1c5fcb3d291dfcd08f3be3796343d16fac42022b80feaee20a090c4ae4143031",
+    "results\\figures\\stage13_05_20261024_203703_054385.png": "ae3c6555ffa1c0145f5136c1196d130a5058545c0d48e453259f17dbec6d2f0f",
+    "results\\figures\\stage13_06_20261024_203703_054385.png": "c596352a073d41bf9d9f422516ca86aa2b1741d52ce15ce533f7ae0c04ce9125",
+    "results\\figures\\stage13_07_20261024_203703_054385.png": "fc3a32ab0cfd1d91f48a43ea3a92a9508f9581f24ecff3cb80e0e4f3f011d851",
+    "results\\figures\\stage13_08_20261024_203703_054385.png": "280c2901875f06386000d37996e35b33d38bd174b23588f5a6e59563b4b103f3",
+    "results\\figures\\stage13_09_20261024_203703_054385.png": "70ac260090dc30308dc1f289fd24c163321fdbab6f3c04f1dc3df5f98ad49fab",
+    "results\\figures\\stage13_10_20261024_203703_054385.png": "ff440909beb7621268c96bd510ee921b4883bae29bb343ad4ad798bda01e49d5",
+    "results\\figures\\stage13_11_20261024_203703_054385.png": "8eb5d9da0963c2712e6b28578e86e74ebf4fc4d85efc9bd1bf5f484478933585",
+    "results\\figures\\stage13_12_20261024_203703_054385.png": "b48c36fe0ba6329a7614babc229d3ebda5be721903806993b74cdd23566e0205",
+    "results\\figures\\stage13_13_20261024_203703_054385.png": "d57d50d3bd492c03770676ee40da43290407fb2a72d43e85e384b85f07c12db3",
+    "results\\figures\\stage13_14_20261024_203703_054385.png": "5e5f1ca3567e05399812983d1ca3f6b790718dc051491bc7d4dbea19cb1af7ff",
+    "results\\figures\\stage13_15_20261024_203703_054385.png": "cafd7b2cad71b9688faec1574082ba3a1f65b08add4ca8e90c729c7d8773d0d8",
+    "results\\figures\\stage13_16_20261024_203703_054385.png": "ee7bf5ac87cd32214742d9a24b588034680f00efbd35baa31fa1fc8484e3d453",
+    "results\\figures\\stage13_17_20261024_203703_054385.png": "376da1b3e9b049037d616e41a7233ed34806e67d05a45c5ca45be76d859968e4",
+    "results\\figures\\stage13_18_20261024_203703_054385.png": "a34a61660fc63d1c6873ccdc3177fd82858dfc75535651e5de8ffe537b960548",
+    "results\\figures\\stage13_19_20261024_203703_054385.png": "c29bfe9006816b0e8adbf7f101c157086b29f6541d2b9902ab63c417567490b7",
+    "results\\figures\\stage13_20_20261024_203703_054385.png": "4ff10f5424f63cc480b2b860a49105074952a8f114eb3a72d7e46d5c28df2284",
+    "results\\figures\\stage13_21_20261024_203703_054385.png": "6f3a8d52b1039e506c8d919e0f4591e74632271b3b355a07fb591ac9437f7321",
+    "results\\figures\\stage13_22_20261024_203703_054385.png": "a6c653bf54c6388da133a4820f764656cf3823f1909e0a31c57b89a251d57dcb",
+    "results\\figures\\stage13_23_20261024_203703_054385.png": "e6716034433e681d069c3b7f131de38bb3e6e70dade94ed81ab176098ee6ad91",
+    "results\\figures\\stage13_24_20261024_203703_054385.png": "c37859a46ecc64bde28a716440e36a63bd6754e199a47bc85a1b8cf628c2af92",
+    "results\\figures\\stage13_robot_open_sparse_corridor_traversal_clean_20261024_203703_054385.gif": "67b250de281d38f3ecb42a94d2f9682ac0878fecdb622b1e4f7852b71b27730e",
+    "results\\figures\\stage13_robot_narrow_corridor_corridor_traversal_clean_20261024_203703_054385.gif": "9c01d92893471e268254e60d921cdd06238d1cd7a16297c987df2d62d4c06144",
+    "results\\figures\\stage13_robot_L_corridor_corridor_traversal_clean_20261024_203703_054385.gif": "7afc985b21c990c8de5438df587735b0f455294aee512b25245023e6b530e5c5",
+    "results\\figures\\stage13_robot_multiple_rooms_corridor_traversal_clean_20261024_203703_054385.gif": "a8413730ea11c1b18343ae9e1734fe255da18056cefb6e26ebdb07342e32a4c0",
+    "results\\figures\\stage13_robot_symmetric_corridor_traversal_clean_20261024_203703_054385.gif": "959fd89d00a9a47dce28590d77efa9e9e896d11906a17d5a39119db1b7bfa201",
+    "results\\figures\\stage13_robot_open_sparse_long_mixed_temporary_multi_recovery_20261024_203703_054385.gif": "190bf99d4a11de93a2babc8f8ddbf58ee783493ebd924f0646b071c730856c37",
+    "results\\data\\stage_13_scientific_report_20261024_203703_054385.md": "7663ff20cb96c8b6c1c3f04b839e3b27afaf1d1693ba323f7e7d03d43087f446"
+  }
+}

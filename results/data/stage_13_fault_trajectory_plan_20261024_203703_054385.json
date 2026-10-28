@@ -1,0 +1,156 @@
+{
+  "cells": [
+    {
+      "environment": "open_sparse",
+      "trajectory": "spin",
+      "landmark_mode": "moderate",
+      "condition": "encoder_calibration"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "spin",
+      "landmark_mode": "moderate",
+      "condition": "symmetric_slip"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "circle",
+      "landmark_mode": "moderate",
+      "condition": "encoder_calibration"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "circle",
+      "landmark_mode": "moderate",
+      "condition": "symmetric_slip"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "square",
+      "landmark_mode": "moderate",
+      "condition": "encoder_calibration"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "square",
+      "landmark_mode": "moderate",
+      "condition": "symmetric_slip"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "figure_eight",
+      "landmark_mode": "moderate",
+      "condition": "encoder_calibration"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "figure_eight",
+      "landmark_mode": "moderate",
+      "condition": "symmetric_slip"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "S_shape",
+      "landmark_mode": "moderate",
+      "condition": "encoder_calibration"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "S_shape",
+      "landmark_mode": "moderate",
+      "condition": "symmetric_slip"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "zigzag",
+      "landmark_mode": "moderate",
+      "condition": "encoder_calibration"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "zigzag",
+      "landmark_mode": "moderate",
+      "condition": "symmetric_slip"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "corridor_traversal",
+      "landmark_mode": "moderate",
+      "condition": "encoder_calibration"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "corridor_traversal",
+      "landmark_mode": "moderate",
+      "condition": "symmetric_slip"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "repeated_turns",
+      "landmark_mode": "moderate",
+      "condition": "encoder_calibration"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "repeated_turns",
+      "landmark_mode": "moderate",
+      "condition": "symmetric_slip"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "long_mixed",
+      "landmark_mode": "moderate",
+      "condition": "encoder_calibration"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "long_mixed",
+      "landmark_mode": "moderate",
+      "condition": "symmetric_slip"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "return_to_start",
+      "landmark_mode": "moderate",
+      "condition": "encoder_calibration"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "return_to_start",
+      "landmark_mode": "moderate",
+      "condition": "symmetric_slip"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "revisit",
+      "landmark_mode": "moderate",
+      "condition": "encoder_calibration"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "revisit",
+      "landmark_mode": "moderate",
+      "condition": "symmetric_slip"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "random_walk",
+      "landmark_mode": "moderate",
+      "condition": "encoder_calibration"
+    },
+    {
+      "environment": "open_sparse",
+      "trajectory": "random_walk",
+      "landmark_mode": "moderate",
+      "condition": "symmetric_slip"
+    }
+  ],
+  "purpose": "Required trajectory amplification question; full13family calibration/slip sweep including existing straight cells, not selected by estimator performance.",
+  "frozen_estimator_source_sha256": {
+    "simulator/environment_catalog.py": "915e672d85d82e3eded38192a57b15bc718e6e26556b245d563dd26e478cd0df",
+    "simulator/trajectory_catalog.py": "56758156f577ef210c6929299902f1870c219db56069adc24e58a954c8cf0af1",
+    "experiments/stage_13_inputs.py": "43703203cce17d647725be55f11398fa386ab362206ba21164c8461fb16208f7",
+    "experiments/stage_13_engine.py": "a8ff804a210c3e1d9b5ce9abb3c98878e79f2e1507b8920b855b818e2fc81ed6"
+  },
+  "threshold_training": "results\\data\\stage_12_threshold_training_20261024_200250_700636.json"
+}

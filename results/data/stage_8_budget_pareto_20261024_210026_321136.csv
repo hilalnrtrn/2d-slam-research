@@ -1,0 +1,4 @@
+configuration,runtime_s,position_rmse_m,pareto_efficient,scope
+budget_single360,0.33326461999999996,0.028849214303672634,True,Only three120raw-beam/360deg configurations; B observation counts not forced equal
+budget_dual,0.3126019800000001,0.03595579134605135,True,Only three120raw-beam/360deg configurations; B observation counts not forced equal
+budget_triple,0.31398390000000004,0.03405430332907128,True,Only three120raw-beam/360deg configurations; B observation counts not forced equal

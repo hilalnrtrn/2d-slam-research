@@ -1,0 +1,8 @@
+# Reference versions used for the Windows Python 3.13.3 publication check.
+# This is a targeted constraint set, not a full environment export or lockfile.
+numpy==2.5.4
+matplotlib==3.11.2
+pandas==3.1.0
+pillow==13.0.0
+fonttools==4.67.0
+tzdata==2026.5

@@ -1,0 +1,96 @@
+{
+  "checks": {
+    "protected_and_historical_sha256": "PASS",
+    "4_0c_diagnostic": "PASS: weight/ESS identity, threshold decisions, resets, event counts, CSV RMSE",
+    "4_0d_diagnostic": "PASS: weight/ESS identity, threshold decisions, resets, event counts, CSV RMSE",
+    "4_0f_diagnostic": "PASS: weight/ESS identity, threshold decisions, resets, event counts, CSV RMSE",
+    "4_0e_disabled": "PASS: weight/ESS identity, threshold decisions, resets, event counts, CSV RMSE",
+    "4_0e_low": "PASS: weight/ESS identity, threshold decisions, resets, event counts, CSV RMSE",
+    "4_0e_high": "PASS: weight/ESS identity, threshold decisions, resets, event counts, CSV RMSE",
+    "functional_n10": "PASS: weight/ESS identity, threshold decisions, resets, event counts, CSV RMSE",
+    "functional_n50": "PASS: weight/ESS identity, threshold decisions, resets, event counts, CSV RMSE",
+    "functional_n100": "PASS: weight/ESS identity, threshold decisions, resets, event counts, CSV RMSE",
+    "results\\figures\\exp_4_0b_scientific_20261024_194816_297919.gif": "PASS: distinct first/last frames",
+    "results\\figures\\exp_4_0g_scientific_20261024_194816_297919.gif": "PASS: distinct first/last frames"
+  },
+  "regressions": [
+    {
+      "command": [
+        "C:\\Projects\\2d-slam-research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "experiments.stage_5_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "Stage 5 FastSLAM core validation: PASS\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Projects\\2d-slam-research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "experiments.stage_4_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "Stage 4 validation: PASS (prediction, expansion, initialization, correction, symmetry, finiteness, wrapping)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Projects\\2d-slam-research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "experiments.exp_00_simulator_validation",
+        "--experiment",
+        "0.1"
+      ],
+      "exit_code": 0,
+      "stdout": "Expected pose:   (2.000000, 0.000000, 0.000000)\nCalculated pose: (2.000000, 0.000000, 0.000000)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\n",
+      "stderr": "C:\\Projects\\2d-slam-research\\experiments\\exp_00_simulator_validation.py:115: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown\n  plt.show()\n"
+    },
+    {
+      "command": [
+        "C:\\Projects\\2d-slam-research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "experiments.exp_00_simulator_validation",
+        "--experiment",
+        "0.2"
+      ],
+      "exit_code": 0,
+      "stdout": "Experiment 0.2 - Left turn (+0.785398 rad/s)\nInitial pose:    (0.000000, 0.000000, 0.000000)\nExpected pose:   (1.273240, 1.273240, 1.570796)\nCalculated pose: (1.273240, 1.273240, 1.570796)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\nExperiment 0.2 - Right turn (-0.785398 rad/s)\nInitial pose:    (0.000000, 0.000000, 0.000000)\nExpected pose:   (1.273240, -1.273240, -1.570796)\nCalculated pose: (1.273240, -1.273240, -1.570796)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\n",
+      "stderr": "C:\\Projects\\2d-slam-research\\experiments\\exp_00_simulator_validation.py:153: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown\n  plt.show()\n"
+    },
+    {
+      "command": [
+        "C:\\Projects\\2d-slam-research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "experiments.exp_00_simulator_validation",
+        "--experiment",
+        "0.3"
+      ],
+      "exit_code": 0,
+      "stdout": "Experiment 0.3 - Square Trajectory\nInitial pose:    (0.000000, 0.000000, 0.000000)\nExpected pose:   (0.000000, 0.000000, 0.000000)\nCalculated pose: (0.000000, 0.000000, 0.000000)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\nSide length: 1.0 m\nTurn per corner: 90.0 degrees at 1.570796 rad/s for 1.0 s\n",
+      "stderr": "C:\\Projects\\2d-slam-research\\experiments\\exp_00_simulator_validation.py:201: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown\n  plt.show()\n"
+    }
+  ],
+  "particle_distribution": {
+    "initial_rms_spread_m": 0.0012114980279589354,
+    "final_rms_spread_m": 0.010143985959712944,
+    "final_preupdate_estimate_error_m": 0.02900836099001329
+  },
+  "conditional_ellipse_diagnostic": {
+    "inside_95_percent_ellipse": 0,
+    "landmark_count": 4,
+    "interpretation": "Single-map conditional ellipse diagnostic is overconfident here; not a frequentist coverage estimate."
+  },
+  "artifacts": [
+    "results\\data\\4_0c_distribution_analysis_20261024_194816_297919.csv",
+    "results\\figures\\4_0c_distribution_analysis_20261024_194816_297919.png",
+    "results\\data\\4_0f_covariance_evolution_20261024_194816_297919.csv",
+    "results\\figures\\4_0f_covariance_evolution_20261024_194816_297919.png"
+  ],
+  "result": "PASS"
+}

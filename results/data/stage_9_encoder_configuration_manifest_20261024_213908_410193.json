@@ -1,0 +1,632 @@
+{
+  "configurations": [
+    {
+      "name": "clean_high",
+      "family": "clean",
+      "experiment_id": "8.1",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "resolution_low",
+      "family": "resolution",
+      "experiment_id": "8.2",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 12,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "resolution_medium",
+      "family": "resolution",
+      "experiment_id": "8.2",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 90,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "radius_left_under",
+      "family": "radius",
+      "experiment_id": "8.4",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.0475,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "radius_left_over",
+      "family": "radius",
+      "experiment_id": "8.4",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.052500000000000005,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "radius_right_under",
+      "family": "radius",
+      "experiment_id": "8.4",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.0475,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "radius_right_over",
+      "family": "radius",
+      "experiment_id": "8.4",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.052500000000000005,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "wheelbase_under",
+      "family": "wheelbase",
+      "experiment_id": "8.5",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.285,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "wheelbase_over",
+      "family": "wheelbase",
+      "experiment_id": "8.5",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.315,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "pulse_noise_0.5",
+      "family": "pulse_noise",
+      "experiment_id": "8.14",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.5,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": true
+    },
+    {
+      "name": "pulse_noise_1.0",
+      "family": "pulse_noise",
+      "experiment_id": "8.14",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 1.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": true
+    },
+    {
+      "name": "motor_noise",
+      "family": "motor_noise",
+      "experiment_id": "8.14",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.01
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": true
+    },
+    {
+      "name": "symmetric_0.05",
+      "family": "symmetric",
+      "experiment_id": "8.6",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.05,
+        "right": 0.05
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "symmetric_0.1",
+      "family": "symmetric",
+      "experiment_id": "8.6",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.1,
+        "right": 0.1
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "symmetric_0.2",
+      "family": "symmetric",
+      "experiment_id": "8.6",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.2,
+        "right": 0.2
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "symmetric_0.4",
+      "family": "symmetric",
+      "experiment_id": "8.6",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.4,
+        "right": 0.4
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "left_slip",
+      "family": "left_slip",
+      "experiment_id": "8.7",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.2,
+        "right": 0.0
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "right_slip",
+      "family": "right_slip",
+      "experiment_id": "8.8",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.0,
+        "right": 0.2
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "unequal_slip",
+      "family": "unequal",
+      "experiment_id": "8.9",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.1,
+        "right": 0.3
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "varying_slip",
+      "family": "varying",
+      "experiment_id": "8.10",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "varying",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "intermittent_severe",
+      "family": "intermittent",
+      "experiment_id": "8.10",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "intermittent",
+        "left": 0.75,
+        "right": 0.45
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "severe_symmetric",
+      "family": "severe",
+      "experiment_id": "8.11",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.8,
+        "right": 0.8
+      },
+      "physical_stochastic": false
+    },
+    {
+      "name": "random_slip",
+      "family": "random_slip",
+      "experiment_id": "8.10",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.05,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "random_events",
+        "left": 0.0,
+        "right": 0.0
+      },
+      "physical_stochastic": true
+    },
+    {
+      "name": "combined",
+      "family": "combined",
+      "experiment_id": "8.12",
+      "encoder": {
+        "left_radius_m": 0.05,
+        "right_radius_m": 0.05,
+        "actual_wheelbase_m": 0.3,
+        "command_left_radius_m": 0.05,
+        "command_right_radius_m": 0.05,
+        "nominal_wheelbase_m": 0.3,
+        "calibrated_left_radius_m": 0.0525,
+        "calibrated_right_radius_m": 0.05,
+        "calibrated_wheelbase_m": 0.3,
+        "pulses_per_revolution": 1024,
+        "quadrature_factor": 4,
+        "pulse_noise_std_counts": 0.0,
+        "motor_relative_std": 0.0
+      },
+      "slip": {
+        "kind": "constant",
+        "left": 0.2,
+        "right": 0.1
+      },
+      "physical_stochastic": false
+    }
+  ],
+  "hardware": "Selected simulation values, not a measured device:50mm physical radii,300mm true/controller track, PPR12/90/1024 and quadrature4=>48/360/4096 counts per rev; calibration\u00b15%.",
+  "slip_sign": "Positive rho means signed ground wheel travel=r*actual_shaft_rotation*(1-rho); shafts and encoder pulses do not measure traction loss.",
+  "count_noise": "Independent rounded Gaussian count errors per increment accumulate as missed/extra edges; requested continuous sigma and actual discrete RMS both recorded.",
+  "world": "Shared empty wall boundary[-35,-35]..[40,40] for actual LiDAR visualization, max range60m. Landmark model unchanged robot-center max10m/FOV270deg,range sigma0.05m/bearing sigma0.03rad."
+}

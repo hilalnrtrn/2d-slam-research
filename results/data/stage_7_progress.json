@@ -1,0 +1,13 @@
+{
+  "manifest": "results\\data\\stage_7_manifest_20261024_202600_653517.json",
+  "status": "COMPLETED",
+  "counts": {
+    "PENDING": 0,
+    "RUNNING": 0,
+    "COMPLETED": 280,
+    "FAILED": 0
+  },
+  "resume_command": ".venv/Scripts/python.exe -B -m experiments.exp_06_sensor_degradation --suite",
+  "next_exact_action": "Stage7 sensor-degradation scope accepted with measured limitations; next sequential roadmap stage8 is multi-LiDAR, not started",
+  "final_scientific_review": "results\\data\\stage_7_final_scientific_review_20261024_202600_653517.json"
+}

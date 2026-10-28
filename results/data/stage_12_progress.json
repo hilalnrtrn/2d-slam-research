@@ -1,0 +1,14 @@
+{
+  "manifest": "results\\data\\stage_12_manifest_20261024_200250_700636.json",
+  "status": "COMPLETED",
+  "counts": {
+    "PENDING": 0,
+    "RUNNING": 0,
+    "COMPLETED": 130,
+    "FAILED": 0
+  },
+  "next_exact_action": "Stage12 accepted with documented limitations; next sequential roadmapStage13 environment and trajectory experiments, not completed.",
+  "resume_command": ".venv/Scripts/python.exe -B -m experiments.exp_11_combined_failures --suite",
+  "final_scientific_review": "results\\data\\stage_12_final_scientific_review_20261024_200250_700636.json",
+  "visual_verification": "results\\data\\stage_12_visual_verification_20261024_200250_700636.json"
+}

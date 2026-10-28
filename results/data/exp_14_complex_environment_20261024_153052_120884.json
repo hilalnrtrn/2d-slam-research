@@ -1,0 +1,62 @@
+{
+  "purpose": "Inspect nearest ray returns in a bounded multi-obstacle environment",
+  "environment": {
+    "boundary_m": [
+      0.0,
+      0.0,
+      10.0,
+      8.0
+    ],
+    "obstacle_rectangles_m": [
+      [
+        3.0,
+        1.0,
+        4.0,
+        4.0
+      ],
+      [
+        6.0,
+        5.0,
+        8.0,
+        6.0
+      ],
+      [
+        6.0,
+        1.0,
+        7.0,
+        2.5
+      ]
+    ]
+  },
+  "robot_initial_pose": [
+    1.0,
+    1.0,
+    0.4363323129985824
+  ],
+  "trajectory": [
+    [
+      1.0,
+      1.0,
+      0.4363323129985824
+    ]
+  ],
+  "lidar": {
+    "field_of_view_rad": 6.283185307179586,
+    "ray_count": 120,
+    "angular_resolution_rad": 0.05279987653092089,
+    "max_range_m": 8.0
+  },
+  "metrics": {
+    "ray_count": 120,
+    "valid_count": 115,
+    "no_hit_count": 5,
+    "minimum_valid_distance_m": 1.0000970762874328,
+    "maximum_valid_distance_m": 7.86926218374794,
+    "average_valid_distance_m": 2.311490994579874
+  },
+  "maximum_hit_to_wall_distance_m": 2.5989654674417885e-15,
+  "measurement_runtime_s_excludes_rendering": 0.0006991999689489603,
+  "result": "PASS",
+  "experiment_id": "exp_14_complex_environment",
+  "run_id": "exp_14_complex_environment_20261024_153052_120884"
+}

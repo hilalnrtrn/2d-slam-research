@@ -1,0 +1,13 @@
+{
+  "manifest": "results\\data\\stage_10_manifest_20261024_190758_124569.json",
+  "status": "COMPLETED",
+  "counts": {
+    "PENDING": 0,
+    "RUNNING": 0,
+    "COMPLETED": 504,
+    "FAILED": 0
+  },
+  "next_exact_action": "Stage10 accepted with documented planar/exposure/IMU-only limitations. Next sequential roadmap stage11 sensor fusion, not started.",
+  "resume_command": ".venv/Scripts/python.exe -B -m experiments.exp_09_imu --suite",
+  "final_scientific_review": "results\\data\\stage_10_final_scientific_review_20261024_190758_124569.json"
+}

@@ -1,0 +1,41 @@
+{
+  "result": "PASS",
+  "suite_id": "20261024_202600_653517",
+  "required_runs_remaining": 0,
+  "visual_review": "All18 PNGs and six representative GIF mid-frames visually inspected. Missing returns shown as directional dashed stubs, not invented endpoints. Two-track labels and actual particle zoom are visible. All GIF frames decoded by acceptance audit.",
+  "baseline_mean_position_rmse_m": 0.027421420559730354,
+  "outlier20_mean_fraction_steps_ess_below_0_1N": 0.4456896551724137,
+  "dropout40_mean_fraction_steps_ess_below_0_1N": 0.0,
+  "nominal95_ellipse_counts": {
+    "clean": {
+      "inside": 4,
+      "total": 20
+    },
+    "failure_permanent": {
+      "inside": 20,
+      "total": 20
+    },
+    "outlier_0.2": {
+      "inside": 0,
+      "total": 20
+    },
+    "range_bias_0.2": {
+      "inside": 0,
+      "total": 20
+    }
+  },
+  "recovery_statuses": {
+    "101": "RECOVERED",
+    "102": "NO_THRESHOLD_VIOLATION_DURING_FAILURE",
+    "103": "NO_THRESHOLD_VIOLATION_DURING_FAILURE",
+    "104": "NOT_RECOVERED",
+    "105": "RECOVERED"
+  },
+  "recovery_semantics": "RECOVERED requires observed threshold violation during the outage and a later qualifying window. NO_THRESHOLD_VIOLATION_DURING_FAILURE describes the outage only, not every post-restoration sample. NOT_RECOVERED means no qualifying window, regardless of initial restoration error. Window-start0s is confirmed0.9s later; restoration alone does not prove recovery.",
+  "estimator_comparison": {
+    "fastslam_lower_mean_profiles": 26,
+    "total_profiles": 30,
+    "statistical_significance_test": null
+  },
+  "core_unchanged": true
+}

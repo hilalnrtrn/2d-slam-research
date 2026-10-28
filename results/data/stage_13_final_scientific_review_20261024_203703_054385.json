@@ -1,0 +1,2896 @@
+{
+  "result": "ACCEPTED_FOR_DECLARED_STAGE13_GENERALIZATION_SCOPE",
+  "suite_id": "20261024_203703_054385",
+  "finalized_utc": "2026-10-25T11:19:10.054414+00:00",
+  "elapsed_since_suite_id_creation_s": 52927.000029,
+  "elapsed_scope": "Includes original invocation, quota/user interruption and resume gap,background numerical wall time,development,reporting and validation. Not pure CPU time.",
+  "accepted_sensor_realizations": 1200,
+  "estimator_evaluations": 4800,
+  "design_cells": 240,
+  "physical_exclusions": [],
+  "roadmap": {
+    "path": "documentation\\G\u00d6R\u00dc\u015eME-2 ANA YOL HAR\u0130TASI.pdf",
+    "sha256": "20719c81a304f812cbeb444edf6ead8c3cc4db3ef0acc06bcde7e7aad19a832b",
+    "pages": 46,
+    "mapping": "SequentialStage13p13:open/corridor/many corners/symmetric/loop;short/long/square/loop/random. Detailedenvironment level11pp34\u201335 androute level12p35. User adds9environment types,12families plus roadmaprandom13th,landmark7profiles,fault transfer and frozen gating. No genuine loop-closure detector."
+  },
+  "software": {
+    "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "pillow": "13.0.0",
+    "platform": "win32",
+    "workers": 2,
+    "BLAS_threads_per_worker": 1
+  },
+  "sources": {
+    "simulator\\environment_catalog.py": "915e672d85d82e3eded38192a57b15bc718e6e26556b245d563dd26e478cd0df",
+    "simulator\\trajectory_catalog.py": "56758156f577ef210c6929299902f1870c219db56069adc24e58a954c8cf0af1",
+    "experiments\\stage_13_engine.py": "a8ff804a210c3e1d9b5ce9abb3c98878e79f2e1507b8920b855b818e2fc81ed6",
+    "experiments\\stage_13_inputs.py": "43703203cce17d647725be55f11398fa386ab362206ba21164c8461fb16208f7",
+    "experiments\\stage_13_reporting.py": "3bd08c7b6e487d2733a20773e6cdd766ee7b598df25ca81c8762a1dccae6b636",
+    "experiments\\stage_13_review.py": "e8906786996fbe754f37d8ea5f18fed98bb9207fbf95148474fda75757045adf",
+    "experiments\\stage_13_supplement.py": "4dccddb1873eb86cbc31a2e83bf5c0065a1be4fd6048385b943e72e6fec4bcde",
+    "experiments\\stage_13_validation.py": "0d3ea5aca9bb8e670505037538b0853f1e29db225ba2babc10f738b8de5ee749",
+    "experiments\\stage_13_visualization.py": "dcf50f77334f64398a444d434f86aa41fac2016323b5cee2d826c618f1a81e4b",
+    "experiments\\exp_12_environment_trajectory.py": "770e3dba27f42cba47ee08ad500ecd4906150077693eb8ca997d8cd7f69d20aa"
+  },
+  "frozen_thresholds": {
+    "gyro": 11.976558492182738,
+    "encoder+nonholonomic": 16.2662361962,
+    "landmark": 13.815510558
+  },
+  "threshold_training": "results\\data\\stage_12_threshold_training_20261024_200250_700636.json",
+  "threshold_training_sha256": "99f771e4d6dbf5a3d9761062176ff0f87b4d1195256bc68672e78a332b34c5d9",
+  "questions": {
+    "Q1_environment_error": {
+      "primary_controlled_straight": [
+        {
+          "environment": "open_sparse",
+          "mean_visible_landmarks": 6.8,
+          "encoder_counts": {
+            "mean_m": 3.4277605153315815e-05,
+            "sample_SD_m": null
+          },
+          "fixed_EKF": {
+            "mean_m": 0.018685932292986554,
+            "sample_SD_m": 0.005993964404755267
+          },
+          "PF_fusion": {
+            "mean_m": 0.01399691682182062,
+            "sample_SD_m": 0.00536722757918274
+          },
+          "gated_EKF": {
+            "mean_m": 0.018067744067149248,
+            "sample_SD_m": 0.00525263487967748
+          }
+        },
+        {
+          "environment": "straight_corridor",
+          "mean_visible_landmarks": 8.72,
+          "encoder_counts": {
+            "mean_m": 3.4277605153315815e-05,
+            "sample_SD_m": null
+          },
+          "fixed_EKF": {
+            "mean_m": 0.01591901365426629,
+            "sample_SD_m": 0.004300549590667415
+          },
+          "PF_fusion": {
+            "mean_m": 0.012239368297011485,
+            "sample_SD_m": 0.005689367349680716
+          },
+          "gated_EKF": {
+            "mean_m": 0.01628570020017876,
+            "sample_SD_m": 0.004192207290904067
+          }
+        },
+        {
+          "environment": "narrow_corridor",
+          "mean_visible_landmarks": 8.84,
+          "encoder_counts": {
+            "mean_m": 3.4277605153315815e-05,
+            "sample_SD_m": null
+          },
+          "fixed_EKF": {
+            "mean_m": 0.014661778284344373,
+            "sample_SD_m": 0.003352803913145163
+          },
+          "PF_fusion": {
+            "mean_m": 0.011863046787387364,
+            "sample_SD_m": 0.0037306211723646355
+          },
+          "gated_EKF": {
+            "mean_m": 0.014687029280235625,
+            "sample_SD_m": 0.0033069280596290935
+          }
+        },
+        {
+          "environment": "L_corridor",
+          "mean_visible_landmarks": 2.88,
+          "encoder_counts": {
+            "mean_m": 3.4277605153315815e-05,
+            "sample_SD_m": null
+          },
+          "fixed_EKF": {
+            "mean_m": 0.016651857220009014,
+            "sample_SD_m": 0.004244515290729839
+          },
+          "PF_fusion": {
+            "mean_m": 0.008646617680915784,
+            "sample_SD_m": 0.0012366526474404248
+          },
+          "gated_EKF": {
+            "mean_m": 0.016259774137195152,
+            "sample_SD_m": 0.003661167358497068
+          }
+        },
+        {
+          "environment": "T_junction",
+          "mean_visible_landmarks": 4.77,
+          "encoder_counts": {
+            "mean_m": 3.4277605153315815e-05,
+            "sample_SD_m": null
+          },
+          "fixed_EKF": {
+            "mean_m": 0.016566220463478554,
+            "sample_SD_m": 0.0032251175979245953
+          },
+          "PF_fusion": {
+            "mean_m": 0.012874360784499779,
+            "sample_SD_m": 0.0018298712522252277
+          },
+          "gated_EKF": {
+            "mean_m": 0.016748556831983258,
+            "sample_SD_m": 0.003121361046473812
+          }
+        },
+        {
+          "environment": "multiple_rooms",
+          "mean_visible_landmarks": 3.27,
+          "encoder_counts": {
+            "mean_m": 3.4277605153315815e-05,
+            "sample_SD_m": null
+          },
+          "fixed_EKF": {
+            "mean_m": 0.01998763319881435,
+            "sample_SD_m": 0.007008890679275974
+          },
+          "PF_fusion": {
+            "mean_m": 0.014919420080244094,
+            "sample_SD_m": 0.003058467360489587
+          },
+          "gated_EKF": {
+            "mean_m": 0.01947146891135874,
+            "sample_SD_m": 0.007301198692952963
+          }
+        },
+        {
+          "environment": "cluttered",
+          "mean_visible_landmarks": 4.29,
+          "encoder_counts": {
+            "mean_m": 3.4277605153315815e-05,
+            "sample_SD_m": null
+          },
+          "fixed_EKF": {
+            "mean_m": 0.01875592213830098,
+            "sample_SD_m": 0.004254187772066539
+          },
+          "PF_fusion": {
+            "mean_m": 0.012039370949102755,
+            "sample_SD_m": 0.003332868540461857
+          },
+          "gated_EKF": {
+            "mean_m": 0.018053340875376862,
+            "sample_SD_m": 0.004131299684503976
+          }
+        },
+        {
+          "environment": "symmetric",
+          "mean_visible_landmarks": 6.2,
+          "encoder_counts": {
+            "mean_m": 3.4277605153315815e-05,
+            "sample_SD_m": null
+          },
+          "fixed_EKF": {
+            "mean_m": 0.019893487733523823,
+            "sample_SD_m": 0.007198926103427829
+          },
+          "PF_fusion": {
+            "mean_m": 0.012353200583814988,
+            "sample_SD_m": 0.0021311106542644754
+          },
+          "gated_EKF": {
+            "mean_m": 0.01965400827769348,
+            "sample_SD_m": 0.006975475338761196
+          }
+        },
+        {
+          "environment": "complex_loop",
+          "mean_visible_landmarks": 3.33,
+          "encoder_counts": {
+            "mean_m": 3.4277605153315815e-05,
+            "sample_SD_m": null
+          },
+          "fixed_EKF": {
+            "mean_m": 0.020893795376533617,
+            "sample_SD_m": 0.00452891407260845
+          },
+          "PF_fusion": {
+            "mean_m": 0.010944752650031682,
+            "sample_SD_m": 0.0040024114369075275
+          },
+          "gated_EKF": {
+            "mean_m": 0.020595780786540216,
+            "sample_SD_m": 0.004159030741214301
+          }
+        }
+      ],
+      "worst_fixed": "complex_loop",
+      "worst_PF": "multiple_rooms",
+      "caveat": "Pure wall-only effects are not isolated; layouts alter synthetic point positions and occlusion. Other route families use feasible variants."
+    },
+    "Q2_visibility": {
+      "matched_limited_vs_moderate": [
+        {
+          "environment": "open_sparse",
+          "strategy": "fixed_EKF",
+          "moderate_mean_visible": 6.8,
+          "limited_mean_visible": 0.45,
+          "moderate_RMSE_m": 0.018685932292986554,
+          "limited_RMSE_m": 0.025223951953511733
+        },
+        {
+          "environment": "straight_corridor",
+          "strategy": "fixed_EKF",
+          "moderate_mean_visible": 8.72,
+          "limited_mean_visible": 1.73,
+          "moderate_RMSE_m": 0.01591901365426629,
+          "limited_RMSE_m": 0.027156425890023365
+        },
+        {
+          "environment": "narrow_corridor",
+          "strategy": "fixed_EKF",
+          "moderate_mean_visible": 8.84,
+          "limited_mean_visible": 2.29,
+          "moderate_RMSE_m": 0.014661778284344373,
+          "limited_RMSE_m": 0.016921986595280953
+        },
+        {
+          "environment": "L_corridor",
+          "strategy": "fixed_EKF",
+          "moderate_mean_visible": 2.88,
+          "limited_mean_visible": 1.29,
+          "moderate_RMSE_m": 0.016651857220009014,
+          "limited_RMSE_m": 0.022717278085350314
+        },
+        {
+          "environment": "T_junction",
+          "strategy": "fixed_EKF",
+          "moderate_mean_visible": 4.77,
+          "limited_mean_visible": 1.21,
+          "moderate_RMSE_m": 0.016566220463478554,
+          "limited_RMSE_m": 0.02276260947730041
+        },
+        {
+          "environment": "multiple_rooms",
+          "strategy": "fixed_EKF",
+          "moderate_mean_visible": 3.27,
+          "limited_mean_visible": 0.45,
+          "moderate_RMSE_m": 0.01998763319881435,
+          "limited_RMSE_m": 0.025223951953511733
+        },
+        {
+          "environment": "cluttered",
+          "strategy": "fixed_EKF",
+          "moderate_mean_visible": 4.29,
+          "limited_mean_visible": 0.43,
+          "moderate_RMSE_m": 0.01875592213830098,
+          "limited_RMSE_m": 0.021509242949162836
+        },
+        {
+          "environment": "symmetric",
+          "strategy": "fixed_EKF",
+          "moderate_mean_visible": 6.2,
+          "limited_mean_visible": 0.45,
+          "moderate_RMSE_m": 0.019893487733523823,
+          "limited_RMSE_m": 0.025223951953511733
+        },
+        {
+          "environment": "complex_loop",
+          "strategy": "fixed_EKF",
+          "moderate_mean_visible": 3.33,
+          "limited_mean_visible": 0.43,
+          "moderate_RMSE_m": 0.020893795376533617,
+          "limited_RMSE_m": 0.021509242949162836
+        },
+        {
+          "environment": "open_sparse",
+          "strategy": "PF_fusion",
+          "moderate_mean_visible": 6.8,
+          "limited_mean_visible": 0.45,
+          "moderate_RMSE_m": 0.01399691682182062,
+          "limited_RMSE_m": 0.012064311995050803
+        },
+        {
+          "environment": "straight_corridor",
+          "strategy": "PF_fusion",
+          "moderate_mean_visible": 8.72,
+          "limited_mean_visible": 1.73,
+          "moderate_RMSE_m": 0.012239368297011485,
+          "limited_RMSE_m": 0.014777769907271187
+        },
+        {
+          "environment": "narrow_corridor",
+          "strategy": "PF_fusion",
+          "moderate_mean_visible": 8.84,
+          "limited_mean_visible": 2.29,
+          "moderate_RMSE_m": 0.011863046787387364,
+          "limited_RMSE_m": 0.013597249556466458
+        },
+        {
+          "environment": "L_corridor",
+          "strategy": "PF_fusion",
+          "moderate_mean_visible": 2.88,
+          "limited_mean_visible": 1.29,
+          "moderate_RMSE_m": 0.008646617680915784,
+          "limited_RMSE_m": 0.010106339768089603
+        },
+        {
+          "environment": "T_junction",
+          "strategy": "PF_fusion",
+          "moderate_mean_visible": 4.77,
+          "limited_mean_visible": 1.21,
+          "moderate_RMSE_m": 0.012874360784499779,
+          "limited_RMSE_m": 0.011933627435558378
+        },
+        {
+          "environment": "multiple_rooms",
+          "strategy": "PF_fusion",
+          "moderate_mean_visible": 3.27,
+          "limited_mean_visible": 0.45,
+          "moderate_RMSE_m": 0.014919420080244094,
+          "limited_RMSE_m": 0.012064311995050803
+        },
+        {
+          "environment": "cluttered",
+          "strategy": "PF_fusion",
+          "moderate_mean_visible": 4.29,
+          "limited_mean_visible": 0.43,
+          "moderate_RMSE_m": 0.012039370949102755,
+          "limited_RMSE_m": 0.012221128887425417
+        },
+        {
+          "environment": "symmetric",
+          "strategy": "PF_fusion",
+          "moderate_mean_visible": 6.2,
+          "limited_mean_visible": 0.45,
+          "moderate_RMSE_m": 0.012353200583814988,
+          "limited_RMSE_m": 0.012064311995050803
+        },
+        {
+          "environment": "complex_loop",
+          "strategy": "PF_fusion",
+          "moderate_mean_visible": 3.33,
+          "limited_mean_visible": 0.43,
+          "moderate_RMSE_m": 0.010944752650031682,
+          "limited_RMSE_m": 0.012221128887425417
+        },
+        {
+          "environment": "open_sparse",
+          "strategy": "gated_EKF",
+          "moderate_mean_visible": 6.8,
+          "limited_mean_visible": 0.45,
+          "moderate_RMSE_m": 0.018067744067149248,
+          "limited_RMSE_m": 0.025814356081816505
+        },
+        {
+          "environment": "straight_corridor",
+          "strategy": "gated_EKF",
+          "moderate_mean_visible": 8.72,
+          "limited_mean_visible": 1.73,
+          "moderate_RMSE_m": 0.01628570020017876,
+          "limited_RMSE_m": 0.027156425890023365
+        },
+        {
+          "environment": "narrow_corridor",
+          "strategy": "gated_EKF",
+          "moderate_mean_visible": 8.84,
+          "limited_mean_visible": 2.29,
+          "moderate_RMSE_m": 0.014687029280235625,
+          "limited_RMSE_m": 0.01691709516714123
+        },
+        {
+          "environment": "L_corridor",
+          "strategy": "gated_EKF",
+          "moderate_mean_visible": 2.88,
+          "limited_mean_visible": 1.29,
+          "moderate_RMSE_m": 0.016259774137195152,
+          "limited_RMSE_m": 0.022717278085350314
+        },
+        {
+          "environment": "T_junction",
+          "strategy": "gated_EKF",
+          "moderate_mean_visible": 4.77,
+          "limited_mean_visible": 1.21,
+          "moderate_RMSE_m": 0.016748556831983258,
+          "limited_RMSE_m": 0.02241272197721238
+        },
+        {
+          "environment": "multiple_rooms",
+          "strategy": "gated_EKF",
+          "moderate_mean_visible": 3.27,
+          "limited_mean_visible": 0.45,
+          "moderate_RMSE_m": 0.01947146891135874,
+          "limited_RMSE_m": 0.025814356081816505
+        },
+        {
+          "environment": "cluttered",
+          "strategy": "gated_EKF",
+          "moderate_mean_visible": 4.29,
+          "limited_mean_visible": 0.43,
+          "moderate_RMSE_m": 0.018053340875376862,
+          "limited_RMSE_m": 0.021509242949162836
+        },
+        {
+          "environment": "symmetric",
+          "strategy": "gated_EKF",
+          "moderate_mean_visible": 6.2,
+          "limited_mean_visible": 0.45,
+          "moderate_RMSE_m": 0.01965400827769348,
+          "limited_RMSE_m": 0.025814356081816505
+        },
+        {
+          "environment": "complex_loop",
+          "strategy": "gated_EKF",
+          "moderate_mean_visible": 3.33,
+          "limited_mean_visible": 0.43,
+          "moderate_RMSE_m": 0.020595780786540216,
+          "limited_RMSE_m": 0.021509242949162836
+        }
+      ],
+      "caveat": "Limited profile changes sensor range/FOV,not point positions or common-ID noise. Visibility is geometric,packet availability separate."
+    },
+    "Q3_density": {
+      "counts_by_strategy": {
+        "fixed_EKF": {
+          "dense_lower_mean": 8,
+          "equal_mean": 0,
+          "dense_higher_mean": 1,
+          "total_worlds": 9
+        },
+        "PF_fusion": {
+          "dense_lower_mean": 6,
+          "equal_mean": 0,
+          "dense_higher_mean": 3,
+          "total_worlds": 9
+        },
+        "gated_EKF": {
+          "dense_lower_mean": 8,
+          "equal_mean": 0,
+          "dense_higher_mean": 1,
+          "total_worlds": 9
+        }
+      },
+      "higher_density_counterexamples": [
+        {
+          "environment": "multiple_rooms",
+          "strategy": "fixed_EKF",
+          "moderate_m": 0.01998763319881435,
+          "dense_m": 0.020006718637034702,
+          "delta_m": 1.9085438220350914e-05
+        },
+        {
+          "environment": "open_sparse",
+          "strategy": "PF_fusion",
+          "moderate_m": 0.01399691682182062,
+          "dense_m": 0.01618775018836697,
+          "delta_m": 0.0021908333665463485
+        },
+        {
+          "environment": "narrow_corridor",
+          "strategy": "PF_fusion",
+          "moderate_m": 0.011863046787387364,
+          "dense_m": 0.011901943050146416,
+          "delta_m": 3.889626275905243e-05
+        },
+        {
+          "environment": "symmetric",
+          "strategy": "PF_fusion",
+          "moderate_m": 0.012353200583814988,
+          "dense_m": 0.014186982876656457,
+          "delta_m": 0.001833782292841469
+        },
+        {
+          "environment": "multiple_rooms",
+          "strategy": "gated_EKF",
+          "moderate_m": 0.01947146891135874,
+          "dense_m": 0.019721031254341735,
+          "delta_m": 0.0002495623429829945
+        }
+      ],
+      "caveat": "Observed mean differences over five seeds,not statistical significance or monotonic guarantee."
+    },
+    "Q4_symmetry": {
+      "results": [
+        {
+          "environment": "open_sparse",
+          "strategy": "fixed_EKF",
+          "moderate_m": 0.018685932292986554,
+          "weak_repetitive_m": 0.015666390355502595
+        },
+        {
+          "environment": "open_sparse",
+          "strategy": "PF_fusion",
+          "moderate_m": 0.01399691682182062,
+          "weak_repetitive_m": 0.009481485074855528
+        },
+        {
+          "environment": "open_sparse",
+          "strategy": "gated_EKF",
+          "moderate_m": 0.018067744067149248,
+          "weak_repetitive_m": 0.015662061619003693
+        },
+        {
+          "environment": "symmetric",
+          "strategy": "fixed_EKF",
+          "moderate_m": 0.019893487733523823,
+          "weak_repetitive_m": 0.015666390355502595
+        },
+        {
+          "environment": "symmetric",
+          "strategy": "PF_fusion",
+          "moderate_m": 0.012353200583814988,
+          "weak_repetitive_m": 0.009481485074855528
+        },
+        {
+          "environment": "symmetric",
+          "strategy": "gated_EKF",
+          "moderate_m": 0.01965400827769348,
+          "weak_repetitive_m": 0.015662061619003693
+        },
+        {
+          "environment": "narrow_corridor",
+          "strategy": "fixed_EKF",
+          "moderate_m": 0.014661778284344373,
+          "weak_repetitive_m": 0.015666390355502595
+        },
+        {
+          "environment": "narrow_corridor",
+          "strategy": "PF_fusion",
+          "moderate_m": 0.011863046787387364,
+          "weak_repetitive_m": 0.009481485074855528
+        },
+        {
+          "environment": "narrow_corridor",
+          "strategy": "gated_EKF",
+          "moderate_m": 0.014687029280235625,
+          "weak_repetitive_m": 0.015662061619003693
+        }
+      ],
+      "caveat": "Known IDs remove unknown-association ambiguity; geometry/visibility weakness only."
+    },
+    "Q5_trajectory_amplification": {
+      "encoder_calibration/encoder_counts": [
+        {
+          "trajectory": "corridor_traversal",
+          "duration_s": 55.4,
+          "fault_RMSE_m": 7.401362725994076,
+          "clean_RMSE_m": 0.0008816182873018649,
+          "delta_m": 7.400481107706774,
+          "heading_RMSE_rad": 1.5163178268232411
+        },
+        {
+          "trajectory": "return_to_start",
+          "duration_s": 34.8,
+          "fault_RMSE_m": 1.2052608763391675,
+          "clean_RMSE_m": 0.0013576133444186717,
+          "delta_m": 1.2039032629947488,
+          "heading_RMSE_rad": 0.7836570635423218
+        },
+        {
+          "trajectory": "long_mixed",
+          "duration_s": 112.0,
+          "fault_RMSE_m": 0.822284500058501,
+          "clean_RMSE_m": 0.002527616318940098,
+          "delta_m": 0.8197568837395609,
+          "heading_RMSE_rad": 1.561444482367226
+        },
+        {
+          "trajectory": "straight",
+          "duration_s": 20.0,
+          "fault_RMSE_m": 0.5994056846245481,
+          "clean_RMSE_m": 3.4277605153315815e-05,
+          "delta_m": 0.5993714070193948,
+          "heading_RMSE_rad": 0.38518880219543944
+        },
+        {
+          "trajectory": "zigzag",
+          "duration_s": 19.7,
+          "fault_RMSE_m": 0.3901910902389434,
+          "clean_RMSE_m": 0.0034727188809046475,
+          "delta_m": 0.3867183713580387,
+          "heading_RMSE_rad": 0.3367864133750727
+        },
+        {
+          "trajectory": "revisit",
+          "duration_s": 48.0,
+          "fault_RMSE_m": 0.36673313579681144,
+          "clean_RMSE_m": 0.004289860588443838,
+          "delta_m": 0.3624432752083676,
+          "heading_RMSE_rad": 0.6902659374972365
+        },
+        {
+          "trajectory": "repeated_turns",
+          "duration_s": 32.0,
+          "fault_RMSE_m": 0.3655413058485607,
+          "clean_RMSE_m": 0.004242406264222589,
+          "delta_m": 0.36129889958433814,
+          "heading_RMSE_rad": 0.5750599658500533
+        },
+        {
+          "trajectory": "random_walk",
+          "duration_s": 38.4,
+          "fault_RMSE_m": 0.3537689856893788,
+          "clean_RMSE_m": 0.00373661319600533,
+          "delta_m": 0.3500323724933735,
+          "heading_RMSE_rad": 0.40273637282272806
+        },
+        {
+          "trajectory": "figure_eight",
+          "duration_s": 24.0,
+          "fault_RMSE_m": 0.28660721373686576,
+          "clean_RMSE_m": 3.696272281362392e-05,
+          "delta_m": 0.28657025101405215,
+          "heading_RMSE_rad": 0.48016827300137893
+        },
+        {
+          "trajectory": "S_shape",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.18911474917766397,
+          "clean_RMSE_m": 3.9589239057349366e-05,
+          "delta_m": 0.18907515993860663,
+          "heading_RMSE_rad": 0.28186666389866183
+        },
+        {
+          "trajectory": "square",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.15766401683835418,
+          "clean_RMSE_m": 0.0041003075984505765,
+          "delta_m": 0.15356370923990362,
+          "heading_RMSE_rad": 0.2574895815697465
+        },
+        {
+          "trajectory": "circle",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.10333171599851557,
+          "clean_RMSE_m": 2.9203197486145033e-05,
+          "delta_m": 0.10330251280102942,
+          "heading_RMSE_rad": 0.18155456371317055
+        },
+        {
+          "trajectory": "spin",
+          "duration_s": 8.0,
+          "fault_RMSE_m": 0.005110743075690514,
+          "clean_RMSE_m": 0.0,
+          "delta_m": 0.005110743075690514,
+          "heading_RMSE_rad": 0.09095797444669021
+        }
+      ],
+      "encoder_calibration/fixed_EKF": [
+        {
+          "trajectory": "corridor_traversal",
+          "duration_s": 55.4,
+          "fault_RMSE_m": 0.043485442484819815,
+          "clean_RMSE_m": 0.02922471534925957,
+          "delta_m": 0.014260727135560244,
+          "heading_RMSE_rad": 0.011415583544222882
+        },
+        {
+          "trajectory": "repeated_turns",
+          "duration_s": 32.0,
+          "fault_RMSE_m": 0.024855985086944258,
+          "clean_RMSE_m": 0.018887443676618706,
+          "delta_m": 0.005968541410325552,
+          "heading_RMSE_rad": 0.01801918247877968
+        },
+        {
+          "trajectory": "revisit",
+          "duration_s": 48.0,
+          "fault_RMSE_m": 0.024802715618484714,
+          "clean_RMSE_m": 0.018640913883873917,
+          "delta_m": 0.006161801734610797,
+          "heading_RMSE_rad": 0.015361619928258175
+        },
+        {
+          "trajectory": "return_to_start",
+          "duration_s": 34.8,
+          "fault_RMSE_m": 0.024191900459015543,
+          "clean_RMSE_m": 0.017829468381696068,
+          "delta_m": 0.006362432077319475,
+          "heading_RMSE_rad": 0.014988832429923958
+        },
+        {
+          "trajectory": "long_mixed",
+          "duration_s": 112.0,
+          "fault_RMSE_m": 0.0240864478957719,
+          "clean_RMSE_m": 0.01853488145392396,
+          "delta_m": 0.005551566441847941,
+          "heading_RMSE_rad": 0.01431539081855263
+        },
+        {
+          "trajectory": "zigzag",
+          "duration_s": 19.7,
+          "fault_RMSE_m": 0.0240035925727345,
+          "clean_RMSE_m": 0.023820757461171238,
+          "delta_m": 0.00018283511156326135,
+          "heading_RMSE_rad": 0.014873296980461945
+        },
+        {
+          "trajectory": "random_walk",
+          "duration_s": 38.4,
+          "fault_RMSE_m": 0.02395241409250239,
+          "clean_RMSE_m": 0.024037137219626224,
+          "delta_m": -8.472312712383412e-05,
+          "heading_RMSE_rad": 0.020090939753802856
+        },
+        {
+          "trajectory": "straight",
+          "duration_s": 20.0,
+          "fault_RMSE_m": 0.023546659294645486,
+          "clean_RMSE_m": 0.018685932292986554,
+          "delta_m": 0.004860727001658932,
+          "heading_RMSE_rad": 0.011206480040440172
+        },
+        {
+          "trajectory": "square",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.023212190224893823,
+          "clean_RMSE_m": 0.01722523778339644,
+          "delta_m": 0.005986952441497384,
+          "heading_RMSE_rad": 0.018781466581069075
+        },
+        {
+          "trajectory": "figure_eight",
+          "duration_s": 24.0,
+          "fault_RMSE_m": 0.02300993717507106,
+          "clean_RMSE_m": 0.018331792039380963,
+          "delta_m": 0.004678145135690096,
+          "heading_RMSE_rad": 0.013545017366024538
+        },
+        {
+          "trajectory": "S_shape",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.019083013680783033,
+          "clean_RMSE_m": 0.015279823892730936,
+          "delta_m": 0.0038031897880520978,
+          "heading_RMSE_rad": 0.01619162149778172
+        },
+        {
+          "trajectory": "circle",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.017636550129629384,
+          "clean_RMSE_m": 0.016253923896976854,
+          "delta_m": 0.0013826262326525306,
+          "heading_RMSE_rad": 0.011567642675252158
+        },
+        {
+          "trajectory": "spin",
+          "duration_s": 8.0,
+          "fault_RMSE_m": 0.013100999224547716,
+          "clean_RMSE_m": 0.012518551710962294,
+          "delta_m": 0.0005824475135854223,
+          "heading_RMSE_rad": 0.01281754022448105
+        }
+      ],
+      "encoder_calibration/PF_fusion": [
+        {
+          "trajectory": "corridor_traversal",
+          "duration_s": 55.4,
+          "fault_RMSE_m": 5.180155639444165,
+          "clean_RMSE_m": 0.03825869694408067,
+          "delta_m": 5.141896942500084,
+          "heading_RMSE_rad": 1.1215339116478795
+        },
+        {
+          "trajectory": "return_to_start",
+          "duration_s": 34.8,
+          "fault_RMSE_m": 0.8844948870629302,
+          "clean_RMSE_m": 0.015721179277806856,
+          "delta_m": 0.8687737077851234,
+          "heading_RMSE_rad": 0.6019386076448874
+        },
+        {
+          "trajectory": "long_mixed",
+          "duration_s": 112.0,
+          "fault_RMSE_m": 0.6277834373478887,
+          "clean_RMSE_m": 0.014733109888238246,
+          "delta_m": 0.6130503274596504,
+          "heading_RMSE_rad": 0.8841461626604987
+        },
+        {
+          "trajectory": "straight",
+          "duration_s": 20.0,
+          "fault_RMSE_m": 0.34259280231130806,
+          "clean_RMSE_m": 0.01399691682182062,
+          "delta_m": 0.3285958854894874,
+          "heading_RMSE_rad": 0.25080997310911896
+        },
+        {
+          "trajectory": "revisit",
+          "duration_s": 48.0,
+          "fault_RMSE_m": 0.31707043761722103,
+          "clean_RMSE_m": 0.015145050219017592,
+          "delta_m": 0.30192538739820346,
+          "heading_RMSE_rad": 0.4752529055063651
+        },
+        {
+          "trajectory": "repeated_turns",
+          "duration_s": 32.0,
+          "fault_RMSE_m": 0.28855150743642743,
+          "clean_RMSE_m": 0.01372260605391214,
+          "delta_m": 0.2748289013825153,
+          "heading_RMSE_rad": 0.3974027196393097
+        },
+        {
+          "trajectory": "zigzag",
+          "duration_s": 19.7,
+          "fault_RMSE_m": 0.16964287822508595,
+          "clean_RMSE_m": 0.010919589512576017,
+          "delta_m": 0.15872328871250993,
+          "heading_RMSE_rad": 0.18946571456357156
+        },
+        {
+          "trajectory": "figure_eight",
+          "duration_s": 24.0,
+          "fault_RMSE_m": 0.16886472958806423,
+          "clean_RMSE_m": 0.013192674349485687,
+          "delta_m": 0.15567205523857855,
+          "heading_RMSE_rad": 0.26286583652068174
+        },
+        {
+          "trajectory": "random_walk",
+          "duration_s": 38.4,
+          "fault_RMSE_m": 0.15545543847126447,
+          "clean_RMSE_m": 0.011007178554308853,
+          "delta_m": 0.14444825991695562,
+          "heading_RMSE_rad": 0.18998279374039692
+        },
+        {
+          "trajectory": "square",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.15248433115519197,
+          "clean_RMSE_m": 0.011747459440283744,
+          "delta_m": 0.14073687171490823,
+          "heading_RMSE_rad": 0.22339612397510766
+        },
+        {
+          "trajectory": "S_shape",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.08251858643304728,
+          "clean_RMSE_m": 0.0105007805257707,
+          "delta_m": 0.07201780590727658,
+          "heading_RMSE_rad": 0.14854928479250396
+        },
+        {
+          "trajectory": "circle",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.06492403411899324,
+          "clean_RMSE_m": 0.010456109467745013,
+          "delta_m": 0.05446792465124822,
+          "heading_RMSE_rad": 0.10824166941996667
+        },
+        {
+          "trajectory": "spin",
+          "duration_s": 8.0,
+          "fault_RMSE_m": 0.01428318285674632,
+          "clean_RMSE_m": 0.004996069637190212,
+          "delta_m": 0.009287113219556109,
+          "heading_RMSE_rad": 0.05198264819817808
+        }
+      ],
+      "encoder_calibration/gated_EKF": [
+        {
+          "trajectory": "corridor_traversal",
+          "duration_s": 55.4,
+          "fault_RMSE_m": 0.04365120761935926,
+          "clean_RMSE_m": 0.028571384049387943,
+          "delta_m": 0.01507982356997132,
+          "heading_RMSE_rad": 0.012684457412180028
+        },
+        {
+          "trajectory": "zigzag",
+          "duration_s": 19.7,
+          "fault_RMSE_m": 0.032998623446434144,
+          "clean_RMSE_m": 0.03469762633362992,
+          "delta_m": -0.0016990028871957732,
+          "heading_RMSE_rad": 0.023211395600292676
+        },
+        {
+          "trajectory": "random_walk",
+          "duration_s": 38.4,
+          "fault_RMSE_m": 0.025970251709840696,
+          "clean_RMSE_m": 0.025918318889617206,
+          "delta_m": 5.193282022349088e-05,
+          "heading_RMSE_rad": 0.03142853359149227
+        },
+        {
+          "trajectory": "repeated_turns",
+          "duration_s": 32.0,
+          "fault_RMSE_m": 0.02592734406854355,
+          "clean_RMSE_m": 0.019502914486351778,
+          "delta_m": 0.006424429582191773,
+          "heading_RMSE_rad": 0.027393176471391632
+        },
+        {
+          "trajectory": "revisit",
+          "duration_s": 48.0,
+          "fault_RMSE_m": 0.02558157298639448,
+          "clean_RMSE_m": 0.01883172187607222,
+          "delta_m": 0.006749851110322259,
+          "heading_RMSE_rad": 0.02494186663913393
+        },
+        {
+          "trajectory": "long_mixed",
+          "duration_s": 112.0,
+          "fault_RMSE_m": 0.024940146456067267,
+          "clean_RMSE_m": 0.018858170601972812,
+          "delta_m": 0.006081975854094455,
+          "heading_RMSE_rad": 0.02321963752237235
+        },
+        {
+          "trajectory": "return_to_start",
+          "duration_s": 34.8,
+          "fault_RMSE_m": 0.024313200119924466,
+          "clean_RMSE_m": 0.01762472759228127,
+          "delta_m": 0.006688472527643197,
+          "heading_RMSE_rad": 0.01769508535128128
+        },
+        {
+          "trajectory": "square",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.024014537393837472,
+          "clean_RMSE_m": 0.017623976023924914,
+          "delta_m": 0.006390561369912558,
+          "heading_RMSE_rad": 0.0270541483115632
+        },
+        {
+          "trajectory": "figure_eight",
+          "duration_s": 24.0,
+          "fault_RMSE_m": 0.023466204592627656,
+          "clean_RMSE_m": 0.018420119329120545,
+          "delta_m": 0.005046085263507111,
+          "heading_RMSE_rad": 0.01634544174234625
+        },
+        {
+          "trajectory": "straight",
+          "duration_s": 20.0,
+          "fault_RMSE_m": 0.02332595403863508,
+          "clean_RMSE_m": 0.018067744067149248,
+          "delta_m": 0.0052582099714858326,
+          "heading_RMSE_rad": 0.011269852023630945
+        },
+        {
+          "trajectory": "S_shape",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.020180774190375783,
+          "clean_RMSE_m": 0.01568383181020694,
+          "delta_m": 0.004496942380168845,
+          "heading_RMSE_rad": 0.021347822266275795
+        },
+        {
+          "trajectory": "circle",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.01770858602995983,
+          "clean_RMSE_m": 0.01632011437693774,
+          "delta_m": 0.00138847165302209,
+          "heading_RMSE_rad": 0.011713113145296264
+        },
+        {
+          "trajectory": "spin",
+          "duration_s": 8.0,
+          "fault_RMSE_m": 0.013036698801966036,
+          "clean_RMSE_m": 0.012422283755028093,
+          "delta_m": 0.0006144150469379432,
+          "heading_RMSE_rad": 0.01294573485781574
+        }
+      ],
+      "symmetric_slip/encoder_counts": [
+        {
+          "trajectory": "figure_eight",
+          "duration_s": 24.0,
+          "fault_RMSE_m": 0.8626844698179617,
+          "clean_RMSE_m": 3.696272281362392e-05,
+          "delta_m": 0.862647507095148,
+          "heading_RMSE_rad": 1.0158427467576225
+        },
+        {
+          "trajectory": "corridor_traversal",
+          "duration_s": 55.4,
+          "fault_RMSE_m": 0.663739080307469,
+          "clean_RMSE_m": 0.0008816182873018649,
+          "delta_m": 0.6628574620201672,
+          "heading_RMSE_rad": 0.002311168969224379
+        },
+        {
+          "trajectory": "repeated_turns",
+          "duration_s": 32.0,
+          "fault_RMSE_m": 0.6344235184587421,
+          "clean_RMSE_m": 0.004242406264222589,
+          "delta_m": 0.6301811121945196,
+          "heading_RMSE_rad": 0.809533838838308
+        },
+        {
+          "trajectory": "return_to_start",
+          "duration_s": 34.8,
+          "fault_RMSE_m": 0.6249292745086413,
+          "clean_RMSE_m": 0.0013576133444186717,
+          "delta_m": 0.6235716611642227,
+          "heading_RMSE_rad": 0.0035720609189250105
+        },
+        {
+          "trajectory": "long_mixed",
+          "duration_s": 112.0,
+          "fault_RMSE_m": 0.601666922709869,
+          "clean_RMSE_m": 0.002527616318940098,
+          "delta_m": 0.5991393063909289,
+          "heading_RMSE_rad": 0.9064368690466036
+        },
+        {
+          "trajectory": "revisit",
+          "duration_s": 48.0,
+          "fault_RMSE_m": 0.430065318411619,
+          "clean_RMSE_m": 0.004289860588443838,
+          "delta_m": 0.42577545782317516,
+          "heading_RMSE_rad": 0.8560154926433962
+        },
+        {
+          "trajectory": "straight",
+          "duration_s": 20.0,
+          "fault_RMSE_m": 0.3667632009490064,
+          "clean_RMSE_m": 3.4277605153315815e-05,
+          "delta_m": 0.36672892334385304,
+          "heading_RMSE_rad": 0.0
+        },
+        {
+          "trajectory": "square",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.33010707895288405,
+          "clean_RMSE_m": 0.0041003075984505765,
+          "delta_m": 0.32600677135443346,
+          "heading_RMSE_rad": 0.6493155970062716
+        },
+        {
+          "trajectory": "zigzag",
+          "duration_s": 19.7,
+          "fault_RMSE_m": 0.2848990960236879,
+          "clean_RMSE_m": 0.0034727188809046475,
+          "delta_m": 0.28142637714278324,
+          "heading_RMSE_rad": 0.19411809200257765
+        },
+        {
+          "trajectory": "circle",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.28451880897942794,
+          "clean_RMSE_m": 2.9203197486145033e-05,
+          "delta_m": 0.28448960578194177,
+          "heading_RMSE_rad": 0.6528296707340351
+        },
+        {
+          "trajectory": "S_shape",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.23866175307396767,
+          "clean_RMSE_m": 3.9589239057349366e-05,
+          "delta_m": 0.23862216383491033,
+          "heading_RMSE_rad": 0.4688601789077479
+        },
+        {
+          "trajectory": "random_walk",
+          "duration_s": 38.4,
+          "fault_RMSE_m": 0.2136550692254793,
+          "clean_RMSE_m": 0.00373661319600533,
+          "delta_m": 0.20991845602947398,
+          "heading_RMSE_rad": 0.2788883080802832
+        },
+        {
+          "trajectory": "spin",
+          "duration_s": 8.0,
+          "fault_RMSE_m": 0.0,
+          "clean_RMSE_m": 0.0,
+          "delta_m": 0.0,
+          "heading_RMSE_rad": 0.5393504574470994
+        }
+      ],
+      "symmetric_slip/fixed_EKF": [
+        {
+          "trajectory": "corridor_traversal",
+          "duration_s": 55.4,
+          "fault_RMSE_m": 0.08306496281750361,
+          "clean_RMSE_m": 0.02922471534925957,
+          "delta_m": 0.05384024746824404,
+          "heading_RMSE_rad": 0.012783949629335102
+        },
+        {
+          "trajectory": "return_to_start",
+          "duration_s": 34.8,
+          "fault_RMSE_m": 0.07509765555176623,
+          "clean_RMSE_m": 0.017829468381696068,
+          "delta_m": 0.057268187170070164,
+          "heading_RMSE_rad": 0.013725306947108506
+        },
+        {
+          "trajectory": "figure_eight",
+          "duration_s": 24.0,
+          "fault_RMSE_m": 0.06575213519637922,
+          "clean_RMSE_m": 0.018331792039380963,
+          "delta_m": 0.04742034315699826,
+          "heading_RMSE_rad": 0.02124764674587197
+        },
+        {
+          "trajectory": "square",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.06193601836338371,
+          "clean_RMSE_m": 0.01722523778339644,
+          "delta_m": 0.04471078057998727,
+          "heading_RMSE_rad": 0.015249562135395908
+        },
+        {
+          "trajectory": "straight",
+          "duration_s": 20.0,
+          "fault_RMSE_m": 0.061381698098324625,
+          "clean_RMSE_m": 0.018685932292986554,
+          "delta_m": 0.04269576580533807,
+          "heading_RMSE_rad": 0.010398279679686276
+        },
+        {
+          "trajectory": "circle",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.053990401871104356,
+          "clean_RMSE_m": 0.016253923896976854,
+          "delta_m": 0.037736477974127505,
+          "heading_RMSE_rad": 0.012097267253666208
+        },
+        {
+          "trajectory": "repeated_turns",
+          "duration_s": 32.0,
+          "fault_RMSE_m": 0.04678461157929588,
+          "clean_RMSE_m": 0.018887443676618706,
+          "delta_m": 0.027897167902677173,
+          "heading_RMSE_rad": 0.013407638865274334
+        },
+        {
+          "trajectory": "zigzag",
+          "duration_s": 19.7,
+          "fault_RMSE_m": 0.04455490040720444,
+          "clean_RMSE_m": 0.023820757461171238,
+          "delta_m": 0.0207341429460332,
+          "heading_RMSE_rad": 0.01716468615038442
+        },
+        {
+          "trajectory": "revisit",
+          "duration_s": 48.0,
+          "fault_RMSE_m": 0.0394225449818995,
+          "clean_RMSE_m": 0.018640913883873917,
+          "delta_m": 0.020781631098025586,
+          "heading_RMSE_rad": 0.0121527885062358
+        },
+        {
+          "trajectory": "S_shape",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.03934526412562104,
+          "clean_RMSE_m": 0.015279823892730936,
+          "delta_m": 0.024065440232890103,
+          "heading_RMSE_rad": 0.015941122344483336
+        },
+        {
+          "trajectory": "random_walk",
+          "duration_s": 38.4,
+          "fault_RMSE_m": 0.03183414319948309,
+          "clean_RMSE_m": 0.024037137219626224,
+          "delta_m": 0.0077970059798568685,
+          "heading_RMSE_rad": 0.019807807419014382
+        },
+        {
+          "trajectory": "long_mixed",
+          "duration_s": 112.0,
+          "fault_RMSE_m": 0.029686720953910544,
+          "clean_RMSE_m": 0.01853488145392396,
+          "delta_m": 0.011151839499986584,
+          "heading_RMSE_rad": 0.009676771991145248
+        },
+        {
+          "trajectory": "spin",
+          "duration_s": 8.0,
+          "fault_RMSE_m": 0.02501204599284786,
+          "clean_RMSE_m": 0.012518551710962294,
+          "delta_m": 0.012493494281885566,
+          "heading_RMSE_rad": 0.03299198326575522
+        }
+      ],
+      "symmetric_slip/PF_fusion": [
+        {
+          "trajectory": "figure_eight",
+          "duration_s": 24.0,
+          "fault_RMSE_m": 0.5371641626161026,
+          "clean_RMSE_m": 0.013192674349485687,
+          "delta_m": 0.5239714882666169,
+          "heading_RMSE_rad": 0.7473983585879029
+        },
+        {
+          "trajectory": "repeated_turns",
+          "duration_s": 32.0,
+          "fault_RMSE_m": 0.4708537730540268,
+          "clean_RMSE_m": 0.01372260605391214,
+          "delta_m": 0.4571311670001147,
+          "heading_RMSE_rad": 0.6547638921459438
+        },
+        {
+          "trajectory": "return_to_start",
+          "duration_s": 34.8,
+          "fault_RMSE_m": 0.46374435397899383,
+          "clean_RMSE_m": 0.015721179277806856,
+          "delta_m": 0.44802317470118697,
+          "heading_RMSE_rad": 0.02413219151062672
+        },
+        {
+          "trajectory": "corridor_traversal",
+          "duration_s": 55.4,
+          "fault_RMSE_m": 0.43720422206892046,
+          "clean_RMSE_m": 0.03825869694408067,
+          "delta_m": 0.3989455251248398,
+          "heading_RMSE_rad": 0.025830116287810595
+        },
+        {
+          "trajectory": "long_mixed",
+          "duration_s": 112.0,
+          "fault_RMSE_m": 0.42638505887898054,
+          "clean_RMSE_m": 0.014733109888238246,
+          "delta_m": 0.4116519489907423,
+          "heading_RMSE_rad": 0.7238091124924291
+        },
+        {
+          "trajectory": "revisit",
+          "duration_s": 48.0,
+          "fault_RMSE_m": 0.4092040943606985,
+          "clean_RMSE_m": 0.015145050219017592,
+          "delta_m": 0.3940590441416809,
+          "heading_RMSE_rad": 0.76942439667562
+        },
+        {
+          "trajectory": "straight",
+          "duration_s": 20.0,
+          "fault_RMSE_m": 0.28797795668746407,
+          "clean_RMSE_m": 0.01399691682182062,
+          "delta_m": 0.2739810398656434,
+          "heading_RMSE_rad": 0.015620916257650538
+        },
+        {
+          "trajectory": "random_walk",
+          "duration_s": 38.4,
+          "fault_RMSE_m": 0.27587932926573466,
+          "clean_RMSE_m": 0.011007178554308853,
+          "delta_m": 0.26487215071142584,
+          "heading_RMSE_rad": 0.19338559964351162
+        },
+        {
+          "trajectory": "zigzag",
+          "duration_s": 19.7,
+          "fault_RMSE_m": 0.22518308415068966,
+          "clean_RMSE_m": 0.010919589512576017,
+          "delta_m": 0.21426349463811364,
+          "heading_RMSE_rad": 0.10505768499482973
+        },
+        {
+          "trajectory": "square",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.18506664399278183,
+          "clean_RMSE_m": 0.011747459440283744,
+          "delta_m": 0.1733191845524981,
+          "heading_RMSE_rad": 0.33316764798430754
+        },
+        {
+          "trajectory": "S_shape",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.1595960656248931,
+          "clean_RMSE_m": 0.0105007805257707,
+          "delta_m": 0.1490952850991224,
+          "heading_RMSE_rad": 0.18180569746526767
+        },
+        {
+          "trajectory": "circle",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.14063799669599975,
+          "clean_RMSE_m": 0.010456109467745013,
+          "delta_m": 0.13018188722825474,
+          "heading_RMSE_rad": 0.33500685543731473
+        },
+        {
+          "trajectory": "spin",
+          "duration_s": 8.0,
+          "fault_RMSE_m": 0.011240373320785929,
+          "clean_RMSE_m": 0.004996069637190212,
+          "delta_m": 0.006244303683595717,
+          "heading_RMSE_rad": 0.1632015559817351
+        }
+      ],
+      "symmetric_slip/gated_EKF": [
+        {
+          "trajectory": "corridor_traversal",
+          "duration_s": 55.4,
+          "fault_RMSE_m": 0.08624416312191353,
+          "clean_RMSE_m": 0.028571384049387943,
+          "delta_m": 0.05767277907252559,
+          "heading_RMSE_rad": 0.014011216544946326
+        },
+        {
+          "trajectory": "return_to_start",
+          "duration_s": 34.8,
+          "fault_RMSE_m": 0.08003298439281725,
+          "clean_RMSE_m": 0.01762472759228127,
+          "delta_m": 0.06240825680053598,
+          "heading_RMSE_rad": 0.01639418942739446
+        },
+        {
+          "trajectory": "figure_eight",
+          "duration_s": 24.0,
+          "fault_RMSE_m": 0.06812460295670875,
+          "clean_RMSE_m": 0.018420119329120545,
+          "delta_m": 0.0497044836275882,
+          "heading_RMSE_rad": 0.02648726250667665
+        },
+        {
+          "trajectory": "straight",
+          "duration_s": 20.0,
+          "fault_RMSE_m": 0.06318266311183318,
+          "clean_RMSE_m": 0.018067744067149248,
+          "delta_m": 0.045114919044683933,
+          "heading_RMSE_rad": 0.01018730669140783
+        },
+        {
+          "trajectory": "square",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.0596926900483913,
+          "clean_RMSE_m": 0.017623976023924914,
+          "delta_m": 0.04206871402446638,
+          "heading_RMSE_rad": 0.018918363393394536
+        },
+        {
+          "trajectory": "circle",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.05472165150561449,
+          "clean_RMSE_m": 0.01632011437693774,
+          "delta_m": 0.03840153712867675,
+          "heading_RMSE_rad": 0.012032876781959965
+        },
+        {
+          "trajectory": "zigzag",
+          "duration_s": 19.7,
+          "fault_RMSE_m": 0.052443201558373044,
+          "clean_RMSE_m": 0.03469762633362992,
+          "delta_m": 0.017745575224743126,
+          "heading_RMSE_rad": 0.024392635287214186
+        },
+        {
+          "trajectory": "repeated_turns",
+          "duration_s": 32.0,
+          "fault_RMSE_m": 0.04595795821123933,
+          "clean_RMSE_m": 0.019502914486351778,
+          "delta_m": 0.026455043724887554,
+          "heading_RMSE_rad": 0.02100916124093358
+        },
+        {
+          "trajectory": "S_shape",
+          "duration_s": 16.0,
+          "fault_RMSE_m": 0.04017214834576654,
+          "clean_RMSE_m": 0.01568383181020694,
+          "delta_m": 0.0244883165355596,
+          "heading_RMSE_rad": 0.019203760768607133
+        },
+        {
+          "trajectory": "revisit",
+          "duration_s": 48.0,
+          "fault_RMSE_m": 0.03864401808844559,
+          "clean_RMSE_m": 0.01883172187607222,
+          "delta_m": 0.019812296212373372,
+          "heading_RMSE_rad": 0.020478042274277547
+        },
+        {
+          "trajectory": "random_walk",
+          "duration_s": 38.4,
+          "fault_RMSE_m": 0.03646989598128649,
+          "clean_RMSE_m": 0.025918318889617206,
+          "delta_m": 0.010551577091669286,
+          "heading_RMSE_rad": 0.02610908042854787
+        },
+        {
+          "trajectory": "spin",
+          "duration_s": 8.0,
+          "fault_RMSE_m": 0.03436443174351429,
+          "clean_RMSE_m": 0.012422283755028093,
+          "delta_m": 0.021942147988486198,
+          "heading_RMSE_rad": 0.011123662339263318
+        },
+        {
+          "trajectory": "long_mixed",
+          "duration_s": 112.0,
+          "fault_RMSE_m": 0.030080072485182498,
+          "clean_RMSE_m": 0.018858170601972812,
+          "delta_m": 0.011221901883209685,
+          "heading_RMSE_rad": 0.019357688767636834
+        }
+      ]
+    },
+    "Q6_long_drift": {
+      "long112_by_environment": [
+        {
+          "environment": "open_sparse",
+          "duration_s": 112.0,
+          "encoder_counts": 0.002527616318940098,
+          "fixed_EKF": 0.01853488145392396,
+          "PF_fusion": 0.014733109888238246,
+          "gated_EKF": 0.018858170601972812
+        },
+        {
+          "environment": "straight_corridor",
+          "duration_s": 112.0,
+          "encoder_counts": 0.0017299218612822549,
+          "fixed_EKF": 0.016583668286489658,
+          "PF_fusion": 0.012322889514086091,
+          "gated_EKF": 0.01735330803807565
+        },
+        {
+          "environment": "narrow_corridor",
+          "duration_s": 112.0,
+          "encoder_counts": 0.001151775111124218,
+          "fixed_EKF": 0.01610702557594129,
+          "PF_fusion": 0.014205599717840465,
+          "gated_EKF": 0.016957788905540092
+        },
+        {
+          "environment": "L_corridor",
+          "duration_s": 112.0,
+          "encoder_counts": 0.0017299218612822549,
+          "fixed_EKF": 0.02036420833610908,
+          "PF_fusion": 0.011858132281056727,
+          "gated_EKF": 0.023116099373533767
+        },
+        {
+          "environment": "T_junction",
+          "duration_s": 112.0,
+          "encoder_counts": 0.0017299218612822549,
+          "fixed_EKF": 0.020928252745161424,
+          "PF_fusion": 0.015138796973196702,
+          "gated_EKF": 0.027063967345876183
+        },
+        {
+          "environment": "multiple_rooms",
+          "duration_s": 112.0,
+          "encoder_counts": 0.002527616318940098,
+          "fixed_EKF": 0.01930710350944659,
+          "PF_fusion": 0.017488709769901384,
+          "gated_EKF": 0.021337959990481006
+        },
+        {
+          "environment": "cluttered",
+          "duration_s": 112.0,
+          "encoder_counts": 0.002527616318940098,
+          "fixed_EKF": 0.016479037144171142,
+          "PF_fusion": 0.0159039828475654,
+          "gated_EKF": 0.017020011891119183
+        },
+        {
+          "environment": "symmetric",
+          "duration_s": 112.0,
+          "encoder_counts": 0.002527616318940098,
+          "fixed_EKF": 0.01937816396333969,
+          "PF_fusion": 0.014569360356361956,
+          "gated_EKF": 0.01977606139462419
+        },
+        {
+          "environment": "complex_loop",
+          "duration_s": 112.0,
+          "encoder_counts": 0.002527616318940098,
+          "fixed_EKF": 0.020680888700305367,
+          "PF_fusion": 0.013356307980757542,
+          "gated_EKF": 0.021232145201041615
+        }
+      ],
+      "open_world_duration_distance_context": [
+        {
+          "trajectory": "straight",
+          "duration_s": 20.0,
+          "actual_travel_m": 4.000000000000001,
+          "fixed_position_RMSE_m": 0.018685932292986554,
+          "PF_position_RMSE_m": 0.01399691682182062,
+          "fixed_RMSE_per_actual_meter": 0.004671483073246638
+        },
+        {
+          "trajectory": "spin",
+          "duration_s": 8.0,
+          "actual_travel_m": 0.0,
+          "fixed_position_RMSE_m": 0.012518551710962294,
+          "PF_position_RMSE_m": 0.004996069637190212,
+          "fixed_RMSE_per_actual_meter": null
+        },
+        {
+          "trajectory": "circle",
+          "duration_s": 16.0,
+          "actual_travel_m": 2.827433388230814,
+          "fixed_position_RMSE_m": 0.016253923896976854,
+          "PF_position_RMSE_m": 0.010456109467745013,
+          "fixed_RMSE_per_actual_meter": 0.005748649628540776
+        },
+        {
+          "trajectory": "square",
+          "duration_s": 16.0,
+          "actual_travel_m": 3.2000000000000006,
+          "fixed_position_RMSE_m": 0.01722523778339644,
+          "PF_position_RMSE_m": 0.011747459440283744,
+          "fixed_RMSE_per_actual_meter": 0.005382886807311386
+        },
+        {
+          "trajectory": "figure_eight",
+          "duration_s": 24.0,
+          "actual_travel_m": 5.6548667764616285,
+          "fixed_position_RMSE_m": 0.018331792039380963,
+          "PF_position_RMSE_m": 0.013192674349485687,
+          "fixed_RMSE_per_actual_meter": 0.0032417725764445965
+        },
+        {
+          "trajectory": "S_shape",
+          "duration_s": 16.0,
+          "actual_travel_m": 2.827433388230814,
+          "fixed_position_RMSE_m": 0.015279823892730936,
+          "PF_position_RMSE_m": 0.0105007805257707,
+          "fixed_RMSE_per_actual_meter": 0.005404132226892833
+        },
+        {
+          "trajectory": "zigzag",
+          "duration_s": 19.7,
+          "actual_travel_m": 3.5999999999999988,
+          "fixed_position_RMSE_m": 0.023820757461171238,
+          "PF_position_RMSE_m": 0.010919589512576017,
+          "fixed_RMSE_per_actual_meter": 0.006616877072547569
+        },
+        {
+          "trajectory": "corridor_traversal",
+          "duration_s": 55.4,
+          "actual_travel_m": 16.0,
+          "fixed_position_RMSE_m": 0.02922471534925957,
+          "PF_position_RMSE_m": 0.03825869694408067,
+          "fixed_RMSE_per_actual_meter": 0.0018265447093287232
+        },
+        {
+          "trajectory": "repeated_turns",
+          "duration_s": 32.0,
+          "actual_travel_m": 6.400000000000001,
+          "fixed_position_RMSE_m": 0.018887443676618706,
+          "PF_position_RMSE_m": 0.01372260605391214,
+          "fixed_RMSE_per_actual_meter": 0.002951163074471672
+        },
+        {
+          "trajectory": "long_mixed",
+          "duration_s": 112.0,
+          "actual_travel_m": 20.109733552923256,
+          "fixed_position_RMSE_m": 0.01853488145392396,
+          "PF_position_RMSE_m": 0.014733109888238246,
+          "fixed_RMSE_per_actual_meter": 0.0009216870728369066
+        },
+        {
+          "trajectory": "return_to_start",
+          "duration_s": 34.8,
+          "actual_travel_m": 8.0,
+          "fixed_position_RMSE_m": 0.017829468381696068,
+          "PF_position_RMSE_m": 0.015721179277806856,
+          "fixed_RMSE_per_actual_meter": 0.0022286835477120085
+        },
+        {
+          "trajectory": "revisit",
+          "duration_s": 48.0,
+          "actual_travel_m": 9.600000000000001,
+          "fixed_position_RMSE_m": 0.018640913883873917,
+          "PF_position_RMSE_m": 0.015145050219017592,
+          "fixed_RMSE_per_actual_meter": 0.0019417618629035327
+        },
+        {
+          "trajectory": "random_walk",
+          "duration_s": 38.4,
+          "actual_travel_m": 4.95,
+          "fixed_position_RMSE_m": 0.024037137219626224,
+          "PF_position_RMSE_m": 0.011007178554308853,
+          "fixed_RMSE_per_actual_meter": 0.004855987317096207
+        }
+      ],
+      "caveat": "Families have different duration/distance/curvature. These are descriptive comparisons,not a fully time-matched duration-only causal study."
+    },
+    "Q7_EKF_vs_PF": {
+      "nominal_cells": 117,
+      "PF_lower_mean": 111,
+      "fixed_lower_mean": 6,
+      "ties": 0,
+      "fixed_better_counterexamples": [
+        {
+          "environment": "L_corridor",
+          "trajectory": "corridor_traversal",
+          "fixed_m": 0.030203571831235846,
+          "PF_m": 0.047646354820155876
+        },
+        {
+          "environment": "cluttered",
+          "trajectory": "corridor_traversal",
+          "fixed_m": 0.03670714633332026,
+          "PF_m": 0.0469684294630686
+        },
+        {
+          "environment": "multiple_rooms",
+          "trajectory": "corridor_traversal",
+          "fixed_m": 0.030806117808622625,
+          "PF_m": 0.03168434785972453
+        },
+        {
+          "environment": "open_sparse",
+          "trajectory": "corridor_traversal",
+          "fixed_m": 0.02922471534925957,
+          "PF_m": 0.03825869694408067
+        },
+        {
+          "environment": "straight_corridor",
+          "trajectory": "corridor_traversal",
+          "fixed_m": 0.01943149446733992,
+          "PF_m": 0.022106368407133817
+        },
+        {
+          "environment": "symmetric",
+          "trajectory": "corridor_traversal",
+          "fixed_m": 0.03486031487687748,
+          "PF_m": 0.04068016117295484
+        }
+      ],
+      "caveat": "Approximate cascaded PF versus joint EKF;no universal superiority claim."
+    },
+    "Q8_gating_transfer": [
+      {
+        "environment": "open_sparse",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.3414448669201521,
+        "fixed_RMSE_m": 0.20133938862392362,
+        "gated_RMSE_m": 0.9981400431204831,
+        "gated_recovery_successes": 3,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "open_sparse",
+        "trajectory": "long_mixed",
+        "condition": "temporary_multi_recovery",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.3792145165938673,
+        "fixed_RMSE_m": 0.19794478167330892,
+        "gated_RMSE_m": 1.1033418713083016,
+        "gated_recovery_successes": 3,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "open_sparse",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.8126436781609195,
+        "fixed_RMSE_m": 0.45899007679840875,
+        "gated_RMSE_m": 0.9802348691975821,
+        "gated_recovery_successes": 0,
+        "fixed_recovery_successes": 2
+      },
+      {
+        "environment": "straight_corridor",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.18375634517766498,
+        "fixed_RMSE_m": 0.15002475439113364,
+        "gated_RMSE_m": 0.3972425777732121,
+        "gated_recovery_successes": 4,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "straight_corridor",
+        "trajectory": "long_mixed",
+        "condition": "temporary_multi_recovery",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.18399806623156878,
+        "fixed_RMSE_m": 0.15400588016198102,
+        "gated_RMSE_m": 0.39193344936526764,
+        "gated_recovery_successes": 4,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "straight_corridor",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 1.0,
+        "fixed_RMSE_m": 0.3279674196010962,
+        "gated_RMSE_m": 0.9720771010002792,
+        "gated_recovery_successes": 0,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "narrow_corridor",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.20186704811812517,
+        "fixed_RMSE_m": 0.08247335709153575,
+        "gated_RMSE_m": 0.4070528282153311,
+        "gated_recovery_successes": 4,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "narrow_corridor",
+        "trajectory": "long_mixed",
+        "condition": "temporary_multi_recovery",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.189851741244323,
+        "fixed_RMSE_m": 0.08142869593490171,
+        "gated_RMSE_m": 0.5192040239438095,
+        "gated_recovery_successes": 4,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "narrow_corridor",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 1.0,
+        "fixed_RMSE_m": 0.4793520616503346,
+        "gated_RMSE_m": 0.9968294819328886,
+        "gated_recovery_successes": 0,
+        "fixed_recovery_successes": 4
+      },
+      {
+        "environment": "L_corridor",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.16714210248283148,
+        "fixed_RMSE_m": 0.15812403813360512,
+        "gated_RMSE_m": 0.40545758575757895,
+        "gated_recovery_successes": 4,
+        "fixed_recovery_successes": 4
+      },
+      {
+        "environment": "L_corridor",
+        "trajectory": "long_mixed",
+        "condition": "temporary_multi_recovery",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.16671949286846277,
+        "fixed_RMSE_m": 0.17296698678154895,
+        "gated_RMSE_m": 0.41374496546606293,
+        "gated_recovery_successes": 4,
+        "fixed_recovery_successes": 4
+      },
+      {
+        "environment": "L_corridor",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.9538461538461539,
+        "fixed_RMSE_m": 0.49396743216866784,
+        "gated_RMSE_m": 0.9959445095866497,
+        "gated_recovery_successes": 0,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "T_junction",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.37121771217712174,
+        "fixed_RMSE_m": 0.14490465697663005,
+        "gated_RMSE_m": 0.5399582513142535,
+        "gated_recovery_successes": 3,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "T_junction",
+        "trajectory": "long_mixed",
+        "condition": "temporary_multi_recovery",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.22256193990511333,
+        "fixed_RMSE_m": 0.14346283910550517,
+        "gated_RMSE_m": 0.4381058410034638,
+        "gated_recovery_successes": 4,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "T_junction",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.957983193277311,
+        "fixed_RMSE_m": 0.5155455877678593,
+        "gated_RMSE_m": 0.9881554599824751,
+        "gated_recovery_successes": 0,
+        "fixed_recovery_successes": 2
+      },
+      {
+        "environment": "multiple_rooms",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.44989458889669715,
+        "fixed_RMSE_m": 0.2003501946717567,
+        "gated_RMSE_m": 1.2075820970218143,
+        "gated_recovery_successes": 3,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "multiple_rooms",
+        "trajectory": "long_mixed",
+        "condition": "temporary_multi_recovery",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.48067463106113845,
+        "fixed_RMSE_m": 0.1973225910004059,
+        "gated_RMSE_m": 1.2524642477109749,
+        "gated_recovery_successes": 3,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "multiple_rooms",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.8666666666666667,
+        "fixed_RMSE_m": 0.5165317717925262,
+        "gated_RMSE_m": 0.964700225764096,
+        "gated_recovery_successes": 0,
+        "fixed_recovery_successes": 2
+      },
+      {
+        "environment": "cluttered",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.4906487695749441,
+        "fixed_RMSE_m": 0.19915455086514602,
+        "gated_RMSE_m": 1.1103817163205407,
+        "gated_recovery_successes": 3,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "cluttered",
+        "trajectory": "long_mixed",
+        "condition": "temporary_multi_recovery",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.45360178970917225,
+        "fixed_RMSE_m": 0.19626529712076468,
+        "gated_RMSE_m": 1.0238221274500803,
+        "gated_recovery_successes": 3,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "cluttered",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.8192307692307692,
+        "fixed_RMSE_m": 0.4428253237143899,
+        "gated_RMSE_m": 0.9944867740050162,
+        "gated_recovery_successes": 0,
+        "fixed_recovery_successes": 2
+      },
+      {
+        "environment": "symmetric",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.49045599151643693,
+        "fixed_RMSE_m": 0.2003844922876891,
+        "gated_RMSE_m": 1.1595444455685235,
+        "gated_recovery_successes": 3,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "symmetric",
+        "trajectory": "long_mixed",
+        "condition": "temporary_multi_recovery",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.4541887592788971,
+        "fixed_RMSE_m": 0.19702161321939787,
+        "gated_RMSE_m": 1.09757306154277,
+        "gated_recovery_successes": 3,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "symmetric",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.4910112359550562,
+        "fixed_RMSE_m": 0.6048680728607031,
+        "gated_RMSE_m": 0.9779004635624545,
+        "gated_recovery_successes": 0,
+        "fixed_recovery_successes": 2
+      },
+      {
+        "environment": "complex_loop",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.3827792915531335,
+        "fixed_RMSE_m": 0.2001885446082751,
+        "gated_RMSE_m": 1.0702213918335532,
+        "gated_recovery_successes": 3,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "complex_loop",
+        "trajectory": "long_mixed",
+        "condition": "temporary_multi_recovery",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.3756948228882834,
+        "fixed_RMSE_m": 0.19687052326093282,
+        "gated_RMSE_m": 1.058289514021743,
+        "gated_recovery_successes": 3,
+        "fixed_recovery_successes": 5
+      },
+      {
+        "environment": "complex_loop",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "n": 5,
+        "healthy_landmark_post_restore_rejection_mean": 0.782051282051282,
+        "fixed_RMSE_m": 0.5651707625264575,
+        "gated_RMSE_m": 0.9676157367952962,
+        "gated_recovery_successes": 0,
+        "fixed_recovery_successes": 2
+      }
+    ],
+    "Q9_post_failure_rejection": {
+      "highest_cases": [
+        {
+          "environment": "straight_corridor",
+          "trajectory": "straight",
+          "condition": "severe_combined",
+          "n": 5,
+          "healthy_landmark_post_restore_rejection_mean": 1.0,
+          "fixed_RMSE_m": 0.3279674196010962,
+          "gated_RMSE_m": 0.9720771010002792,
+          "gated_recovery_successes": 0,
+          "fixed_recovery_successes": 5
+        },
+        {
+          "environment": "narrow_corridor",
+          "trajectory": "straight",
+          "condition": "severe_combined",
+          "n": 5,
+          "healthy_landmark_post_restore_rejection_mean": 1.0,
+          "fixed_RMSE_m": 0.4793520616503346,
+          "gated_RMSE_m": 0.9968294819328886,
+          "gated_recovery_successes": 0,
+          "fixed_recovery_successes": 4
+        },
+        {
+          "environment": "T_junction",
+          "trajectory": "straight",
+          "condition": "severe_combined",
+          "n": 5,
+          "healthy_landmark_post_restore_rejection_mean": 0.957983193277311,
+          "fixed_RMSE_m": 0.5155455877678593,
+          "gated_RMSE_m": 0.9881554599824751,
+          "gated_recovery_successes": 0,
+          "fixed_recovery_successes": 2
+        },
+        {
+          "environment": "L_corridor",
+          "trajectory": "straight",
+          "condition": "severe_combined",
+          "n": 5,
+          "healthy_landmark_post_restore_rejection_mean": 0.9538461538461539,
+          "fixed_RMSE_m": 0.49396743216866784,
+          "gated_RMSE_m": 0.9959445095866497,
+          "gated_recovery_successes": 0,
+          "fixed_recovery_successes": 5
+        },
+        {
+          "environment": "multiple_rooms",
+          "trajectory": "straight",
+          "condition": "severe_combined",
+          "n": 5,
+          "healthy_landmark_post_restore_rejection_mean": 0.8666666666666667,
+          "fixed_RMSE_m": 0.5165317717925262,
+          "gated_RMSE_m": 0.964700225764096,
+          "gated_recovery_successes": 0,
+          "fixed_recovery_successes": 2
+        },
+        {
+          "environment": "cluttered",
+          "trajectory": "straight",
+          "condition": "severe_combined",
+          "n": 5,
+          "healthy_landmark_post_restore_rejection_mean": 0.8192307692307692,
+          "fixed_RMSE_m": 0.4428253237143899,
+          "gated_RMSE_m": 0.9944867740050162,
+          "gated_recovery_successes": 0,
+          "fixed_recovery_successes": 2
+        },
+        {
+          "environment": "open_sparse",
+          "trajectory": "straight",
+          "condition": "severe_combined",
+          "n": 5,
+          "healthy_landmark_post_restore_rejection_mean": 0.8126436781609195,
+          "fixed_RMSE_m": 0.45899007679840875,
+          "gated_RMSE_m": 0.9802348691975821,
+          "gated_recovery_successes": 0,
+          "fixed_recovery_successes": 2
+        },
+        {
+          "environment": "complex_loop",
+          "trajectory": "straight",
+          "condition": "severe_combined",
+          "n": 5,
+          "healthy_landmark_post_restore_rejection_mean": 0.782051282051282,
+          "fixed_RMSE_m": 0.5651707625264575,
+          "gated_RMSE_m": 0.9676157367952962,
+          "gated_recovery_successes": 0,
+          "fixed_recovery_successes": 2
+        },
+        {
+          "environment": "symmetric",
+          "trajectory": "straight",
+          "condition": "severe_combined",
+          "n": 5,
+          "healthy_landmark_post_restore_rejection_mean": 0.4910112359550562,
+          "fixed_RMSE_m": 0.6048680728607031,
+          "gated_RMSE_m": 0.9779004635624545,
+          "gated_recovery_successes": 0,
+          "fixed_recovery_successes": 2
+        }
+      ],
+      "caveat": "Healthy post-restoration innovations assessed offline; labels never enter deployment policy. Long feasible variants differ in scale,so geometry alone is not causal attribution."
+    },
+    "Q10_covariance": [
+      {
+        "environment": "open_sparse",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.3539646706789069
+      },
+      {
+        "environment": "open_sparse",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.35048375716189334
+      },
+      {
+        "environment": "open_sparse",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.440482346958573
+      },
+      {
+        "environment": "open_sparse",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0.6,
+        "accepted_NIS_per_dimension": 0.25736338178734475
+      },
+      {
+        "environment": "open_sparse",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 82.51222231239281
+      },
+      {
+        "environment": "open_sparse",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 0.253910924562896
+      },
+      {
+        "environment": "straight_corridor",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.42006849402074437
+      },
+      {
+        "environment": "straight_corridor",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.4177887847764169
+      },
+      {
+        "environment": "straight_corridor",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 0.6,
+        "accepted_NIS_per_dimension": 0.7057668598310997
+      },
+      {
+        "environment": "straight_corridor",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0.8,
+        "accepted_NIS_per_dimension": 0.3925303270598741
+      },
+      {
+        "environment": "straight_corridor",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 106.3296566519137
+      },
+      {
+        "environment": "straight_corridor",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 0.24664643243051904
+      },
+      {
+        "environment": "narrow_corridor",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.4189942069572653
+      },
+      {
+        "environment": "narrow_corridor",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.4179603666257574
+      },
+      {
+        "environment": "narrow_corridor",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.539355353207449
+      },
+      {
+        "environment": "narrow_corridor",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0.8,
+        "accepted_NIS_per_dimension": 0.3812841799606695
+      },
+      {
+        "environment": "narrow_corridor",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 106.16080802883033
+      },
+      {
+        "environment": "narrow_corridor",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 0.23837402743551217
+      },
+      {
+        "environment": "L_corridor",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.19885635280161387
+      },
+      {
+        "environment": "L_corridor",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.19716377573614435
+      },
+      {
+        "environment": "L_corridor",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 0.6,
+        "accepted_NIS_per_dimension": 0.5511392810556165
+      },
+      {
+        "environment": "L_corridor",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0.8,
+        "accepted_NIS_per_dimension": 0.2594621374970784
+      },
+      {
+        "environment": "L_corridor",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 35.20040459620146
+      },
+      {
+        "environment": "L_corridor",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 0.15784569976568427
+      },
+      {
+        "environment": "T_junction",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.2854448668939084
+      },
+      {
+        "environment": "T_junction",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.28220265256062627
+      },
+      {
+        "environment": "T_junction",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 0.8,
+        "accepted_NIS_per_dimension": 0.4166701236791365
+      },
+      {
+        "environment": "T_junction",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0.6,
+        "accepted_NIS_per_dimension": 0.21729383615410452
+      },
+      {
+        "environment": "T_junction",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 66.24566907527549
+      },
+      {
+        "environment": "T_junction",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 0.17725736644616388
+      },
+      {
+        "environment": "multiple_rooms",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.21131426327700414
+      },
+      {
+        "environment": "multiple_rooms",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.20848096983163392
+      },
+      {
+        "environment": "multiple_rooms",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.3660255600456496
+      },
+      {
+        "environment": "multiple_rooms",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0.6,
+        "accepted_NIS_per_dimension": 0.17522397419823146
+      },
+      {
+        "environment": "multiple_rooms",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 47.025274798518616
+      },
+      {
+        "environment": "multiple_rooms",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 0.20611632429488294
+      },
+      {
+        "environment": "cluttered",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.25950477616774975
+      },
+      {
+        "environment": "cluttered",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.2562155983482972
+      },
+      {
+        "environment": "cluttered",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.43000381007447447
+      },
+      {
+        "environment": "cluttered",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0.6,
+        "accepted_NIS_per_dimension": 0.2112124878469806
+      },
+      {
+        "environment": "cluttered",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 63.06304831486839
+      },
+      {
+        "environment": "cluttered",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 0.24686500157852023
+      },
+      {
+        "environment": "symmetric",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.33938908386910843
+      },
+      {
+        "environment": "symmetric",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.3358320719372957
+      },
+      {
+        "environment": "symmetric",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.40280563519232254
+      },
+      {
+        "environment": "symmetric",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0.6,
+        "accepted_NIS_per_dimension": 0.1870776869351578
+      },
+      {
+        "environment": "symmetric",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 70.49597779244222
+      },
+      {
+        "environment": "symmetric",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 0.30331604461051953
+      },
+      {
+        "environment": "complex_loop",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.2180863116278803
+      },
+      {
+        "environment": "complex_loop",
+        "trajectory": "straight",
+        "condition": "clean",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.21708884213470672
+      },
+      {
+        "environment": "complex_loop",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 1,
+        "accepted_NIS_per_dimension": 0.4026016751576633
+      },
+      {
+        "environment": "complex_loop",
+        "trajectory": "long_mixed",
+        "condition": "triple_failure",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0.6,
+        "accepted_NIS_per_dimension": 0.2145438279810849
+      },
+      {
+        "environment": "complex_loop",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "fixed_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 49.678911669389606
+      },
+      {
+        "environment": "complex_loop",
+        "trajectory": "straight",
+        "condition": "severe_combined",
+        "strategy": "gated_EKF",
+        "final_pose95_coverage_fraction": 0,
+        "accepted_NIS_per_dimension": 0.24294004743283323
+      }
+    ],
+    "Q11_degeneracy": {
+      "lowest_update_ESS_cases": [
+        {
+          "environment": "open_sparse",
+          "trajectory": "corridor_traversal",
+          "landmark_mode": "moderate",
+          "condition": "encoder_calibration",
+          "mean_update_ESS": 5.905094827819385,
+          "fraction_ESS_below25": 0.9487364620938628,
+          "RMSE_m": 5.180155639444165
+        },
+        {
+          "environment": "open_sparse",
+          "trajectory": "revisit",
+          "landmark_mode": "moderate",
+          "condition": "symmetric_slip",
+          "mean_update_ESS": 7.477643399426703,
+          "fraction_ESS_below25": 0.9158333333333333,
+          "RMSE_m": 0.4092040943606985
+        },
+        {
+          "environment": "open_sparse",
+          "trajectory": "long_mixed",
+          "landmark_mode": "moderate",
+          "condition": "encoder_calibration",
+          "mean_update_ESS": 7.9331669566599174,
+          "fraction_ESS_below25": 0.9371428571428572,
+          "RMSE_m": 0.6277834373478887
+        },
+        {
+          "environment": "narrow_corridor",
+          "trajectory": "straight",
+          "landmark_mode": "moderate",
+          "condition": "severe_combined",
+          "mean_update_ESS": 9.525273742909715,
+          "fraction_ESS_below25": 0.8179788899912739,
+          "RMSE_m": 0.9383839306760574
+        },
+        {
+          "environment": "open_sparse",
+          "trajectory": "return_to_start",
+          "landmark_mode": "moderate",
+          "condition": "encoder_calibration",
+          "mean_update_ESS": 9.558743639980424,
+          "fraction_ESS_below25": 0.9045977011494253,
+          "RMSE_m": 0.8844948870629302
+        },
+        {
+          "environment": "straight_corridor",
+          "trajectory": "straight",
+          "landmark_mode": "moderate",
+          "condition": "severe_combined",
+          "mean_update_ESS": 10.255570535287301,
+          "fraction_ESS_below25": 0.8073232365492428,
+          "RMSE_m": 0.9492609189393585
+        },
+        {
+          "environment": "open_sparse",
+          "trajectory": "repeated_turns",
+          "landmark_mode": "moderate",
+          "condition": "symmetric_slip",
+          "mean_update_ESS": 10.682024813508914,
+          "fraction_ESS_below25": 0.8675,
+          "RMSE_m": 0.4708537730540268
+        },
+        {
+          "environment": "open_sparse",
+          "trajectory": "revisit",
+          "landmark_mode": "moderate",
+          "condition": "encoder_calibration",
+          "mean_update_ESS": 11.899384720449921,
+          "fraction_ESS_below25": 0.8808333333333334,
+          "RMSE_m": 0.31707043761722103
+        },
+        {
+          "environment": "open_sparse",
+          "trajectory": "figure_eight",
+          "landmark_mode": "moderate",
+          "condition": "symmetric_slip",
+          "mean_update_ESS": 12.218960969403048,
+          "fraction_ESS_below25": 0.8266666666666667,
+          "RMSE_m": 0.5371641626161026
+        },
+        {
+          "environment": "open_sparse",
+          "trajectory": "long_mixed",
+          "landmark_mode": "moderate",
+          "condition": "symmetric_slip",
+          "mean_update_ESS": 13.012935301264468,
+          "fraction_ESS_below25": 0.7992857142857143,
+          "RMSE_m": 0.42638505887898054
+        },
+        {
+          "environment": "open_sparse",
+          "trajectory": "straight",
+          "landmark_mode": "moderate",
+          "condition": "severe_combined",
+          "mean_update_ESS": 13.42331763442515,
+          "fraction_ESS_below25": 0.8014537934661774,
+          "RMSE_m": 0.9739960373407236
+        },
+        {
+          "environment": "narrow_corridor",
+          "trajectory": "straight",
+          "landmark_mode": "moderate",
+          "condition": "encoder_calibration",
+          "mean_update_ESS": 13.76192268547015,
+          "fraction_ESS_below25": 0.862,
+          "RMSE_m": 0.2628876539665845
+        }
+      ],
+      "caveat": "ESS measured at accepted landmark packets before resampling;high all-step ESS can reflect uniform plateaus."
+    },
+    "Q12_tradeoff": {
+      "matched_nominal_straight": [
+        {
+          "environment": "L_corridor",
+          "strategy": "PF_fusion",
+          "position_RMSE_m": 0.008646617680915784,
+          "mean_runtime_s": 0.47336530048632997,
+          "median_runtime_s": 0.4738591003115289
+        },
+        {
+          "environment": "L_corridor",
+          "strategy": "encoder_counts",
+          "position_RMSE_m": 3.4277605153315815e-05,
+          "mean_runtime_s": 0.004093279212247581,
+          "median_runtime_s": 0.004062598163727671
+        },
+        {
+          "environment": "L_corridor",
+          "strategy": "fixed_EKF",
+          "position_RMSE_m": 0.016651857220009014,
+          "mean_runtime_s": 0.13438205992570146,
+          "median_runtime_s": 0.11876240035053343
+        },
+        {
+          "environment": "L_corridor",
+          "strategy": "gated_EKF",
+          "position_RMSE_m": 0.016259774137195152,
+          "mean_runtime_s": 0.13526739964727313,
+          "median_runtime_s": 0.13456579972989857
+        },
+        {
+          "environment": "T_junction",
+          "strategy": "PF_fusion",
+          "position_RMSE_m": 0.012874360784499779,
+          "mean_runtime_s": 0.55110741967801,
+          "median_runtime_s": 0.5515422992757522
+        },
+        {
+          "environment": "T_junction",
+          "strategy": "encoder_counts",
+          "position_RMSE_m": 3.4277605153315815e-05,
+          "mean_runtime_s": 0.004264279885683208,
+          "median_runtime_s": 0.0042138006538152695
+        },
+        {
+          "environment": "T_junction",
+          "strategy": "fixed_EKF",
+          "position_RMSE_m": 0.016566220463478554,
+          "mean_runtime_s": 0.13446018007816746,
+          "median_runtime_s": 0.13382470037322491
+        },
+        {
+          "environment": "T_junction",
+          "strategy": "gated_EKF",
+          "position_RMSE_m": 0.016748556831983258,
+          "mean_runtime_s": 0.15487410022178666,
+          "median_runtime_s": 0.15412290091626346
+        },
+        {
+          "environment": "cluttered",
+          "strategy": "PF_fusion",
+          "position_RMSE_m": 0.012039370949102755,
+          "mean_runtime_s": 0.5260895804152824,
+          "median_runtime_s": 0.5258357009734027
+        },
+        {
+          "environment": "cluttered",
+          "strategy": "encoder_counts",
+          "position_RMSE_m": 3.4277605153315815e-05,
+          "mean_runtime_s": 0.004201219987589866,
+          "median_runtime_s": 0.004253498918842524
+        },
+        {
+          "environment": "cluttered",
+          "strategy": "fixed_EKF",
+          "position_RMSE_m": 0.01875592213830098,
+          "mean_runtime_s": 0.1347638400620781,
+          "median_runtime_s": 0.1346386995865032
+        },
+        {
+          "environment": "cluttered",
+          "strategy": "gated_EKF",
+          "position_RMSE_m": 0.018053340875376862,
+          "mean_runtime_s": 0.15307965991087258,
+          "median_runtime_s": 0.15251219912897795
+        },
+        {
+          "environment": "complex_loop",
+          "strategy": "PF_fusion",
+          "position_RMSE_m": 0.010944752650031682,
+          "mean_runtime_s": 1.4068680394790136,
+          "median_runtime_s": 1.3713707000133581
+        },
+        {
+          "environment": "complex_loop",
+          "strategy": "encoder_counts",
+          "position_RMSE_m": 3.4277605153315815e-05,
+          "mean_runtime_s": 0.012438579683657736,
+          "median_runtime_s": 0.012316200707573444
+        },
+        {
+          "environment": "complex_loop",
+          "strategy": "fixed_EKF",
+          "position_RMSE_m": 0.020893795376533617,
+          "mean_runtime_s": 0.3887589396676049,
+          "median_runtime_s": 0.3968716984963976
+        },
+        {
+          "environment": "complex_loop",
+          "strategy": "gated_EKF",
+          "position_RMSE_m": 0.020595780786540216,
+          "mean_runtime_s": 0.4388980000163428,
+          "median_runtime_s": 0.4205514000495896
+        },
+        {
+          "environment": "multiple_rooms",
+          "strategy": "PF_fusion",
+          "position_RMSE_m": 0.014919420080244094,
+          "mean_runtime_s": 0.4936375203425996,
+          "median_runtime_s": 0.49299410096136853
+        },
+        {
+          "environment": "multiple_rooms",
+          "strategy": "encoder_counts",
+          "position_RMSE_m": 3.4277605153315815e-05,
+          "mean_runtime_s": 0.0041615998605266215,
+          "median_runtime_s": 0.004216698696836829
+        },
+        {
+          "environment": "multiple_rooms",
+          "strategy": "fixed_EKF",
+          "position_RMSE_m": 0.01998763319881435,
+          "mean_runtime_s": 0.12748179968912154,
+          "median_runtime_s": 0.12680019834078848
+        },
+        {
+          "environment": "multiple_rooms",
+          "strategy": "gated_EKF",
+          "position_RMSE_m": 0.01947146891135874,
+          "mean_runtime_s": 0.14242563999723643,
+          "median_runtime_s": 0.14095710002584383
+        },
+        {
+          "environment": "narrow_corridor",
+          "strategy": "PF_fusion",
+          "position_RMSE_m": 0.011863046787387364,
+          "mean_runtime_s": 0.6680875404737889,
+          "median_runtime_s": 0.6627857988351025
+        },
+        {
+          "environment": "narrow_corridor",
+          "strategy": "encoder_counts",
+          "position_RMSE_m": 3.4277605153315815e-05,
+          "mean_runtime_s": 0.0042236994719132784,
+          "median_runtime_s": 0.004268301650881767
+        },
+        {
+          "environment": "narrow_corridor",
+          "strategy": "fixed_EKF",
+          "position_RMSE_m": 0.014661778284344373,
+          "mean_runtime_s": 0.1705802992451936,
+          "median_runtime_s": 0.16847369936294854
+        },
+        {
+          "environment": "narrow_corridor",
+          "strategy": "gated_EKF",
+          "position_RMSE_m": 0.014687029280235625,
+          "mean_runtime_s": 0.19672835987294093,
+          "median_runtime_s": 0.19406370009528473
+        },
+        {
+          "environment": "open_sparse",
+          "strategy": "PF_fusion",
+          "position_RMSE_m": 0.01399691682182062,
+          "mean_runtime_s": 0.5529053004109301,
+          "median_runtime_s": 0.5517756001208909
+        },
+        {
+          "environment": "open_sparse",
+          "strategy": "encoder_counts",
+          "position_RMSE_m": 3.4277605153315815e-05,
+          "mean_runtime_s": 0.003874519793316722,
+          "median_runtime_s": 0.003889998886734247
+        },
+        {
+          "environment": "open_sparse",
+          "strategy": "fixed_EKF",
+          "position_RMSE_m": 0.018685932292986554,
+          "mean_runtime_s": 0.1412003199569881,
+          "median_runtime_s": 0.14009540027473122
+        },
+        {
+          "environment": "open_sparse",
+          "strategy": "gated_EKF",
+          "position_RMSE_m": 0.018067744067149248,
+          "mean_runtime_s": 0.15964211964746938,
+          "median_runtime_s": 0.159463798860088
+        },
+        {
+          "environment": "straight_corridor",
+          "strategy": "PF_fusion",
+          "position_RMSE_m": 0.012239368297011485,
+          "mean_runtime_s": 0.6589576401282102,
+          "median_runtime_s": 0.6582659013220109
+        },
+        {
+          "environment": "straight_corridor",
+          "strategy": "encoder_counts",
+          "position_RMSE_m": 3.4277605153315815e-05,
+          "mean_runtime_s": 0.0042132198461331425,
+          "median_runtime_s": 0.004237199842464179
+        },
+        {
+          "environment": "straight_corridor",
+          "strategy": "fixed_EKF",
+          "position_RMSE_m": 0.01591901365426629,
+          "mean_runtime_s": 0.16817886016797273,
+          "median_runtime_s": 0.1680404007784091
+        },
+        {
+          "environment": "straight_corridor",
+          "strategy": "gated_EKF",
+          "position_RMSE_m": 0.01628570020017876,
+          "mean_runtime_s": 0.19294407995184884,
+          "median_runtime_s": 0.19237299932865426
+        },
+        {
+          "environment": "symmetric",
+          "strategy": "PF_fusion",
+          "position_RMSE_m": 0.012353200583814988,
+          "mean_runtime_s": 0.6383396800141782,
+          "median_runtime_s": 0.6036038998281583
+        },
+        {
+          "environment": "symmetric",
+          "strategy": "encoder_counts",
+          "position_RMSE_m": 3.4277605153315815e-05,
+          "mean_runtime_s": 0.004551339917816222,
+          "median_runtime_s": 0.004309901618398726
+        },
+        {
+          "environment": "symmetric",
+          "strategy": "fixed_EKF",
+          "position_RMSE_m": 0.019893487733523823,
+          "mean_runtime_s": 0.1632237805868499,
+          "median_runtime_s": 0.1552693002158776
+        },
+        {
+          "environment": "symmetric",
+          "strategy": "gated_EKF",
+          "position_RMSE_m": 0.01965400827769348,
+          "mean_runtime_s": 0.18582878013839946,
+          "median_runtime_s": 0.17621469969162717
+        }
+      ],
+      "caveat": "Count-only has no map. Method wall times include OS scheduling and the background/resume setting,not dedicated hardware benchmark or full-suite speedup."
+    },
+    "Q13_research_candidates": [
+      "Frozen gate transfer under map/visibility changes",
+      "Healthy-data re-admission after coupled outages",
+      "Temporal process uncertainty and model-mismatch calibration",
+      "Finite particle support versus added landmark information"
+    ],
+    "no_final_thesis_selected": true
+  },
+  "diagnostic_scope_note": "Permanent decoder-calibration mismatch is a design parameter,not included in transient injected-fault truth annotations. Inherited per-run detector FPR/FNR for encoder_calibration must not be interpreted as calibration-detection scores; localization,NIS and covariance metrics remain valid. Primary transfer analyses use timestamped Stage12fault profiles.",
+  "raw_diagnostics": "results\\data\\stage_13_raw_geometry_diagnostics_20261024_203703_054385.csv",
+  "raw_diagnostics_sha256": "14db30dc23be1b358ccbb4a3128d4dc7de9b75aef07f959f626658af8b5b104a",
+  "historical_integrity": "PASS",
+  "preserved_original_files": 11267,
+  "historical_integrity_scope": "Full prior-file hashes checked in final acceptance audit; final append step rechecks four original documentation byte prefixes only.",
+  "audit": "results\\data\\stage_13_final_acceptance_audit_20261024_203703_054385.json",
+  "audit_sha256": "fbfcb3de4101af7ee6f19c4693da8d005e2d216d699f5cb439f3087ba207a2eb",
+  "phase_wall_s": {
+    "physics_geometry_visibility_preparation": 65.46984490001341,
+    "numerical_matrix": 5064.583970399981,
+    "trajectory_fault_supplement_preparation": 38.395745099987835,
+    "trajectory_fault_supplement_numeric": 229.58048040000722,
+    "visualization": 122.4479571999982,
+    "documentation": 0.1591992000467144,
+    "validation_attempt": 828.7079145999742
+  },
+  "active_invocations_wall_s": 6397.916551400034,
+  "png_count": 24,
+  "gif_count": 6,
+  "gif_frames": [
+    27,
+    26,
+    26,
+    29,
+    27,
+    26
+  ],
+  "next_roadmap_stage": "Stage14 metrics consolidation, not completed by this task",
+  "final_scientific_report_sha256": "4bb33165f89e55838e13d33810a198d1de1dd9e13e2170884fe2f8fa32926bb5"
+}

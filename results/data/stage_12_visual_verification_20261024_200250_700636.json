@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "manually_inspected": "Original22 PNG contact sheets and six GIF middle frames visually inspected. All six GIFs have30decoded frames; acceptance audit verifies actual ground-truth coordinate movement.",
+  "canonical_architecture": "results\\figures\\stage12_23_shared_input_architecture_20261024_200250_700636.png",
+  "canonical_architecture_sha256": "58baf1807435af68a96c12d7ace7dab3e428da3caeace03b98168b6dee56ebcf",
+  "architecture_note": "SupplementaryFigure23 explicitly shows all fusion strategies consume the same packet bus. OriginalFigure1 displays selected paths only and is preserved;Figure23 is the canonical full connection diagram.",
+  "accepted_png_count": 23,
+  "gif_count": 6,
+  "gif_frames": [
+    30,
+    30,
+    30,
+    30,
+    30,
+    30
+  ],
+  "original_audit": "results\\data\\stage_12_final_acceptance_audit_20261024_200250_700636.json",
+  "original_audit_sha256": "265bbee932dffc485839d41faed2bff41673d16d95f111db6866676c2d3555bd",
+  "final_scientific_review": "results\\data\\stage_12_final_scientific_review_20261024_200250_700636.json",
+  "historical_integrity": "PASS",
+  "preserved_original_files": 10040,
+  "final_scientific_report_sha256": "624c0d162d077d5277cda927be4e247d6bb317f2fcfca6d8dee9454515bb3627"
+}

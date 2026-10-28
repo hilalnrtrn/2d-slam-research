@@ -1,0 +1,1992 @@
+{
+  "configurations": [
+    {
+      "name": "single_front",
+      "family": "single",
+      "experiment_id": "7.1",
+      "aliases": [
+        "7.4_180",
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 1,
+      "nominal_beam_budget": 61,
+      "nominal_union_fov_deg": 180.0,
+      "nominal_fov_sum_deg": 180.0
+    },
+    {
+      "name": "dual_front_rear",
+      "family": "dual",
+      "experiment_id": "7.2",
+      "aliases": [
+        "7.4_dual180",
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "rear",
+          "offset_x_m": -0.25,
+          "offset_y_m": 0,
+          "yaw_rad": 3.141592653589793,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 2,
+      "nominal_beam_budget": 122,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 360.0
+    },
+    {
+      "name": "dual_front_side",
+      "family": "dual",
+      "experiment_id": "7.2",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 2,
+      "nominal_beam_budget": 122,
+      "nominal_union_fov_deg": 270.0,
+      "nominal_fov_sum_deg": 360.0
+    },
+    {
+      "name": "dual_overlap",
+      "family": "overlap",
+      "experiment_id": "7.2",
+      "aliases": [
+        "7.6",
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front_a",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.15,
+          "yaw_rad": -0.5235987755982988,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "front_b",
+          "offset_x_m": 0.25,
+          "offset_y_m": -0.15,
+          "yaw_rad": 0.5235987755982988,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 2,
+      "nominal_beam_budget": 122,
+      "nominal_union_fov_deg": 180.0,
+      "nominal_fov_sum_deg": 239.99999999999997
+    },
+    {
+      "name": "dual_nonoverlap",
+      "family": "overlap",
+      "experiment_id": "7.2",
+      "aliases": [
+        "7.4_dual90",
+        "7.6",
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 1.5707963267948966,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "rear",
+          "offset_x_m": -0.25,
+          "offset_y_m": 0,
+          "yaw_rad": 3.141592653589793,
+          "fov_rad": 1.5707963267948966,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 2,
+      "nominal_beam_budget": 122,
+      "nominal_union_fov_deg": 180.0,
+      "nominal_fov_sum_deg": 180.0
+    },
+    {
+      "name": "triple_front_left_right",
+      "family": "triple",
+      "experiment_id": "7.3",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "right",
+          "offset_x_m": 0,
+          "offset_y_m": -0.25,
+          "yaw_rad": -1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 3,
+      "nominal_beam_budget": 183,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 540.0
+    },
+    {
+      "name": "triple_front_rear_side",
+      "family": "triple",
+      "experiment_id": "7.3",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "rear",
+          "offset_x_m": -0.25,
+          "offset_y_m": 0,
+          "yaw_rad": 3.141592653589793,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 3,
+      "nominal_beam_budget": 183,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 540.0
+    },
+    {
+      "name": "triple_distributed",
+      "family": "triple",
+      "experiment_id": "7.3",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 2.0943951023931953,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "right",
+          "offset_x_m": 0,
+          "offset_y_m": -0.25,
+          "yaw_rad": -2.0943951023931953,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 3,
+      "nominal_beam_budget": 183,
+      "nominal_union_fov_deg": 359.99999999999994,
+      "nominal_fov_sum_deg": 359.99999999999994
+    },
+    {
+      "name": "single_fov90",
+      "family": "fov",
+      "experiment_id": "7.4",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 1.5707963267948966,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 1,
+      "nominal_beam_budget": 61,
+      "nominal_union_fov_deg": 90.0,
+      "nominal_fov_sum_deg": 90.0
+    },
+    {
+      "name": "single_fov270",
+      "family": "fov",
+      "experiment_id": "7.4",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 4.71238898038469,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 1,
+      "nominal_beam_budget": 61,
+      "nominal_union_fov_deg": 269.99999999999994,
+      "nominal_fov_sum_deg": 270.0
+    },
+    {
+      "name": "single_fov360",
+      "family": "fov",
+      "experiment_id": "7.4",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 6.283185307179586,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 1,
+      "nominal_beam_budget": 61,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 360.0
+    },
+    {
+      "name": "dual_fov270",
+      "family": "fov",
+      "experiment_id": "7.4",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 4.71238898038469,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "rear",
+          "offset_x_m": -0.25,
+          "offset_y_m": 0,
+          "yaw_rad": 3.141592653589793,
+          "fov_rad": 4.71238898038469,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 2,
+      "nominal_beam_budget": 122,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 540.0
+    },
+    {
+      "name": "dual_fov360",
+      "family": "fov",
+      "experiment_id": "7.4",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 6.283185307179586,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "rear",
+          "offset_x_m": -0.25,
+          "offset_y_m": 0,
+          "yaw_rad": 3.141592653589793,
+          "fov_rad": 6.283185307179586,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 2,
+      "nominal_beam_budget": 122,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 720.0
+    },
+    {
+      "name": "placement_center",
+      "family": "placement",
+      "experiment_id": "7.5",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 1,
+      "nominal_beam_budget": 61,
+      "nominal_union_fov_deg": 180.0,
+      "nominal_fov_sum_deg": 180.0
+    },
+    {
+      "name": "placement_forward075",
+      "family": "placement",
+      "experiment_id": "7.5",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.75,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 1,
+      "nominal_beam_budget": 61,
+      "nominal_union_fov_deg": 180.0,
+      "nominal_fov_sum_deg": 180.0
+    },
+    {
+      "name": "placement_yaw45",
+      "family": "placement",
+      "experiment_id": "7.5",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.7853981633974483,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 1,
+      "nominal_beam_budget": 61,
+      "nominal_union_fov_deg": 179.99999999999994,
+      "nominal_fov_sum_deg": 180.0
+    },
+    {
+      "name": "placement_dual_wide",
+      "family": "placement",
+      "experiment_id": "7.5",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.75,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "rear",
+          "offset_x_m": -0.75,
+          "offset_y_m": 0,
+          "yaw_rad": 3.141592653589793,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 2,
+      "nominal_beam_budget": 122,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 360.0
+    },
+    {
+      "name": "overlap_colocated",
+      "family": "overlap",
+      "experiment_id": "7.6",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "co_a",
+          "offset_x_m": 0,
+          "offset_y_m": 0,
+          "yaw_rad": 0,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "co_b",
+          "offset_x_m": 0,
+          "offset_y_m": 0,
+          "yaw_rad": 0,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 2,
+      "nominal_beam_budget": 122,
+      "nominal_union_fov_deg": 120.00000000000001,
+      "nominal_fov_sum_deg": 239.99999999999997
+    },
+    {
+      "name": "overlap_adjacent",
+      "family": "overlap",
+      "experiment_id": "7.6",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front_a",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.15,
+          "yaw_rad": -1.0471975511965976,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "front_b",
+          "offset_x_m": 0.25,
+          "offset_y_m": -0.15,
+          "yaw_rad": 1.0471975511965976,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 2,
+      "nominal_beam_budget": 122,
+      "nominal_union_fov_deg": 239.99999999999994,
+      "nominal_fov_sum_deg": 239.99999999999997
+    },
+    {
+      "name": "budget_single360",
+      "family": "budget",
+      "experiment_id": "7.10",
+      "aliases": [
+        "7.1",
+        "7.4",
+        "budget120",
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 6.283185307179586,
+          "beam_count": 120,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 1,
+      "nominal_beam_budget": 120,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 360.0
+    },
+    {
+      "name": "budget_dual",
+      "family": "budget",
+      "experiment_id": "7.10",
+      "aliases": [
+        "7.2",
+        "budget120",
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 60,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "rear",
+          "offset_x_m": -0.25,
+          "offset_y_m": 0,
+          "yaw_rad": 3.141592653589793,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 60,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 2,
+      "nominal_beam_budget": 120,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 360.0
+    },
+    {
+      "name": "budget_triple",
+      "family": "budget",
+      "experiment_id": "7.10",
+      "aliases": [
+        "7.3",
+        "budget120",
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 40,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 2.0943951023931953,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 40,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "right",
+          "offset_x_m": 0,
+          "offset_y_m": -0.25,
+          "yaw_rad": -2.0943951023931953,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 40,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 3,
+      "nominal_beam_budget": 120,
+      "nominal_union_fov_deg": 359.99999999999994,
+      "nominal_fov_sum_deg": 359.99999999999994
+    },
+    {
+      "name": "fault_front_disabled",
+      "family": "failure",
+      "experiment_id": "7.7",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": false,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "right",
+          "offset_x_m": 0,
+          "offset_y_m": -0.25,
+          "yaw_rad": -1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 3,
+      "nominal_beam_budget": 183,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 540.0
+    },
+    {
+      "name": "fault_distributed_disabled",
+      "family": "failure",
+      "experiment_id": "7.7",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": false,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 2.0943951023931953,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "right",
+          "offset_x_m": 0,
+          "offset_y_m": -0.25,
+          "yaw_rad": -2.0943951023931953,
+          "fov_rad": 2.0943951023931953,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 3,
+      "nominal_beam_budget": 183,
+      "nominal_union_fov_deg": 359.99999999999994,
+      "nominal_fov_sum_deg": 359.99999999999994
+    },
+    {
+      "name": "fault_gaussian_nominal",
+      "family": "fault_noise",
+      "experiment_id": "7.8",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.2,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "right",
+          "offset_x_m": 0,
+          "offset_y_m": -0.25,
+          "yaw_rad": -1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 3,
+      "nominal_beam_budget": 183,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 540.0
+    },
+    {
+      "name": "fault_gaussian_matched",
+      "family": "fault_noise",
+      "experiment_id": "7.8",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.2,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "right",
+          "offset_x_m": 0,
+          "offset_y_m": -0.25,
+          "yaw_rad": -1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "matched",
+      "sensor_count": 3,
+      "nominal_beam_budget": 183,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 540.0
+    },
+    {
+      "name": "fault_bias",
+      "family": "fault_noise",
+      "experiment_id": "7.8",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.2,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "right",
+          "offset_x_m": 0,
+          "offset_y_m": -0.25,
+          "yaw_rad": -1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 3,
+      "nominal_beam_budget": 183,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 540.0
+    },
+    {
+      "name": "fault_outliers",
+      "family": "fault_noise",
+      "experiment_id": "7.8",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.2,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "right",
+          "offset_x_m": 0,
+          "offset_y_m": -0.25,
+          "yaw_rad": -1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 3,
+      "nominal_beam_budget": 183,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 540.0
+    },
+    {
+      "name": "fault_dropout",
+      "family": "fault_noise",
+      "experiment_id": "7.8",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.4,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "right",
+          "offset_x_m": 0,
+          "offset_y_m": -0.25,
+          "yaw_rad": -1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 3,
+      "nominal_beam_budget": 183,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 540.0
+    },
+    {
+      "name": "fault_temporary",
+      "family": "recovery",
+      "experiment_id": "7.9",
+      "aliases": [
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": 8.0,
+            "failure_end_s": 16.0
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "right",
+          "offset_x_m": 0,
+          "offset_y_m": -0.25,
+          "yaw_rad": -1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [],
+      "assumption_mode": "nominal",
+      "sensor_count": 3,
+      "nominal_beam_budget": 183,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 540.0
+    },
+    {
+      "name": "fault_outliers_excluded",
+      "family": "exclusion",
+      "experiment_id": "7.8",
+      "aliases": [
+        "7.6",
+        "7.10"
+      ],
+      "units": [
+        {
+          "sensor_id": "front",
+          "offset_x_m": 0.25,
+          "offset_y_m": 0.0,
+          "yaw_rad": 0.0,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.2,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "left",
+          "offset_x_m": 0,
+          "offset_y_m": 0.25,
+          "yaw_rad": 1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        },
+        {
+          "sensor_id": "right",
+          "offset_x_m": 0,
+          "offset_y_m": -0.25,
+          "yaw_rad": -1.5707963267948966,
+          "fov_rad": 3.141592653589793,
+          "beam_count": 61,
+          "max_range_m": 12.0,
+          "range_std_m": 0.05,
+          "landmark_bearing_std_rad": 0.03,
+          "enabled": true,
+          "degradation": {
+            "range_std_m": 0.0,
+            "bearing_std_rad": 0.0,
+            "outlier_rate": 0.0,
+            "dropout_rate": 0.0,
+            "range_bias_m": 0.0,
+            "bearing_bias_rad": 0.0,
+            "failure_start_s": null,
+            "failure_end_s": null
+          }
+        }
+      ],
+      "excluded_sensor_ids": [
+        "front"
+      ],
+      "assumption_mode": "nominal",
+      "sensor_count": 3,
+      "nominal_beam_budget": 183,
+      "nominal_union_fov_deg": 360.0,
+      "nominal_fov_sum_deg": 540.0
+    }
+  ],
+  "measurement_convention": "Native range/bearing in each physical sensor frame; extrinsic adapters, no robot-center approximation",
+  "noise": "Independent sensor-ID/time/channel/seed noise conditional on true scene; no common-mode stochastic sensor error modeled",
+  "budget": "budget_single360/budget_dual/budget_triple each120 actual beams; periodic360scan drops wrap endpoint. Budget controls A beams, not B landmark count."
+}

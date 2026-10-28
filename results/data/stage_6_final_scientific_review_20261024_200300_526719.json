@@ -1,0 +1,35 @@
+{
+  "suite_id": "20261024_200300_526719",
+  "motion_count_findings": [
+    {
+      "motion_relative_std": 0.02,
+      "lowest_measured_mean_rmse_count": 100,
+      "lowest_mean_rmse_m": 0.0076031114629061935
+    },
+    {
+      "motion_relative_std": 0.08,
+      "lowest_measured_mean_rmse_count": 25,
+      "lowest_mean_rmse_m": 0.015582717113585146
+    },
+    {
+      "motion_relative_std": 0.15,
+      "lowest_measured_mean_rmse_count": 100,
+      "lowest_mean_rmse_m": 0.028477523722913494
+    }
+  ],
+  "zero_range_noise_n50": {
+    "rmse_m": 0.05547719938948781,
+    "mean_fraction_steps_ess_below_0_1N": 0.9913793103448276,
+    "explanation": "Narrow likelihood with1e-6m estimator floor and finite bootstrap particle support causes degeneracy; zero RANGE noise still has0.03rad bearing noise."
+  },
+  "mean_step_compute_time_range_s": {
+    "min": 0.000602771379310345,
+    "max": 0.014375968965517244
+  },
+  "real_time_statement": "All condition means below0.1s per step; no saved worst-case latencies or whole-pipeline deadline guarantee. Timings exclude simulation, scans, diagnostics, IO and plotting.",
+  "covariance_statement": "481/840 final true landmarks inside nominal95 percent mixture ellipses across heterogeneous dependent comparisons: persistent overconfidence; not independent coverage estimation.",
+  "source_snapshot": "results\\data\\stage_6_source_snapshot_20261024_200300_526719.json",
+  "visual_inspection": "All23 PNGs visually inspected via contact sheets; mid-frames from all6 GIFs show actual ray endpoints, robot, trajectories, particles and estimated landmarks. Each GIF30 frames.",
+  "source_hash_matches_manifest": true,
+  "remaining_required_runs": 0
+}

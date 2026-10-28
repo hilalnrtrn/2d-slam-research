@@ -1,0 +1,137 @@
+{
+  "result": "PASS",
+  "suite_id": "20261024_210026_321136",
+  "required_runs_remaining": 0,
+  "beam_only_B_invariance_checks": [
+    {
+      "left": "single_fov360",
+      "right": "budget_single360",
+      "seed": 101,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "single_fov360",
+      "right": "budget_single360",
+      "seed": 102,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "single_fov360",
+      "right": "budget_single360",
+      "seed": 103,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "single_fov360",
+      "right": "budget_single360",
+      "seed": 104,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "single_fov360",
+      "right": "budget_single360",
+      "seed": 105,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "dual_front_rear",
+      "right": "budget_dual",
+      "seed": 101,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "dual_front_rear",
+      "right": "budget_dual",
+      "seed": 102,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "dual_front_rear",
+      "right": "budget_dual",
+      "seed": 103,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "dual_front_rear",
+      "right": "budget_dual",
+      "seed": 104,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "dual_front_rear",
+      "right": "budget_dual",
+      "seed": 105,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "triple_distributed",
+      "right": "budget_triple",
+      "seed": 101,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "triple_distributed",
+      "right": "budget_triple",
+      "seed": 102,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "triple_distributed",
+      "right": "budget_triple",
+      "seed": 103,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "triple_distributed",
+      "right": "budget_triple",
+      "seed": 104,
+      "identical_native_data_and_estimates": true
+    },
+    {
+      "left": "triple_distributed",
+      "right": "budget_triple",
+      "seed": 105,
+      "identical_native_data_and_estimates": true
+    }
+  ],
+  "actual_robot_movement_checks": [
+    {
+      "seed": 101,
+      "net_translation_m": 10.370483702172823,
+      "heading_span_rad": 1.0995574287564338
+    },
+    {
+      "seed": 102,
+      "net_translation_m": 10.370483702172823,
+      "heading_span_rad": 1.0995574287564338
+    },
+    {
+      "seed": 103,
+      "net_translation_m": 10.370483702172823,
+      "heading_span_rad": 1.0995574287564338
+    },
+    {
+      "seed": 104,
+      "net_translation_m": 10.370483702172823,
+      "heading_span_rad": 1.0995574287564338
+    },
+    {
+      "seed": 105,
+      "net_translation_m": 10.370483702172823,
+      "heading_span_rad": 1.0995574287564338
+    }
+  ],
+  "timing_interpretation": "Identical native data/estimates can have different recorded wall time. Single-pass runtime comparisons are load/warmup-sensitive observations, not isolated beam-count effects or statistically established Pareto ordering. No additional benchmark was fabricated or substituted.",
+  "periodic360_cost_note": "Protected ray caster computes N+1 endpoints for a360deg N-beam unit; duplicate wrap endpoint is removed before sampling noise/fusion. Recorded cast time includes that extra internal endpoint computation.",
+  "visual_inspection": "All20 PNGs and mid-frames of all six GIFs visually inspected: physical mounting offsets/yaws and sensor colors are visible, with independent A raw rays and B native landmark estimation labels.",
+  "raw_to_landmark_boundary": "B uses known-ID FOV/range/LOS detections independent of beam resolution. The15 exact paired checks demonstrate that changing beam_count alone cannot improve B estimates. Raw A budget and B observation counts must be interpreted separately.",
+  "covariance_note": "Nominal95% mixture ellipse inclusion remains low in several conditions; e.g single_front6/20, triple_distributed4/20, dual_fov2702/20 and faulty-outlier0/20. These are dependent descriptive diagnostics, not calibrated coverage probabilities.",
+  "runtime_mean_examples_s": {
+    "single_fov360": 1.2520010200000002,
+    "budget_single360": 0.33326461999999996,
+    "triple_distributed": 0.82907808,
+    "budget_triple": 0.31398390000000004
+  },
+  "best_measured_healthy_configuration": "dual_fov270",
+  "scope": "Accepted declared Stage8two-track experiment scope, not raw-LiDAR SLAM, automatic fault identification or calibrated uncertainty"
+}

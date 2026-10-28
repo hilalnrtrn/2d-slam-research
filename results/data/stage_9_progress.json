@@ -1,0 +1,12 @@
+{
+  "manifest": "results\\data\\stage_9_manifest_20261024_213908_410193.json",
+  "status": "COMPLETED",
+  "counts": {
+    "PENDING": 0,
+    "RUNNING": 0,
+    "COMPLETED": 1015,
+    "FAILED": 0
+  },
+  "resume_command": ".venv/Scripts/python.exe -B -m experiments.exp_08_encoder_slip --suite",
+  "next_exact_action": "Stage9 encoder scope accepted with limitations; next sequential roadmap stage10 is IMU, not started"
+}

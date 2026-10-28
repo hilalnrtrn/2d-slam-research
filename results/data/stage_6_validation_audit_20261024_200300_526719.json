@@ -1,0 +1,278 @@
+{
+  "result": "PASS",
+  "acceptance": {
+    "full_gaussian_analytical_test": "PASS",
+    "jacobian_covariance_analytical_test": "PASS",
+    "finite_after_landmarks": "PASS",
+    "corrected_stage5_19_runs": "PASS",
+    "stage6_full_210_runs_42_conditions_5_seeds": "PASS",
+    "all_counts_motion_noise_and_observation_levels": "PASS",
+    "actual_compute_timing": "PASS",
+    "matched_inputs_hashes": "PASS",
+    "raw_lidar_separate_evaluation": "PASS",
+    "six_actual_scan_particle_robot_gifs": "PASS",
+    "scientific_figures": "PASS",
+    "four_documents_append_only": "PASS",
+    "historical_integrity": "PASS",
+    "regression": "PASS",
+    "roadmap_sequential_stage6_parameter_scope": "PASS"
+  },
+  "core_analytical_validation": {
+    "result": "PASS",
+    "checks": [
+      "Jacobian initialization, symmetry, PSD; finite before/after landmarks",
+      "Full Gaussian analytical weights including particle-dependent logdet; scalar EKF oracle",
+      "Bearing innovation wrapping",
+      "Nonfinite x/y/theta/weights/means/covariances detected separately",
+      "Indefinite landmark and singular innovation covariances explicitly rejected",
+      "Deterministic sequence; systematic resampling normalization and independent map copies"
+    ]
+  },
+  "saved_run_count": 229,
+  "saved_step_checks": 26796,
+  "required_unique_stage6_runs": 210,
+  "actual_unique_stage6_runs": 210,
+  "matched_input_groups": 49,
+  "historical_regression": [
+    {
+      "experiment": "4.0A",
+      "seed": 1,
+      "old_run": "exp_4_0a_20261024_193755_863945",
+      "new_run": "stage5_corrected_corrected_stage5_000_20261024_200300_727880",
+      "matched_gt_odometry_ekf": "PASS"
+    },
+    {
+      "experiment": "4.0B",
+      "seed": 2,
+      "old_run": "exp_4_0b_20261024_193801_755149",
+      "new_run": "stage5_corrected_corrected_stage5_001_20261024_200300_910496",
+      "matched_gt_odometry_ekf": "PASS"
+    },
+    {
+      "experiment": "4.0C",
+      "seed": 3,
+      "old_run": "exp_4_0c_20261024_193802_262147",
+      "new_run": "stage5_corrected_corrected_stage5_002_20261024_200301_192309",
+      "matched_gt_odometry_ekf": "PASS"
+    },
+    {
+      "experiment": "4.0D",
+      "seed": 4,
+      "old_run": "exp_4_0d_20261024_193802_748740",
+      "new_run": "stage5_corrected_corrected_stage5_003_20261024_200301_470946",
+      "matched_gt_odometry_ekf": "PASS"
+    },
+    {
+      "experiment": "4.0E",
+      "seed": 5,
+      "old_run": "exp_4_0e_20261024_193803_266207",
+      "new_run": "stage5_corrected_corrected_stage5_004_20261024_200301_750862",
+      "matched_gt_odometry_ekf": "PASS"
+    },
+    {
+      "experiment": "4.0F",
+      "seed": 6,
+      "old_run": "exp_4_0f_20261024_193803_774979",
+      "new_run": "stage5_corrected_corrected_stage5_005_20261024_200302_035544",
+      "matched_gt_odometry_ekf": "PASS"
+    },
+    {
+      "experiment": "4.0G",
+      "seed": 7,
+      "old_run": "exp_4_0g_20261024_193806_914085",
+      "new_run": "stage5_corrected_corrected_stage5_006_20261024_200302_400729",
+      "matched_gt_odometry_ekf": "PASS"
+    },
+    {
+      "experiment": "4.0H",
+      "seed": 8,
+      "old_run": "exp_4_0h_20261024_193807_430365",
+      "new_run": "stage5_corrected_corrected_stage5_007_20261024_200302_944106",
+      "matched_gt_odometry_ekf": "PASS"
+    },
+    {
+      "experiment": "4.0H_multiseed",
+      "seed": 101,
+      "old_run": "exp_4_0h_seed101_20261024_194128_304814",
+      "new_run": "stage5_corrected_corrected_stage5_008_20261024_200303_224913",
+      "matched_gt_odometry_ekf": "PASS"
+    },
+    {
+      "experiment": "4.0H_multiseed",
+      "seed": 102,
+      "old_run": "exp_4_0h_seed102_20261024_194128_796020",
+      "new_run": "stage5_corrected_corrected_stage5_009_20261024_200303_506356",
+      "matched_gt_odometry_ekf": "PASS"
+    },
+    {
+      "experiment": "4.0H_multiseed",
+      "seed": 103,
+      "old_run": "exp_4_0h_seed103_20261024_194129_278745",
+      "new_run": "stage5_corrected_corrected_stage5_010_20261024_200303_781979",
+      "matched_gt_odometry_ekf": "PASS"
+    },
+    {
+      "experiment": "4.0H_multiseed",
+      "seed": 104,
+      "old_run": "exp_4_0h_seed104_20261024_194129_783828",
+      "new_run": "stage5_corrected_corrected_stage5_011_20261024_200304_060985",
+      "matched_gt_odometry_ekf": "PASS"
+    },
+    {
+      "experiment": "4.0H_multiseed",
+      "seed": 105,
+      "old_run": "exp_4_0h_seed105_20261024_194130_285685",
+      "new_run": "stage5_corrected_corrected_stage5_012_20261024_200304_350509",
+      "matched_gt_odometry_ekf": "PASS"
+    }
+  ],
+  "regression_commands": [
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_6_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"result\": \"PASS\",\n  \"checks\": [\n    \"Jacobian initialization, symmetry, PSD; finite before/after landmarks\",\n    \"Full Gaussian analytical weights including particle-dependent logdet; scalar EKF oracle\",\n    \"Bearing innovation wrapping\",\n    \"Nonfinite x/y/theta/weights/means/covariances detected separately\",\n    \"Indefinite landmark and singular innovation covariances explicitly rejected\",\n    \"Deterministic sequence; systematic resampling normalization and independent map copies\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_5_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "Stage 5 FastSLAM core validation: PASS\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.stage_4_validation"
+      ],
+      "exit_code": 0,
+      "stdout": "Stage 4 validation: PASS (prediction, expansion, initialization, correction, symmetry, finiteness, wrapping)\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.exp_00_simulator_validation",
+        "--experiment",
+        "0.1"
+      ],
+      "exit_code": 0,
+      "stdout": "Expected pose:   (2.000000, 0.000000, 0.000000)\nCalculated pose: (2.000000, 0.000000, 0.000000)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\n",
+      "stderr": "C:\\Projects\\2d-slam-research\\experiments\\exp_00_simulator_validation.py:115: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown\n  plt.show()\n"
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.exp_00_simulator_validation",
+        "--experiment",
+        "0.2"
+      ],
+      "exit_code": 0,
+      "stdout": "Experiment 0.2 - Left turn (+0.785398 rad/s)\nInitial pose:    (0.000000, 0.000000, 0.000000)\nExpected pose:   (1.273240, 1.273240, 1.570796)\nCalculated pose: (1.273240, 1.273240, 1.570796)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\nExperiment 0.2 - Right turn (-0.785398 rad/s)\nInitial pose:    (0.000000, 0.000000, 0.000000)\nExpected pose:   (1.273240, -1.273240, -1.570796)\nCalculated pose: (1.273240, -1.273240, -1.570796)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\n",
+      "stderr": "C:\\Projects\\2d-slam-research\\experiments\\exp_00_simulator_validation.py:153: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown\n  plt.show()\n"
+    },
+    {
+      "arguments": [
+        "-m",
+        "experiments.exp_00_simulator_validation",
+        "--experiment",
+        "0.3"
+      ],
+      "exit_code": 0,
+      "stdout": "Experiment 0.3 - Square Trajectory\nInitial pose:    (0.000000, 0.000000, 0.000000)\nExpected pose:   (0.000000, 0.000000, 0.000000)\nCalculated pose: (0.000000, 0.000000, 0.000000)\nPosition error: 0.000000000000 m\nHeading error:  0.000000000000 rad\nResult: PASS (tolerance=1e-09)\nSide length: 1.0 m\nTurn per corner: 90.0 degrees at 1.570796 rad/s for 1.0 s\n",
+      "stderr": "C:\\Projects\\2d-slam-research\\experiments\\exp_00_simulator_validation.py:201: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown\n  plt.show()\n"
+    }
+  ],
+  "integrity_mismatches": [],
+  "visual_audit": [
+    {
+      "path": "results\\figures\\stage6_robot_lidar_n10_20261024_200300_526719.gif",
+      "frames": 30,
+      "moving_frames": "PASS"
+    },
+    {
+      "path": "results\\figures\\stage6_robot_lidar_n50_20261024_200300_526719.gif",
+      "frames": 30,
+      "moving_frames": "PASS"
+    },
+    {
+      "path": "results\\figures\\stage6_robot_lidar_n100_20261024_200300_526719.gif",
+      "frames": 30,
+      "moving_frames": "PASS"
+    },
+    {
+      "path": "results\\figures\\stage6_robot_lidar_n500_20261024_200300_526719.gif",
+      "frames": 30,
+      "moving_frames": "PASS"
+    },
+    {
+      "path": "results\\figures\\stage6_robot_lidar_high_motion_20261024_200300_526719.gif",
+      "frames": 30,
+      "moving_frames": "PASS"
+    },
+    {
+      "path": "results\\figures\\stage6_robot_lidar_high_observation_20261024_200300_526719.gif",
+      "frames": 30,
+      "moving_frames": "PASS"
+    }
+  ],
+  "png_count": 23,
+  "gif_count": 6,
+  "artifact_sha256": {
+    "results\\data\\stage_6_master_20261024_200300_526719.csv": "1c66ff2e3083277816597168820dac560e333f8cc582eb226c700fb436844194",
+    "results\\data\\stage_6_master_20261024_200300_526719.json": "ed1704903b127500b4bb25e2bfaeecef7ed5dc7d61e6f8a2f4e86d7f1a40a14a",
+    "results\\data\\stage_6_statistics_20261024_200300_526719.csv": "320c0fd4acd0fdfdf969a64dc31ad06f4168acf2982758890dd15383d33830e8",
+    "results\\data\\stage_5_corrected_master_20261024_200300_526719.csv": "b5f6b09cf9d4ae4fab845c8eb9db689704f4217e78c232f916205a74e8251437",
+    "results\\data\\stage_5_corrected_report_20261024_200300_526719.json": "7ae083ea985722f53f7091a9ce1d6fe42e7a89b73d8b0beb30893af29166a5b4",
+    "results\\data\\stage_6_raw_lidar_separate_evaluation_20261024_200300_526719.csv": "48ce3db100b52541f9b0f1d8b3195c6a8eea50d36e8b95ab813663b32cb82b18",
+    "results\\figures\\stage6_01_particle_localization_20261024_200300_526719.png": "0f212ac2b349d7f6017f1ce2ffab85f33225e870c31b906830fcc3a373630b23",
+    "results\\figures\\stage6_02_particle_map_20261024_200300_526719.png": "5bc58c356ef5bd25e1e50559795572f145532906234a5a907f281bf82688c4a2",
+    "results\\figures\\stage6_03_particle_runtime_20261024_200300_526719.png": "a0d5e0d528db26612955fced4826376eeb09e57ac0621872c160b651b52fd0e1",
+    "results\\figures\\stage6_04_particle_ess_20261024_200300_526719.png": "0c09d2eb708ae4e6d513274314b429863a1528a21bb8b2911d78e07e2ecfac8b",
+    "results\\figures\\stage6_05_particle_diversity_20261024_200300_526719.png": "22ae785ea6eddb3c0ac79bec3a8430b9780b4c446a0eaf5e695ca1b6486bbe42",
+    "results\\figures\\stage6_06_motion_noise_20261024_200300_526719.png": "d51d1581a4b16d3e278cfe829653037e5930bdb114727eac67b5cb2a65250f2b",
+    "results\\figures\\stage6_07_observation_noise_20261024_200300_526719.png": "ed57c6367579e9944ed9d156b5102a20a55f11e540305625f4676573b88e331b",
+    "results\\figures\\stage6_08_particle_motion_heatmap_20261024_200300_526719.png": "b7e6b51b062aeaf4f8c5be3d1b39b8793be92c1ef77321c9e73d25569869bf02",
+    "results\\figures\\stage6_09_particle_observation_heatmap_20261024_200300_526719.png": "f39d5aa22143d77b0855504bbf40bda3fce1ede0da140c33cb14139cc4cb6036",
+    "results\\data\\stage_6_pareto_20261024_200300_526719.csv": "392d62dd84c01942097f80923c9c86a23928fa00b1a1854871f7e7ef21509a1c",
+    "results\\figures\\stage6_10_pareto_20261024_200300_526719.png": "b579352480a057143ed2178f78b56aeb196635c8f420a783a5bc7d13e1a8e4d7",
+    "results\\figures\\stage6_11_multiseed_intervals_20261024_200300_526719.png": "37e90c1f9a376820270834c8aafd69826463ee6b964a9551c7020be1891d6067",
+    "results\\figures\\stage6_12_trajectories_20261024_200300_526719.png": "571ed4dff04ab2634faf3b295e36770f48add854190aedad2ece5923a55acb31",
+    "results\\figures\\stage6_13_error_time_20261024_200300_526719.png": "34adb5ffe834fc98a2065130653d3879b8a82bd0af1222e922a8b2795d4e67c7",
+    "results\\figures\\stage6_14_landmark_map_20261024_200300_526719.png": "db50c3aa617233127ba65ae3600f57025c5dbaaa7a4419367692ae9f7e4dbe6a",
+    "results\\figures\\stage6_15_resampling_20261024_200300_526719.png": "bea4c5b2d1a3d108e0d13c9362491e1557ba6b791b67dfcf9c56f8ca11600fb5",
+    "results\\figures\\stage6_16_raw_lidar_noise_20261024_200300_526719.png": "5a882fdaa55193fd7d049aef0f07d4576b95e263246764fdd63d5ea2ea04a3e3",
+    "results\\figures\\stage6_17_runtime_components_20261024_200300_526719.png": "be9a75168540cc3f382ff204053e47375370a68abd86824ca0bfc7369edcfb75",
+    "results\\figures\\stage6_18_heading_rmse_20261024_200300_526719.png": "82cdd1aeef2f0102ff1e93043db7296f4988f04cff9c4e0ecef95776a42ce428",
+    "results\\figures\\stage5_corrected_C_particles_20261024_200300_526719.png": "229cf965ad1e7bedbfdff703092b72279da78a6f92bfe0bf2c51e4f2d99d7e2a",
+    "results\\figures\\stage5_corrected_D_weights_20261024_200300_526719.png": "97e14b13c7a9fada6a8e4572ad213b4a74563e276031b09235c8739beb7a1a23",
+    "results\\figures\\stage5_corrected_E_resampling_20261024_200300_526719.png": "b173e117b7ebcc2152cc05ff71810bc297898802ad565e6bd91ccfd4846fffa9",
+    "results\\figures\\stage5_corrected_F_map_20261024_200300_526719.png": "9fbec1fc4b52e87160a04105c550fd51ddd8f15c8a5d781f64b756962e02e673",
+    "results\\figures\\stage5_corrected_H_multiseed_20261024_200300_526719.png": "bbb517f1deacdbd229c3a9916a304a3426227ea035006eef06952aa0e6e45543",
+    "results\\figures\\stage6_robot_lidar_n10_20261024_200300_526719.gif": "7ef62e9eab8b621fedd79322ca239ba9db1fe9a8847dc4fc72df8ab71660f416",
+    "results\\figures\\stage6_robot_lidar_n50_20261024_200300_526719.gif": "d70bc0d7de5cb5a26fec6def15d103cc793c20b9545ce089fb3bee7a6cfd3e8e",
+    "results\\figures\\stage6_robot_lidar_n100_20261024_200300_526719.gif": "5f9239573d99ab5f32c5a00b7fca61fa475b7ad167332954938d14413d67c8d6",
+    "results\\figures\\stage6_robot_lidar_n500_20261024_200300_526719.gif": "25b8c11162e2c32103b06ea04e2ae6e158a8427665bf1070770da728c5d801fb",
+    "results\\figures\\stage6_robot_lidar_high_motion_20261024_200300_526719.gif": "788277032076b0ea6d2f4ce627152cd4850df53440d9cc94da73dbcfd93aa8b7",
+    "results\\figures\\stage6_robot_lidar_high_observation_20261024_200300_526719.gif": "d76dd631156cfdf8abd2e82d73eea6d69cd64610d5b496c6a42e0ecaf0d100a4",
+    "results\\data\\stage_6_report_20261024_200300_526719.json": "2ad0f9f4e4a6843ff2fb7b287eac7a39ef02fe63596cce0bb81ff2cceda68376",
+    "results\\data\\stage_6_scientific_report_20261024_200300_526719.md": "6dd5ca884818b8114b687299051f17b8be37dd1434a1a23cc7ac1c2bb134dea0"
+  },
+  "limitations_not_failures": [
+    "Roadmap sequential Stage6 pp8-9 and parameter details pp25-26 followed; PDF has alternative condensed numbering on p45, not used to silently add sensor fusion.",
+    "Roadmap provides noise levels but no explicit units; range noise interpreted in metres and recorded; bearing std held at 0.03 rad. LOW/MEDIUM/HIGH relative motion std explicitly set to 0.02/0.08/0.15.",
+    "Actual wall-ray LiDAR range noise evaluated separately. FastSLAM/EKF consume synthetic ideal-ID landmark range/bearing observations, not extracted LiDAR features. The two sensors are not claimed equivalent.",
+    "True sigma0 data have no range noise; estimators use minimum range std1e-6 m solely for nonsingular Gaussian inference. Fixed bearing noise remains 0.03 rad, so sigma0 is not a wholly noiseless sensor.",
+    "Odometry uses historical Euler translation; GT/EKF/FastSLAM use arc motion. Stage5 proposal std0.02 retained against injected0.08 for historical isolation; Stage6 proposal relative std matches injected motion. Protected EKF Q remains fixed at0.004 rather than retuned across motion levels.",
+    "Stage6 pose estimate before resampling avoids avoidable sampling noise; corrected Stage5 retains historical after-resampling convention. Map metrics use weighted mixture, not historical best-particle map.",
+    "Diversity means distinct post-resampling poses, not genealogy or independent maps. Gaussian diffusion can restore distinct poses without restoring lost ancestry.",
+    "Five seeds and approximate t intervals describe this short 11.6s route; no statistical significance or global robustness claim, no loop closure claim.",
+    "Covariance PSD and correct initialization do not ensure calibration under approximate particle support or linearized EKFs. Nominal ellipse diagnostics remain descriptive.",
+    "CPU wall timings include corrected implementation validation overhead, exclude simulation/diagnostics and GUI/IO, and have no repeated microbenchmark distribution beyond five seeded runs."
+  ]
+}
