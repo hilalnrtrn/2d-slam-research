@@ -13,6 +13,7 @@ Hocanın istediği "makaledeki yöntemi basit bir kodla uygulayıp anlamak" çal
 | `lin_demo.py` | Lin 2019: 1.0 / UFastSLAM / yalnız FNE / yalnız AGA / tam Lin; Gauss + yanlış R; `sekiller/lin_sonuc.png` |
 | `tang_demo.py` | Tang 2024: 1.0 / UFastSLAM / yalnız GCL / tam Tang; Gauss + %10 aykırı; `sekiller/tang_sonuc.png` |
 | `demo_ortak.py` | İki demonun ortak kısmı: paralel koşu, tablo, yörünge çizimi |
+| `rapor/` | Hocaya sunulacak PDF rapor ([Lin_Tang_Kaba_Uygulama_Raporu.pdf](rapor/Lin_Tang_Kaba_Uygulama_Raporu.pdf)) ve onu üreten `rapor_olustur.py` |
 
 ## Nasıl çalıştırılır
 
@@ -22,6 +23,7 @@ Proje kök klasöründen (`pip install numpy matplotlib`):
 python -m kaba_uygulama.lin_demo 
 python -m kaba_uygulama.tang_demo
 python -m kaba_uygulama.karsilastir     # üç yöntem birlikte (eski, uzun sürüm)
+python -m kaba_uygulama.rapor.rapor_olustur   # PDF raporu yeniden üretir (reportlab gerekir)
 ```
 
 Demolar 20 parçacık, 300 adım, 3 tekrar kullanır ve koşuları paralel çalıştırır (12 çekirdekte her biri ~1 dk 45 sn).
