@@ -142,11 +142,11 @@ def crossover_mutation(P, w, rng, eta, pM_of):
 def simulate(step_fn, seed, M=20, steps=400, outliers=False, r_olcek=1.0, iz=False):
     """outliers=False: Gauss ölçüm gürültüsü. outliers=True: %10 olasılıkla büyük sıçrama (Gauss-dışı, Tang'ın senaryosu).
     r_olcek: GERÇEK ölçüm gürültüsü = r_olcek·R; filtre yine R varsayar (r_olcek=2 -> varsayılan R gerçeğin yarısı).
-    iz=True: ayrıca (gerçek yörünge, tahmini yörünge, landmark'lar) döner (çizim için)."""
+    iz=True: ayrıca (gerçek yörünge, tahmini yörünge, landmark'lar, ortalama λ(t)) döner (çizim için)."""
     rng = np.random.default_rng(seed); nz = np.random.default_rng(1000 + seed)
     lm = np.random.default_rng(100).uniform([-10, -2], [10, 22], (15, 2))
     truth = np.zeros(3); P = new_particles(M, len(lm)); u_true = np.array([1.0, 0.1]); err = []
-    yol_g, yol_t = [], []
+    yol_g, yol_t, lam = [], [], []
     t0 = time.perf_counter()
     for _ in range(steps):
         truth = motion(truth, u_true)
@@ -163,7 +163,8 @@ def simulate(step_fn, seed, M=20, steps=400, outliers=False, r_olcek=1.0, iz=Fal
         w = np.array([p['w'] for p in P]); w /= w.sum()
         est = w @ np.array([p['s'][:2] for p in P])
         err.append(np.sum((est - truth[:2]) ** 2)); yol_g.append(truth[:2].copy()); yol_t.append(est)
+        lam.append(np.mean([p['lam'] for p in P]))
     best = P[int(np.argmax([p['w'] for p in P]))]
     lm_rmse = np.sqrt(np.mean(np.sum((best['mu'][best['seen']] - lm[best['seen']]) ** 2, axis=1)))
     sonuc = (np.sqrt(np.mean(err)), lm_rmse, time.perf_counter() - t0)
-    return sonuc + ((np.array(yol_g), np.array(yol_t), lm),) if iz else sonuc
+    return sonuc + ((np.array(yol_g), np.array(yol_t), lm, np.array(lam)),) if iz else sonuc

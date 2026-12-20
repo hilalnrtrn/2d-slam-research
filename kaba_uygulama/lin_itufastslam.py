@@ -9,7 +9,7 @@ Makaledeki 3 katkı -> koddaki karşılığı:
 Basitleştirme: TUKF'nin dönüştürülmüş sigma noktaları ve QR/kare-kök yapısı yok; FNE 3 kurallı; zaman penceresi q=1."""
 import numpy as np
 from .ortak import (Q, R, h, H_m, wrap, gauss, ut_motion_prior, ukf_update, init_landmark,
-                    normalize, n_eff, crossover_mutation)
+                    normalize, n_eff, crossover_mutation, systematic_resample)
 
 
 def fne(ratio):
@@ -25,7 +25,8 @@ def aga(P, w, rng, eta=0.3, pmax=0.1, pmin=0.005):
     return crossover_mutation(P, w, rng, eta, pM)
 
 
-def step(P, u, zs, rng):
+def step(P, u, zs, rng, fne_acik=True, aga_acik=True):
+    """fne_acik=False ve aga_acik=False -> UFastSLAM (Kim 2008); yalnız aga_acik=False -> ablasyon 'yalnız FNE'."""
     for p in P:
         Qs, Rs = (1 + p['lam']) * Q, (1 + p['lam']) * R                  # FNE ile ayarlanmış gürültüler
         mu, Ps = ut_motion_prior(p['s'], u, Qs)
@@ -40,7 +41,9 @@ def step(P, u, zs, rng):
                 init_landmark(p, i, z, Rs); continue
             p['mu'][i], p['Sig'][i], nu, S = ukf_update(p['mu'][i], p['Sig'][i], z, lambda m: h(p['s'], m), Rs)
             p['w'] *= gauss(nu, S); nis.append(nu @ np.linalg.solve(S, nu) / 2)
-        if nis:
+        if nis and fne_acik:
             p['lam'] = fne(np.mean(nis))
     w = normalize(P)
-    return aga(P, w, rng) if n_eff(w) < len(P) / 1.5 else P
+    if n_eff(w) >= len(P) / 1.5:
+        return P
+    return aga(P, w, rng) if aga_acik else systematic_resample(P, w, rng)

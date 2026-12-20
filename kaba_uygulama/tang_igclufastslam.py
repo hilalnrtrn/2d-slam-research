@@ -16,7 +16,7 @@ ilk N_BASLAT=3 ölçümü tamponda biriktirir; landmark bu 3 noktanın (bileşen
 kovaryansı BASLAT_KOV=2 kat büyük tutulur. Tek bir aykırı ölçüm medyanı bozamaz."""
 import numpy as np
 from .ortak import (Q, R, h, H_m, h_inv, wrap, gauss, ut_motion_prior, ut_measurement,
-                    normalize, n_eff, crossover_mutation)
+                    normalize, n_eff, crossover_mutation, systematic_resample)
 
 ALPHA, BETA, ITER, TOL = 2.0, 3.0, 5, 1e-4
 N_BASLAT, BASLAT_KOV = 3, 2.0
@@ -59,7 +59,8 @@ def aga(P, w, rng, eta=0.3, pM1=0.1, pM2=0.005):
     return crossover_mutation(P, w, rng, eta, lambda i: pM)
 
 
-def step(P, u, zs, rng):
+def step(P, u, zs, rng, aga_acik=True):
+    """aga_acik=False -> ablasyon 'yalnız GCL' (AGA yerine sistematik yeniden örnekleme)."""
     for p in P:
         mu, Ps = ut_motion_prior(p['s'], u, Q)
         for i, z in zs:                                                   # GCL-UKF ile önem örneklemesi
@@ -73,4 +74,6 @@ def step(P, u, zs, rng):
             p['mu'][i], p['Sig'][i], nu, S = gcl_ukf_update(p['mu'][i], p['Sig'][i], z, lambda m: h(p['s'], m), R)
             p['w'] *= gauss(nu, S)                                        # S, büyütülmüş R̃ içerir -> aykırı ölçüm ağırlığı öldürmez
     w = normalize(P)
-    return aga(P, w, rng) if n_eff(w) < len(P) / 1.5 else P
+    if n_eff(w) >= len(P) / 1.5:
+        return P
+    return aga(P, w, rng) if aga_acik else systematic_resample(P, w, rng)
